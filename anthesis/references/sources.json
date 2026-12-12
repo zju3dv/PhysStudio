@@ -1,0 +1,31 @@
+{
+  "references": [
+    {
+      "title": "Predictive 4D Generation with Latent State Machines",
+      "authors": [
+        "Yue Gao",
+        "Chen Geng",
+        "Hanzhe Hu",
+        "Fangyun Wei",
+        "Jianfeng Xiang",
+        "Jiaolong Yang",
+        "Jiajun Wu"
+      ],
+      "project": "https://yuegao.me/lsm/",
+      "paper": "https://yuegao.me/lsm/static/pdfs/LSM_NeurIPS_2026.pdf",
+      "video": "https://yuegao.me/lsm/static/videos/growth.mp4",
+      "role": "Flower selection and visual reference for the developmental sequence."
+    },
+    {
+      "title": "Surface-based Growth Simulation for Opening Flowers",
+      "paper": "https://takashiijiri.com/papers/ijiri_GraphicsInterface08_FlowerOpening.pdf",
+      "role": "Growth and changes in rest bending."
+    },
+    {
+      "title": "Growth, geometry, and mechanics of a blooming lily",
+      "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3078366/",
+      "role": "Biological motivation for edge growth and rippling."
+    }
+  ],
+  "scope": "PhysStudio generates its own geometry, textures, motion and media. The Warp solver is an independent forward model."
+}

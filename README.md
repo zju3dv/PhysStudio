@@ -14,7 +14,7 @@
 [Gaussian Splashing](#gaussian-splashing) · [Water + Sand](#water-sand) · [EnliveningGS](#enliveninggs) · [Magnetic MPM](#magnetic-mpm)<br>
 [Capillary Contact](#capillary-contact) · [Ice Melting](#ice-melting) · [Fire-X GS](#fire-x-gs) · [Multi-fluid](#multi-fluid)<br>
 [Ice Solidification](#ice-solidification) · [Tree & Root Growth](#rhizomorph) · [Windy Trees](#windy-trees) · [Magnetic Rigid Bodies](#magnetic-rigid-bodies)<br>
-[Thin-Film Bubbles](#thin-film-bubbles) · [Robot Pouring](#robot-pouring) · [Power Plastics](#power-plastics) · [Dynamic Duo](#dynamic-duo)
+[Thin-Film Bubbles](#thin-film-bubbles) · [Robot Pouring](#robot-pouring) · [Power Plastics](#power-plastics) · [Dynamic Duo](#dynamic-duo) · [Anthesis](#anthesis)
 
 [**Get started**](INSTALL.md) &nbsp; / &nbsp; [**Download assets**](ASSETS.md) &nbsp; / &nbsp; [**Video gallery**](media/index.html)
 
@@ -425,6 +425,22 @@ Water + Sand combines [Volume-Preserving LBM-MPM Coupling for Air-Water-Sand Mix
 
 ---
 
+<a id="anthesis"></a>
+
+## <img src="media/project-icons/anthesis.svg" width="32" height="32" align="absmiddle" alt=""> Anthesis
+
+Anthesis revisits three flowers from [Predictive 4D Generation with Latent State Machines](https://yuegao.me/lsm/) with a Warp simulator that couples water transport, petal growth and elastic bending.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/anthesis/lily.mp4"><img src="media/anthesis/lily.gif" width="360" alt="Stargazer Lily"></a><br><b>Stargazer Lily</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/anthesis/rose.mp4"><img src="media/anthesis/rose.gif" width="360" alt="Coral Rose"></a><br><b>Coral Rose</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/anthesis/dahlia.mp4"><img src="media/anthesis/dahlia.gif" width="360" alt="Sunset Dahlia"></a><br><b>Sunset Dahlia</b></td>
+</tr></table>
+
+[**Code & run guide →**](anthesis/README.md)
+
+---
+
 ## Run a demo
 
 See [installation](INSTALL.md) for the CUDA environment, then:
@@ -465,6 +481,7 @@ melp_thin_film/       Moving thin films, capillary recoil, and bubble contact
 robot_pouring/       Batched Panda manipulation, Warp liquids, and RL interfaces
 power_plastics/       Volume-constrained foam cells, plastic flow, and liquid coupling
 dynamic_duo/          Coupled FEM and MPM for honey, sand, fabric, and a propeller boat
+anthesis/             Water transport, elastic petals, and flower opening
 physstudio/           Shared launcher, paths, and download utilities
 media/                Demo videos, animated previews, and an HTML gallery
 ```

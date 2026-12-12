@@ -158,3 +158,12 @@ PhysStudio generates all geometry, textures and frames. [Eigen](https://eigen.tu
 [Blender](https://www.blender.org/) and [FFmpeg](https://ffmpeg.org/) are
 separate runtime tools and libraries under their respective licenses.
 [References](dynamic_duo/references/sources.json).
+
+[Anthesis](anthesis/README.md) uses three species from the procedural
+benchmark in [Gao et al.](https://yuegao.me/lsm/) as visual references.
+Work by [Ijiri et al.](https://takashiijiri.com/papers/ijiri_GraphicsInterface08_FlowerOpening.pdf)
+and [Liang and Mahadevan](https://pmc.ncbi.nlm.nih.gov/articles/PMC3078366/)
+informs the growth model. PhysStudio independently implements the Warp
+solver and generates all geometry, materials and footage. The optional
+[OpenUSD](https://openusd.org/) runtime is installed separately.
+[References and scope](anthesis/references/sources.json).

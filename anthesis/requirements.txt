@@ -1,0 +1,7 @@
+# Versions used with Python 3.10. Blender and FFmpeg are separate executables.
+warp-lang==1.6.2
+numpy==1.26.4
+scipy==1.14.0
+Pillow==10.4.0
+# Optional, only for export_usd.py
+# usd-core==24.8

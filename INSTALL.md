@@ -250,3 +250,19 @@ python -m physstudio run dynamic_duo boat --frames 3 --width 320 --gpu 0 --outpu
 Set `EIGEN3_INCLUDE_DIR` if the headers are outside `/usr/include/eigen3`.
 The [run guide](dynamic_duo/README.md) covers the three presets, checkpoint
 recovery, the alternate full-tank camera and the staged workflow.
+
+## Anthesis
+
+The shared environment includes Warp, NumPy, SciPy and Pillow. For just
+the flowers, install `python -m pip install -r anthesis/requirements.txt`
+and run from the checkout. Use Blender 4.0.2 with Cycles, FFmpeg with
+libx264 and ffprobe. Set `BLENDER` if Blender is outside PATH.
+
+```bash
+python -m physstudio run anthesis lily --gpu 0 --frames 5 --width 320 --output outputs/lily_test
+```
+
+GPU rendering uses OptiX. Use `--gpu cpu` for both CPU simulation and
+rendering. A short run samples the entire bloom with the same 6,144
+transport steps. The optional OpenUSD exporter requires `usd-core==24.8`.
+See the [run guide](anthesis/README.md) for simulation controls and replay.

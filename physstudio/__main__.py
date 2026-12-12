@@ -34,6 +34,7 @@ SCENES = {
     "robot_pouring": ("basin", "precision", "flower"),
     "power_plastics": ("letters", "flush", "palm"),
     "dynamic_duo": ("honey", "sand", "boat"),
+    "anthesis": ("lily", "rose", "dahlia"),
 }
 
 
@@ -52,6 +53,9 @@ def command(module, **options):
 
 def plan(args):
     out = args.output
+    if args.method == "anthesis":
+        return [command("anthesis.harness", scene=args.scene, output=out,
+                        gpu=args.gpu, frames=args.frames, width=args.width)]
     if args.method == "dynamic_duo":
         return [command("dynamic_duo.harness", scene=args.scene, output=out,
                         gpu=args.gpu, frames=args.frames, width=args.width)]
@@ -349,6 +353,11 @@ def main():
             parser.error(f"Dynamic Duo requires 2 to {limit} frames per shot")
         if args.width is not None and args.width % 32:
             parser.error("Choose a multiple of 32 for an even 16:9 frame")
+    if args.method == "anthesis":
+        if args.frames is not None and not 2 <= args.frames <= 6145:
+            parser.error("Anthesis requires 2 to 6145 frames for the default growth interval")
+        if args.width is not None and (args.width < 64 or args.width % 32):
+            parser.error("Choose a multiple of 32 at least 64 pixels wide")
     args.output = (
         (args.output or ROOT / "outputs" / args.method / args.scene)
         .expanduser()

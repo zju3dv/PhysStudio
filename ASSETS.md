@@ -129,3 +129,8 @@ floral print, silk, tartan, sand, water tank, hull and marine screw locally.
 The presets include seeds and material settings. The animations come from
 PhysStudio simulations. No scene download or pretrained weights are needed.
 [Research references](dynamic_duo/references/sources.json).
+
+[Anthesis](anthesis/README.md) generates the plants, vein patterns, pigments,
+relief maps and backgrounds locally from seeds. The three films come from
+the recorded Warp simulations. No model weights, photographs or scene
+downloads are needed. [Research references](anthesis/references/sources.json).

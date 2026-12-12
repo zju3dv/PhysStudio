@@ -25,9 +25,10 @@ listed in [INSTALL.md](INSTALL.md).
 | Robot Pouring | CPU MuJoCo parity, liquid/load balance, independent resets, Gymnasium API, three public pipelines and frozen-state rendering |
 | Power Plastics | Three GPU pipelines, transport, finite walls, liquid topology, and full-resolution replay |
 | Dynamic Duo | Three GPU pipelines, contact, APIC transfer, journal bearing, recovery and full-resolution replay |
-| Launcher | All 66 presets with 63 prior command plans unchanged |
+| Anthesis | Three GPU pipelines, transport and bending controls, 504 states, OpenUSD export and full-resolution replay |
+| Launcher | All 69 presets with 66 prior command plans unchanged |
 | Downloads | ZIP extraction, CRC-checked cache, destination confinement; SuperSplat manifest, conversion, and camera setup |
-| Media | All 67 MP4s decoded with preview files and hashes verified, MeGAS full-frame looping preview |
+| Media | All 70 MP4s decoded with preview files and hashes verified, MeGAS full-frame looping preview |
 | Package | Wheel includes all method modules, reference attribution, and Plant Wilting, Ice Melting, and Fire-X GS runtime/download metadata |
 | Source | Python syntax, English text, portable paths, local documentation links |
 
@@ -55,6 +56,11 @@ of the masters at the same output resolution.
 | Honey on Chintz | 288 | 4.96 | 22 | 0.9860 | 41.70 dB |
 | Colored Sand | 144 | 2.29 | 22 | 0.9882 | 42.51 dB |
 | Bronze Launch | 240 | 0.85 | 25 | 0.9927 | 47.13 dB |
+
+Anthesis adds three seven-second films at 1280 × 720, each with 168
+frames at 24 fps. CRF 24 reduced the combined size from 11.01 MB to
+2.02 MB. Against Lanczos downscales of the 1080p masters, the lowest
+mean SSIM was 0.9902 and the lowest PSNR was 44.64 dB.
 
 ## Method checks
 
@@ -230,3 +236,7 @@ all five simulation prefixes against their recordings. Four full-resolution
 renders from saved states differed by less than 0.05 on average per 8-bit
 color channel. See [method validation](dynamic_duo/VALIDATION.md) for
 the full recording audits, numerical checks and recovery tests.
+
+Anthesis passed the CPU and GPU checks. All 504 recorded states matched
+on replay. The [method validation](anthesis/VALIDATION.md) covers water
+supply, bending, rendering differences and the limits of layer contact.

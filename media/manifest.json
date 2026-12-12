@@ -1041,5 +1041,50 @@
     "r_frame_rate": "24/1",
     "nb_frames": "240",
     "duration": "10.000000"
+  },
+  {
+    "method": "anthesis",
+    "scene": "lily",
+    "label": "Stargazer Lily",
+    "paper": "https://yuegao.me/lsm/",
+    "video": "media/anthesis/lily.mp4",
+    "command": "python -m physstudio run anthesis lily --gpu 0",
+    "sha256": "02cd35084d989e9f020e6d2ca30efc990591fc6f1f53a0dc56152a94e5f8d225",
+    "size_bytes": 495908,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "168",
+    "duration": "7.000000"
+  },
+  {
+    "method": "anthesis",
+    "scene": "rose",
+    "label": "Coral Rose",
+    "paper": "https://yuegao.me/lsm/",
+    "video": "media/anthesis/rose.mp4",
+    "command": "python -m physstudio run anthesis rose --gpu 0",
+    "sha256": "faec9e42492d38a13d2e73b58b55a3896380146568434a968eb6c52f1fec5d16",
+    "size_bytes": 679865,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "168",
+    "duration": "7.000000"
+  },
+  {
+    "method": "anthesis",
+    "scene": "dahlia",
+    "label": "Sunset Dahlia",
+    "paper": "https://yuegao.me/lsm/",
+    "video": "media/anthesis/dahlia.mp4",
+    "command": "python -m physstudio run anthesis dahlia --gpu 0",
+    "sha256": "0fa860e3ed56a1e631a10ac52bc822c10bca2ac244c3da961c4c35ed94aa3249",
+    "size_bytes": 842236,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "168",
+    "duration": "7.000000"
   }
 ]

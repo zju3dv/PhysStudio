@@ -1,0 +1,5 @@
+{
+ "lily": {"seed":141, "length":96, "counts":[3,3], "stem":219, "leaf_count":10, "tilt":29, "sepals":0, "water":1.0, "stiffness":1.0},
+ "rose": {"seed":813, "length":52, "counts":[5,5,5,5,5,4,4,3], "stem":193, "leaf_count":4, "tilt":13, "sepals":5, "water":1.0, "stiffness":1.0},
+ "dahlia": {"seed":341, "length":62, "counts":[18,18,17,16,15,13,12,11,10,9,8,7,6,5,4], "stem":216, "leaf_count":3, "tilt":16, "sepals":10, "water":1.0, "stiffness":1.0}
+}
