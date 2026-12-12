@@ -1086,5 +1086,50 @@
     "r_frame_rate": "24/1",
     "nb_frames": "168",
     "duration": "7.000000"
+  },
+  {
+    "method": "black_holes",
+    "scene": "corona",
+    "label": "The Last Orbit",
+    "paper": "https://ebruneton.github.io/black_hole_shader/paper.pdf",
+    "video": "media/black_holes/corona.mp4",
+    "command": "python -m physstudio run black_holes corona --gpu 0",
+    "sha256": "2a939fe523d25ccbefa6be085dd78fc49b5b76b368ca2d863598311b7497b7f2",
+    "size_bytes": 3726458,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "216",
+    "duration": "9.000000"
+  },
+  {
+    "method": "black_holes",
+    "scene": "caustic",
+    "label": "Einstein Crossing",
+    "paper": "https://ebruneton.github.io/black_hole_shader/paper.pdf",
+    "video": "media/black_holes/caustic.mp4",
+    "command": "python -m physstudio run black_holes caustic --gpu 0",
+    "sha256": "b8e95dfda233430f342cd6130837ee65091c04dd07d665aeb2970afc5e05c8b8",
+    "size_bytes": 2968555,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "192",
+    "duration": "8.000000"
+  },
+  {
+    "method": "black_holes",
+    "scene": "binary",
+    "label": "Mutual Eclipse",
+    "paper": "https://ebruneton.github.io/black_hole_shader/paper.pdf",
+    "video": "media/black_holes/binary.mp4",
+    "command": "python -m physstudio run black_holes binary --gpu 0",
+    "sha256": "293cabc0516a12df475dbdafcbe92df1018b3457af13553ce1d744e0266b7f17",
+    "size_bytes": 3463404,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "288",
+    "duration": "12.000000"
   }
 ]

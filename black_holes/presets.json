@@ -1,0 +1,5 @@
+{
+  "corona": {"title":"The Last Orbit","frames":216,"seed":338,"masses":[1.0,0.0],"separation":0.0,"observer":77,"outer":[32.0,0.0],"duration":312.0,"field":[62,38],"elevation":[24.0,3.4],"azimuth":[-12.0,15.0],"roll":[-14.0,5.0]},
+  "caustic": {"title":"Einstein Crossing","frames":192,"seed":378,"masses":[1.0,0.0],"separation":0.0,"observer":28,"outer":[0.0,0.0],"duration":180.0,"field":[69,61],"elevation":[-3.2,3.2],"azimuth":[-20.0,20.0],"roll":[-13.0,14.0]},
+  "binary": {"title":"Mutual Eclipse","frames":288,"seed":424,"masses":[1.0,0.63],"separation":46.0,"observer":156,"outer":[17.4,20.0],"phase":[-0.13,3.20],"field":[93,92],"elevation":[13.0,4.4],"azimuth":[-1.0,1.0],"roll":[-9.0,7.0]}
+}

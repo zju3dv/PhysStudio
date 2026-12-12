@@ -35,6 +35,7 @@ SCENES = {
     "power_plastics": ("letters", "flush", "palm"),
     "dynamic_duo": ("honey", "sand", "boat"),
     "anthesis": ("lily", "rose", "dahlia"),
+    "black_holes": ("corona", "caustic", "binary"),
 }
 
 
@@ -53,6 +54,9 @@ def command(module, **options):
 
 def plan(args):
     out = args.output
+    if args.method == "black_holes":
+        return [command("black_holes.harness", scene=args.scene, output=out,
+                        gpu=args.gpu, frames=args.frames, width=args.width)]
     if args.method == "anthesis":
         return [command("anthesis.harness", scene=args.scene, output=out,
                         gpu=args.gpu, frames=args.frames, width=args.width)]
@@ -358,6 +362,13 @@ def main():
             parser.error("Anthesis requires 2 to 6145 frames for the default growth interval")
         if args.width is not None and (args.width < 64 or args.width % 32):
             parser.error("Choose a multiple of 32 at least 64 pixels wide")
+    if args.method == "black_holes":
+        from black_holes import validate
+
+        try:
+            validate([args.scene], args.frames, args.width, args.gpu)
+        except ValueError as e:
+            parser.error(str(e))
     args.output = (
         (args.output or ROOT / "outputs" / args.method / args.scene)
         .expanduser()

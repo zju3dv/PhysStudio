@@ -26,9 +26,10 @@ listed in [INSTALL.md](INSTALL.md).
 | Power Plastics | Three GPU pipelines, transport, finite walls, liquid topology, and full-resolution replay |
 | Dynamic Duo | Three GPU pipelines, contact, APIC transfer, journal bearing, recovery and full-resolution replay |
 | Anthesis | Three GPU pipelines, transport and bending controls, 504 states, OpenUSD export and full-resolution replay |
-| Launcher | All 69 presets with 66 prior command plans unchanged |
+| Black Holes | Three GPU pipelines, light paths, disk transport, orbit, 696 trajectory samples and full-resolution replay |
+| Launcher | All 72 presets with 69 prior command plans unchanged |
 | Downloads | ZIP extraction, CRC-checked cache, destination confinement; SuperSplat manifest, conversion, and camera setup |
-| Media | All 70 MP4s decoded with preview files and hashes verified, MeGAS full-frame looping preview |
+| Media | All 73 MP4s decoded with preview files and hashes verified, MeGAS full-frame looping preview |
 | Package | Wheel includes all method modules, reference attribution, and Plant Wilting, Ice Melting, and Fire-X GS runtime/download metadata |
 | Source | Python syntax, English text, portable paths, local documentation links |
 
@@ -61,6 +62,17 @@ Anthesis adds three seven-second films at 1280 × 720, each with 168
 frames at 24 fps. CRF 24 reduced the combined size from 11.01 MB to
 2.02 MB. Against Lanczos downscales of the 1080p masters, the lowest
 mean SSIM was 0.9902 and the lowest PSNR was 44.64 dB.
+
+Black Holes adds three 24 fps films at 1280 × 720. The clips retain all
+696 frames and their timestamps. The combined size fell from 58.94 MB
+to 10.16 MB. The measurements compare with Lanczos downscales of the
+1080p recordings.
+
+| Film | Frames | MB | CRF | Mean SSIM | PSNR |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| The Last Orbit | 216 | 3.73 | 21 | 0.9807 | 43.07 dB |
+| Einstein Crossing | 192 | 2.97 | 21 | 0.9815 | 43.49 dB |
+| Mutual Eclipse | 288 | 3.46 | 23 | 0.9831 | 43.15 dB |
 
 ## Method checks
 
@@ -240,3 +252,8 @@ the full recording audits, numerical checks and recovery tests.
 Anthesis passed the CPU and GPU checks. All 504 recorded states matched
 on replay. The [method validation](anthesis/VALIDATION.md) covers water
 supply, bending, rendering differences and the limits of layer contact.
+
+Black Holes passed the single-lens capture, escaped-ray, disk transport
+and orbit tests. All 18 replayed 1080p frames matched the recordings
+byte for byte. See [method validation](black_holes/VALIDATION.md) for
+the measured errors and the scope of the binary approximation.

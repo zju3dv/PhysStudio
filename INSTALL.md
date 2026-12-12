@@ -266,3 +266,21 @@ GPU rendering uses OptiX. Use `--gpu cpu` for both CPU simulation and
 rendering. A short run samples the entire bloom with the same 6,144
 transport steps. The optional OpenUSD exporter requires `usd-core==24.8`.
 See the [run guide](anthesis/README.md) for simulation controls and replay.
+
+## Black Holes
+
+Use the shared Linux environment with CUDA-enabled PyTorch, Warp,
+NumPy, SciPy and Pillow. To run only these films from the checkout,
+install the CUDA build of PyTorch above, then run
+`python -m pip install -r black_holes/requirements.txt`.
+Install a CUDA toolkit supporting your GPU, a compatible C++17 host
+compiler, FFmpeg with libx264 and ffprobe. Set `CUDA_HOME` to the toolkit
+root or put `nvcc` on PATH.
+
+```bash
+python -m physstudio run black_holes corona --gpu 0 --frames 5 --width 320 --output outputs/lens_test
+```
+
+The first run builds a local CUDA library and generates the background
+maps. Short previews keep the full trajectory and render its first frames.
+See the [run guide](black_holes/README.md) for replay and parallel rendering.

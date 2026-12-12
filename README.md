@@ -14,7 +14,8 @@
 [Gaussian Splashing](#gaussian-splashing) · [Water + Sand](#water-sand) · [EnliveningGS](#enliveninggs) · [Magnetic MPM](#magnetic-mpm)<br>
 [Capillary Contact](#capillary-contact) · [Ice Melting](#ice-melting) · [Fire-X GS](#fire-x-gs) · [Multi-fluid](#multi-fluid)<br>
 [Ice Solidification](#ice-solidification) · [Tree & Root Growth](#rhizomorph) · [Windy Trees](#windy-trees) · [Magnetic Rigid Bodies](#magnetic-rigid-bodies)<br>
-[Thin-Film Bubbles](#thin-film-bubbles) · [Robot Pouring](#robot-pouring) · [Power Plastics](#power-plastics) · [Dynamic Duo](#dynamic-duo) · [Anthesis](#anthesis)
+[Thin-Film Bubbles](#thin-film-bubbles) · [Robot Pouring](#robot-pouring) · [Power Plastics](#power-plastics)<br>
+[Dynamic Duo](#dynamic-duo) · [Anthesis](#anthesis) · [Black Holes](#black-holes)
 
 [**Get started**](INSTALL.md) &nbsp; / &nbsp; [**Download assets**](ASSETS.md) &nbsp; / &nbsp; [**Video gallery**](media/index.html)
 
@@ -441,6 +442,22 @@ Anthesis revisits three flowers from [Predictive 4D Generation with Latent State
 
 ---
 
+<a id="black-holes"></a>
+
+## <img src="media/project-icons/black-holes.svg" width="32" height="32" align="absmiddle" alt=""> Black Holes
+
+[Gravitational lensing](https://ebruneton.github.io/black_hole_shader/paper.pdf) bends the far side of a glowing disk into view, stretches a galaxy into an Einstein ring and turns one disk into multiple arcs as two black holes orbit.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/black_holes/corona.mp4"><img src="media/black_holes/corona.gif" width="360" alt="The Last Orbit"></a><br><b>The Last Orbit</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/black_holes/caustic.mp4"><img src="media/black_holes/caustic.gif" width="360" alt="Einstein Crossing"></a><br><b>Einstein Crossing</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/black_holes/binary.mp4"><img src="media/black_holes/binary.gif" width="360" alt="Mutual Eclipse"></a><br><b>Mutual Eclipse</b></td>
+</tr></table>
+
+[**Code & run guide →**](black_holes/README.md)
+
+---
+
 ## Run a demo
 
 See [installation](INSTALL.md) for the CUDA environment, then:
@@ -482,6 +499,7 @@ robot_pouring/       Batched Panda manipulation, Warp liquids, and RL interfaces
 power_plastics/       Volume-constrained foam cells, plastic flow, and liquid coupling
 dynamic_duo/          Coupled FEM and MPM for honey, sand, fabric, and a propeller boat
 anthesis/             Water transport, elastic petals, and flower opening
+black_holes/          Curved light paths, rotating disks and gravitational lensing
 physstudio/           Shared launcher, paths, and download utilities
 media/                Demo videos, animated previews, and an HTML gallery
 ```

@@ -167,3 +167,13 @@ informs the growth model. PhysStudio independently implements the Warp
 solver and generates all geometry, materials and footage. The optional
 [OpenUSD](https://openusd.org/) runtime is installed separately.
 [References and scope](anthesis/references/sources.json).
+
+[Black Holes](black_holes/README.md) uses the optical formulation described
+by [Perlick](https://link.springer.com/article/10.12942/lrr-2004-9).
+[Bruneton's report](https://ebruneton.github.io/black_hole_shader/paper.pdf)
+and [shader project](https://github.com/ebruneton/black_hole_shader) informed
+the rendering design. NASA Goddard's [single](https://svs.gsfc.nasa.gov/13326/)
+and [binary](https://svs.gsfc.nasa.gov/13831/) visualizations served as visual
+references. PhysStudio independently implements the solver and tracer and
+generates all footage and textures. No external shaders, lookup tables or
+NASA media are bundled. [References](black_holes/references/sources.json).

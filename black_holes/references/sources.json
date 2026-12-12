@@ -1,0 +1,31 @@
+{
+  "method": "Black Holes",
+  "implementation": "Original PhysStudio code and procedural imagery. No external shader, assets, tables or footage are bundled.",
+  "sources": [
+    {
+      "title": "Gravitational Lensing from a Spacetime Perspective",
+      "author": "Volker Perlick",
+      "url": "https://link.springer.com/article/10.12942/lrr-2004-9",
+      "role": "Optical metric and Schwarzschild lensing"
+    },
+    {
+      "title": "Real-time High-Quality Rendering of Non-Rotating Black Holes",
+      "author": "Eric Bruneton",
+      "url": "https://ebruneton.github.io/black_hole_shader/paper.pdf",
+      "project": "https://github.com/ebruneton/black_hole_shader",
+      "role": "Light bending, emission and image sampling background. PhysStudio directly integrates rays with RK4."
+    },
+    {
+      "title": "Black hole accretion disk visualization",
+      "author": "NASA Goddard Scientific Visualization Studio",
+      "url": "https://svs.gsfc.nasa.gov/13326/",
+      "role": "Visual reference for The Last Orbit"
+    },
+    {
+      "title": "Binary black hole visualization",
+      "author": "NASA Goddard Scientific Visualization Studio",
+      "url": "https://svs.gsfc.nasa.gov/13831/",
+      "role": "Visual reference for Mutual Eclipse"
+    }
+  ]
+}

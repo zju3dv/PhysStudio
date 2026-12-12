@@ -134,3 +134,9 @@ PhysStudio simulations. No scene download or pretrained weights are needed.
 relief maps and backgrounds locally from seeds. The three films come from
 the recorded Warp simulations. No model weights, photographs or scene
 downloads are needed. [Research references](anthesis/references/sources.json).
+
+[Black Holes](black_holes/README.md) generates the disk patterns, spiral
+galaxy and star panorama from seeds. All three films come from PhysStudio
+ray tracing. The first run caches about 129 MB of maps and previews under
+`data/black_holes/` or the data root selected above. No download is required.
+[References](black_holes/references/sources.json).
