@@ -36,6 +36,7 @@ SCENES = {
     "dynamic_duo": ("honey", "sand", "boat"),
     "anthesis": ("lily", "rose", "dahlia"),
     "black_holes": ("corona", "caustic", "binary"),
+    "anisompm": ("pork", "meat", "orange"),
 }
 
 
@@ -54,6 +55,9 @@ def command(module, **options):
 
 def plan(args):
     out = args.output
+    if args.method == "anisompm":
+        return [command("anisompm.harness", scene=args.scene, output=out,
+                        gpu=args.gpu, frames=args.frames, width=args.width)]
     if args.method == "black_holes":
         return [command("black_holes.harness", scene=args.scene, output=out,
                         gpu=args.gpu, frames=args.frames, width=args.width)]
@@ -288,6 +292,7 @@ def main():
             "bunny",
             "bonsai",
             "robot_pouring",
+            "anisompm",
             "all",
         ),
     )
@@ -311,6 +316,7 @@ def main():
                 "bunny",
                 "bonsai",
                 "robot_pouring",
+                "anisompm",
             )
             if args.asset == "all"
             else (args.asset,)
@@ -324,6 +330,8 @@ def main():
                 )
             elif asset in ("zohar", "lands_end", "calico"):
                 cmd = command("lava_gs.fetch", scene=asset)
+            elif asset == "anisompm":
+                cmd = command("anisompm.fetch")
             elif asset == "robot_pouring":
                 cmd = command("robot_pouring.fetch_assets")
             elif asset == "bonsai":
@@ -367,6 +375,13 @@ def main():
 
         try:
             validate([args.scene], args.frames, args.width, args.gpu)
+        except ValueError as e:
+            parser.error(str(e))
+    if args.method == "anisompm":
+        from anisompm import validate
+
+        try:
+            validate(args.scene, args.frames, args.width, args.gpu)
         except ValueError as e:
             parser.error(str(e))
     args.output = (

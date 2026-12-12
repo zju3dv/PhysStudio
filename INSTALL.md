@@ -284,3 +284,20 @@ python -m physstudio run black_holes corona --gpu 0 --frames 5 --width 320 --out
 The first run builds a local CUDA library and generates the background
 maps. Short previews keep the full trajectory and render its first frames.
 See the [run guide](black_holes/README.md) for replay and parallel rendering.
+
+## AnisoMPM
+
+Use Linux, Python 3.10, a CUDA-capable NVIDIA GPU and Blender 4.2.9 with
+Cycles. Install a C++17 compiler with OpenMP, Python development headers,
+Eigen 3, curl and FFmpeg with libx264 and ffprobe. The surface stage builds
+its extension inside the output directory. Set `CXX`, `EIGEN3_INCLUDE_DIR`
+or `BLENDER` to override `g++`, `/usr/include/eigen3` or `blender`.
+
+```bash
+python -m pip install -r anisompm/requirements.txt
+python -m physstudio fetch anisompm
+python -m physstudio run anisompm orange --gpu 0 --frames 4 --width 320 --output outputs/orange_test
+```
+
+Only Dongpo Pork and Beef need the download. The [run guide](anisompm/README.md)
+covers checkpoints, frame selection and rendering from a saved simulation.

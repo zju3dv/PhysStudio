@@ -18,6 +18,7 @@ excluded from Git. Set `PHYSSTUDIO_DATA_ROOT` to use another storage location.
 | Orchard scans | [Apple](https://polyhaven.com/a/food_apple_01), [leaf](https://polyhaven.com/a/dry_quiver_leaf), [bowl](https://polyhaven.com/a/wooden_bowl_02) · CC0 | Capillary Contact |
 | Stanford Bunny | [Stanford scan](https://graphics.stanford.edu/data/3Dscanrep/) · [Open3D mirror](https://github.com/isl-org/open3d_downloads/releases/download/20220201-data/BunnyMesh.ply) | Ice Melting |
 | Franka Panda and Google Sans | [Pinned Menagerie model](https://github.com/google-deepmind/mujoco_menagerie/tree/98a70c569c4c1b6da467a20012f766ee1f8dc521/franka_emika_panda) · [Google Sans](https://github.com/googlefonts/googlesans) | Robot Pouring |
+| Pork and beef meshes | [AnisoMPM data](https://github.com/penn-graphics-research/ziran2020#unzip-data) · [archive](https://drive.google.com/file/d/1f22ObJmiq8H1_YObTz5BuE4IAWLQhyuB/view) | Dongpo Pork, Beef |
 | Calico Basin | [SuperSplat model](https://superspl.at/scene/5d517144), tosolini · CC BY 4.0 | Lava, storms |
 
 ```bash
@@ -37,6 +38,7 @@ python -m physstudio fetch orchard
 python -m physstudio fetch bunny
 python -m physstudio fetch bonsai
 python -m physstudio fetch robot_pouring
+python -m physstudio fetch anisompm
 # Or download all listed assets:
 python -m physstudio fetch all
 ```
@@ -58,6 +60,7 @@ data/
   plant_wilting/source/{potted_plant,ficus,alocasia}/
   surface_tension/{food_apple_01,dry_quiver_leaf,wooden_bowl_02}/
   ice_melting/bunny.ply
+  anisompm/{porkBelly500k.mesh,meat_500k.mesh}
 ```
 
 Downloaded models and source data retain their upstream licenses and attribution.
@@ -140,3 +143,9 @@ galaxy and star panorama from seeds. All three films come from PhysStudio
 ray tracing. The first run caches about 129 MB of maps and previews under
 `data/black_holes/` or the data root selected above. No download is required.
 [References](black_holes/references/sources.json).
+
+[AnisoMPM](anisompm/README.md) verifies the authors' 181.85 MB ZIP and
+extracts only the pork and beef meshes. The [asset manifest](anisompm/references/assets.json)
+pins the archive and both files by byte count and SHA-256. For a local ZIP,
+run `python -m anisompm.fetch --archive /path/to/Data.zip`. Orange Slice
+generates its pulp, rind, membranes and juice sacs locally.

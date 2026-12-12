@@ -177,3 +177,20 @@ and [binary](https://svs.gsfc.nasa.gov/13831/) visualizations served as visual
 references. PhysStudio independently implements the solver and tracer and
 generates all footage and textures. No external shaders, lookup tables or
 NASA media are bundled. [References](black_holes/references/sources.json).
+
+## AnisoMPM
+
+- Joshuah Wolper, Yunuo Chen, Minchen Li, Yu Fang, Ziyin Qu, Jiecong Lu,
+  Meggie Cheng and Chenfanfu Jiang. [AnisoMPM: Animating Anisotropic Damage Mechanics](https://doi.org/10.1145/3386569.3392428).
+  The [project](https://joshuahwolper.com/anisompm) and the
+  [Ziran examples](https://github.com/penn-graphics-research/ziran2020/tree/5c52c26936b30d445e668cd7ef700bcbf9e6ff7e/Projects/anisofracture/examples)
+  informed the material laws, scene parameters and staging.
+- The pork and beef tetrahedral meshes come from the authors'
+  [additional data](https://github.com/penn-graphics-research/ziran2020#unzip-data).
+  The archive contains no explicit redistribution license. Fetch the data
+  separately and check the authors' terms before reuse. PhysStudio includes
+  its own Warp implementation, surface code and renders.
+- [Wang et al.](https://doi.org/10.1145/3340259) describe the underlying
+  fracture surface technique. Blender supplies Greg Zaal's CC0 studio
+  environment at render time. See [sources](anisompm/references/sources.json)
+  for the pinned references.

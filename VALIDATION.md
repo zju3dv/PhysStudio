@@ -27,9 +27,10 @@ listed in [INSTALL.md](INSTALL.md).
 | Dynamic Duo | Three GPU pipelines, contact, APIC transfer, journal bearing, recovery and full-resolution replay |
 | Anthesis | Three GPU pipelines, transport and bending controls, 504 states, OpenUSD export and full-resolution replay |
 | Black Holes | Three GPU pipelines, light paths, disk transport, orbit, 696 trajectory samples and full-resolution replay |
-| Launcher | All 72 presets with 69 prior command plans unchanged |
+| AnisoMPM | Three full-particle GPU runs, constitutive checks, 515 saved states and 12 full-resolution replay frames |
+| Launcher | All 75 presets with 72 prior command plans unchanged |
 | Downloads | ZIP extraction, CRC-checked cache, destination confinement; SuperSplat manifest, conversion, and camera setup |
-| Media | All 73 MP4s decoded with preview files and hashes verified, MeGAS full-frame looping preview |
+| Media | All 76 MP4s decoded with preview files and hashes verified, MeGAS full-frame looping preview |
 | Package | Wheel includes all method modules, reference attribution, and Plant Wilting, Ice Melting, and Fire-X GS runtime/download metadata |
 | Source | Python syntax, English text, portable paths, local documentation links |
 
@@ -73,6 +74,11 @@ to 10.16 MB. The measurements compare with Lanczos downscales of the
 | The Last Orbit | 216 | 3.73 | 21 | 0.9807 | 43.07 dB |
 | Einstein Crossing | 192 | 2.97 | 21 | 0.9815 | 43.49 dB |
 | Mutual Eclipse | 288 | 3.46 | 23 | 0.9831 | 43.15 dB |
+
+AnisoMPM adds 209, 120 and 120 frames at 24 fps in showcase order.
+The three 1280 × 720 H.264 clips total 6.79 MB, down from 29.10 MB for the
+1080p masters. Every presentation timestamp matches. Mean SSIM against the
+masters downsampled with Lanczos ranges from 0.9873 to 0.9898.
 
 ## Method checks
 
@@ -257,3 +263,9 @@ Black Holes passed the single-lens capture, escaped-ray, disk transport
 and orbit tests. All 18 replayed 1080p frames matched the recordings
 byte for byte. See [method validation](black_holes/VALIDATION.md) for
 the measured errors and the scope of the binary approximation.
+
+AnisoMPM completed four frames per scene through the launcher with the
+original settling intervals and particle counts. The surface reconstruction
+matched all three saved edge histories and the sampled mesh arrays exactly.
+See [method validation](anisompm/VALIDATION.md) for the numerical tests and
+replay comparison.

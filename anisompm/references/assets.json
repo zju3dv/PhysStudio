@@ -1,0 +1,21 @@
+{
+  "source": "https://github.com/penn-graphics-research/ziran2020/tree/5c52c26936b30d445e668cd7ef700bcbf9e6ff7e#unzip-data",
+  "archive": "https://drive.google.com/file/d/1f22ObJmiq8H1_YObTz5BuE4IAWLQhyuB/view",
+  "url": "https://drive.usercontent.google.com/download?id=1f22ObJmiq8H1_YObTz5BuE4IAWLQhyuB&export=download&confirm=t",
+  "bytes": 181846730,
+  "sha256": "09a6d942584d8be63aa5af67838238a4a99577e40c937328533af0ea2b71432a",
+  "meshes": {
+    "pork": {
+      "member": "AnisoMPM OpenSource Additional Files/Pork/porkBelly500k.mesh",
+      "points": 499999,
+      "bytes": 105023437,
+      "sha256": "03c78fce0c5ed250bc8d9530e39730d2116ac9137d2069dc767803a01d2181b3"
+    },
+    "meat": {
+      "member": "AnisoMPM OpenSource Additional Files/MeatTear/meat_500k.mesh",
+      "points": 500000,
+      "bytes": 102927857,
+      "sha256": "d78dfecfa130c2c1fc6b2013af98ccec6472df1e20da837e8e159bdeb9c181f9"
+    }
+  }
+}

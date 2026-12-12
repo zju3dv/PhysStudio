@@ -1131,5 +1131,50 @@
     "r_frame_rate": "24/1",
     "nb_frames": "288",
     "duration": "12.000000"
+  },
+  {
+    "method": "anisompm",
+    "scene": "pork",
+    "label": "Dongpo Pork",
+    "paper": "https://joshuahwolper.com/anisompm",
+    "video": "media/anisompm/pork.mp4",
+    "command": "python -m physstudio run anisompm pork --gpu 0",
+    "sha256": "a2d335dc722da63800b64740d4b3069e6869fda3ed0c6fb4ab771b2a6f012956",
+    "size_bytes": 2725132,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "8.708333",
+    "nb_frames": "209"
+  },
+  {
+    "method": "anisompm",
+    "scene": "meat",
+    "label": "Beef",
+    "paper": "https://joshuahwolper.com/anisompm",
+    "video": "media/anisompm/meat.mp4",
+    "command": "python -m physstudio run anisompm meat --gpu 0",
+    "sha256": "1a5d24481b2ebb3b09cdb933f141b40c2e88649a639dce9e9b77999132c2739b",
+    "size_bytes": 1938001,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "5.000000",
+    "nb_frames": "120"
+  },
+  {
+    "method": "anisompm",
+    "scene": "orange",
+    "label": "Orange Slice",
+    "paper": "https://joshuahwolper.com/anisompm",
+    "video": "media/anisompm/orange.mp4",
+    "command": "python -m physstudio run anisompm orange --gpu 0",
+    "sha256": "7969fc401a1cf9f70fb2fafde2655372514b227541f3b365d006f0af4504ce53",
+    "size_bytes": 2128055,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "5.000000",
+    "nb_frames": "120"
   }
 ]

@@ -1,0 +1,40 @@
+{
+  "paper": {
+    "title": "AnisoMPM: Animating Anisotropic Damage Mechanics",
+    "authors": [
+      "Joshuah Wolper",
+      "Yunuo Chen",
+      "Minchen Li",
+      "Yu Fang",
+      "Ziyin Qu",
+      "Jiecong Lu",
+      "Meggie Cheng",
+      "Chenfanfu Jiang"
+    ],
+    "venue": "ACM Transactions on Graphics 39(4), 2020",
+    "doi": "https://doi.org/10.1145/3386569.3392428",
+    "project": "https://joshuahwolper.com/anisompm",
+    "supplement": "https://drive.google.com/file/d/1uw6KnZzP3AlJfLE_Empg9kKzlXk72Rjf/view",
+    "video": "https://www.youtube.com/watch?v=eXJi7pkUZn0"
+  },
+  "examples": {
+    "url": "https://github.com/penn-graphics-research/ziran2020/tree/5c52c26936b30d445e668cd7ef700bcbf9e6ff7e/Projects/anisofracture/examples",
+    "files": [
+      "pork.h",
+      "meatproxy.h",
+      "orange.h"
+    ],
+    "use": "Material constants, reference frames, grip motion and scene dimensions. Input mesh checksums are in assets.json."
+  },
+  "surface": {
+    "title": "Simulation and Visualization of Ductile Fracture with the Material Point Method",
+    "doi": "https://doi.org/10.1145/3340259",
+    "paper": "https://stephaniewang.page/files/fracture_paper.pdf"
+  },
+  "lighting": {
+    "name": "studio.exr",
+    "author": "Greg Zaal, Poly Haven",
+    "license": "CC0",
+    "source": "Blender 4.2.9 studio lights"
+  }
+}

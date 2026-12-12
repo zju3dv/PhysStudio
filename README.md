@@ -15,7 +15,7 @@
 [Capillary Contact](#capillary-contact) · [Ice Melting](#ice-melting) · [Fire-X GS](#fire-x-gs) · [Multi-fluid](#multi-fluid)<br>
 [Ice Solidification](#ice-solidification) · [Tree & Root Growth](#rhizomorph) · [Windy Trees](#windy-trees) · [Magnetic Rigid Bodies](#magnetic-rigid-bodies)<br>
 [Thin-Film Bubbles](#thin-film-bubbles) · [Robot Pouring](#robot-pouring) · [Power Plastics](#power-plastics)<br>
-[Dynamic Duo](#dynamic-duo) · [Anthesis](#anthesis) · [Black Holes](#black-holes)
+[Dynamic Duo](#dynamic-duo) · [Anthesis](#anthesis) · [Black Holes](#black-holes) · [AnisoMPM](#anisompm)
 
 [**Get started**](INSTALL.md) &nbsp; / &nbsp; [**Download assets**](ASSETS.md) &nbsp; / &nbsp; [**Video gallery**](media/index.html)
 
@@ -458,6 +458,22 @@ Anthesis revisits three flowers from [Predictive 4D Generation with Latent State
 
 ---
 
+<a id="anisompm"></a>
+
+## <img src="media/project-icons/anisompm.svg" width="32" height="32" align="absmiddle" alt=""> AnisoMPM
+
+[AnisoMPM](https://joshuahwolper.com/anisompm) shows how fibers guide a tear as chopsticks lift a layer of pork belly, a press pulls beef apart and two forks split an orange slice.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/anisompm/pork.mp4"><img src="media/anisompm/pork.gif" width="360" alt="Dongpo Pork"></a><br><b>Dongpo Pork</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/anisompm/meat.mp4"><img src="media/anisompm/meat.gif" width="360" alt="Beef"></a><br><b>Beef</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/anisompm/orange.mp4"><img src="media/anisompm/orange.gif" width="360" alt="Orange Slice"></a><br><b>Orange Slice</b></td>
+</tr></table>
+
+[**Code & run guide →**](anisompm/README.md)
+
+---
+
 ## Run a demo
 
 See [installation](INSTALL.md) for the CUDA environment, then:
@@ -500,6 +516,7 @@ power_plastics/       Volume-constrained foam cells, plastic flow, and liquid co
 dynamic_duo/          Coupled FEM and MPM for honey, sand, fabric, and a propeller boat
 anthesis/             Water transport, elastic petals, and flower opening
 black_holes/          Curved light paths, rotating disks and gravitational lensing
+anisompm/             Fiber-guided fracture and evolving crack surfaces
 physstudio/           Shared launcher, paths, and download utilities
 media/                Demo videos, animated previews, and an HTML gallery
 ```

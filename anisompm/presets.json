@@ -1,0 +1,53 @@
+{
+  "pork": {
+    "title": "Dongpo Pork",
+    "particles": 499999,
+    "first": 144,
+    "frames": 209,
+    "simulation_end": 352,
+    "settings": {},
+    "surface": {
+      "steps": 24,
+      "mix": 0.297,
+      "rough": 0.73,
+      "rest_steps": 14
+    },
+    "samples": 80,
+    "threshold": 0.011
+  },
+  "meat": {
+    "title": "Beef",
+    "particles": 500000,
+    "first": 12,
+    "frames": 120,
+    "simulation_end": 144,
+    "settings": {
+      "fps": 48
+    },
+    "surface": {},
+    "samples": 80,
+    "threshold": 0.011
+  },
+  "orange": {
+    "title": "Orange Slice",
+    "particles": 80000,
+    "first": 0,
+    "frames": 120,
+    "simulation_end": 160,
+    "settings": {
+      "fps": 48,
+      "dt_max": 0.00036,
+      "right": [
+        0.11,
+        -0.14,
+        -0.12,
+        0.19
+      ]
+    },
+    "surface": {
+      "skin": "skin_regular.npz"
+    },
+    "samples": 96,
+    "threshold": 0.009
+  }
+}
