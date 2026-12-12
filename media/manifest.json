@@ -11,7 +11,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "240",
     "duration": "8.000000",
-    "sha256": "81a6dd762c3c2e23b39db2ff4c0dfa5a7d4d14e500f13a7d4db6d96d856cba66"
+    "sha256": "8c88ffb19fb4c61c7f72af674d4115020f19c7686bc569f6f852c39221d14ae5",
+    "size_bytes": 2193178
   },
   {
     "method": "thunder_gs",
@@ -25,7 +26,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "240",
     "duration": "8.000000",
-    "sha256": "9f4c4eb0fbee3d5b68277e52de227ae06060ece5091f8c9271f5b0e35fb69c40"
+    "sha256": "330ccb7a633e216437fa79e38832371b5a88611866c561df955b583278f7ba4d",
+    "size_bytes": 2848230
   },
   {
     "method": "thunder_gs",
@@ -39,7 +41,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "240",
     "duration": "8.000000",
-    "sha256": "d11034de8ee991dfef1ec3056f9c934626852bf07685e517de5b2d085fe539c9"
+    "sha256": "b4910e9b8038a5cb6a110eabf421c2408be03bf8f69c44b0c8519debd67aeadf",
+    "size_bytes": 2810247
   },
   {
     "method": "storm_gs",
@@ -53,7 +56,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "240",
     "duration": "8.000000",
-    "sha256": "b6c10c6f417ecb83b1b59f6b00092c1981bcfdce344921a13a6501934bb12eb4"
+    "sha256": "878ce22cea9e22ed47e7ce5d059eae82f4b37d88e93e450f31ef2ce3198c8587",
+    "size_bytes": 3518671
   },
   {
     "method": "storm_gs",
@@ -67,7 +71,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "240",
     "duration": "8.000000",
-    "sha256": "dde4a8784dc2b402665d7d3aa6bbfecf1528e936db066b0bc8aa0076133e5b80"
+    "sha256": "d82b99afe83399b35e335d3c1b471a77907a84d0976c255c84f71f92ae4f3b0d",
+    "size_bytes": 1998080
   },
   {
     "method": "storm_gs",
@@ -81,7 +86,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "240",
     "duration": "8.000000",
-    "sha256": "7e03450650a68394ce3c972f09db914c7d5929d169449133bdaa8aa79b81ed9f"
+    "sha256": "2a76623635178df4fd71ed0029ff5fa49ef08ec5cc3b6d966e8a393400fcfd0d",
+    "size_bytes": 2915205
   },
   {
     "method": "lava_gs",
@@ -95,7 +101,8 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "db21a2693d8479ebf8a6dfe5a7cc786a6d28594119664645ef1d1b771770e844"
+    "sha256": "012d37f20f33625c25a6c8df57e08b1615e98b9df345df8496d95801fe402885",
+    "size_bytes": 6988475
   },
   {
     "method": "lava_gs",
@@ -109,7 +116,8 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "9c2e6b2d4c60166692aab63021b6afcf093b6223ea07a4b82c84e0f33592f6ad"
+    "sha256": "c9823ff690061625e6e4595091e0baae8aae85f1c40d8f6f6a11c5bbb15dfb28",
+    "size_bytes": 8697534
   },
   {
     "method": "lava_gs",
@@ -123,7 +131,8 @@
     "r_frame_rate": "30/1",
     "duration": "5.033333",
     "nb_frames": "151",
-    "sha256": "748ae883b0a1212d0e2ffa88365858f830df90ec5feb9629da6163fa63a50f65"
+    "sha256": "4b2e16fe3200bce12d263b506234e89fbbeeab4c9bf674edbd2fc4a094a8e0bc",
+    "size_bytes": 3864986
   },
   {
     "method": "snowy_gs",
@@ -137,7 +146,8 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "7624e0385199bfb78a7a05be112f8837465d827a69f07c6573e3605f06edf556"
+    "sha256": "794066a92630ec8bfe5075f80ac1beb36d03e27e44ba2762a4e637ee12de57d4",
+    "size_bytes": 8042049
   },
   {
     "method": "snowy_gs",
@@ -151,7 +161,8 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "17217d35441fa90818171b78930de848fd80f786eb529ce4d0fae08ca4a8e11b"
+    "sha256": "dd7c8c059c4e97396f4bfc6bfce63cc15c6b48f8c7da68c2d74d2e74f7c1a40b",
+    "size_bytes": 2691797
   },
   {
     "method": "snowy_gs",
@@ -165,7 +176,8 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "2143142b442ec340100790f95595edaf95a36d220f22583f48e1df45fa691965"
+    "sha256": "2b765b954fa85fbd97999c3b5e3e1e3fb854ff342e46a4e0a50bebfd47b83b24",
+    "size_bytes": 4876545
   },
   {
     "method": "rainy_gs",
@@ -179,7 +191,8 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "d40c953309ccdb1e5c575bd0c84bc6f52cac4f0775feb8fefaec1443c1c2e31f"
+    "sha256": "c02868b363cb2b9db090d3088e5a5ecc475ee71b62d5881545fb3dff6ae0af81",
+    "size_bytes": 8164673
   },
   {
     "method": "rainy_gs",
@@ -193,7 +206,8 @@
     "r_frame_rate": "30/1",
     "duration": "6.000000",
     "nb_frames": "180",
-    "sha256": "94e5f076e6dae6662471cb6ea763eed4a0c268e7052991b3196fb26c8e2d336c"
+    "sha256": "fe3ca3ed1533a74aacba77fa82da98996fe0f194c1f0c68f804695b47d9ca82b",
+    "size_bytes": 2602492
   },
   {
     "method": "rainy_gs",
@@ -207,7 +221,8 @@
     "r_frame_rate": "30/1",
     "duration": "6.000000",
     "nb_frames": "180",
-    "sha256": "b8a18fe1af693fe49965e08b8d97aeecbf8198dd8cf5fa688599213526d3a2b6"
+    "sha256": "458fbe2791982fd0186188bbebb4a55c9ad4c16d4aba94b3f51aac1d2348e374",
+    "size_bytes": 3296472
   },
   {
     "method": "plant_wilting",
@@ -221,7 +236,7 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "95e7dbcd7c65f910046f5509fde11fa89298f0e2af31f58131a82fd7f04d66c5",
+    "sha256": "3288aeab48c01e0188c90a0a3d4d29523930bb4e9e769c254ebf784bffe39148",
     "preview": {
       "format": "gif",
       "width": 640,
@@ -229,7 +244,8 @@
       "fps": 12,
       "loop": 0,
       "layout": "Full frame: Gaussian appearance, local water content, and water-loss curve"
-    }
+    },
+    "size_bytes": 1048759
   },
   {
     "method": "plant_wilting",
@@ -243,7 +259,7 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "50b0638664fbebaac8af7b01b4da012e89b07d37ad4ca698796bf4bce92088fe",
+    "sha256": "7be0bfc2b3beff2a8ef4e0db7ea2c13f0af1d828c02490d580154e4e8273e69e",
     "preview": {
       "format": "gif",
       "width": 640,
@@ -251,7 +267,8 @@
       "fps": 12,
       "loop": 0,
       "layout": "Full frame: Gaussian appearance, local water content, and water-loss curve"
-    }
+    },
+    "size_bytes": 1365921
   },
   {
     "method": "plant_wilting",
@@ -265,7 +282,7 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "b0c7f024ae90023c73a736ac1bbacb388e228e0add9b0d2accb4147d64eb14e5",
+    "sha256": "b980a7b6204fb9236c547c5bdc3af13e8a3cea3f3dd05d7793b2da3e34495a95",
     "preview": {
       "format": "gif",
       "width": 640,
@@ -273,7 +290,8 @@
       "fps": 12,
       "loop": 0,
       "layout": "Full frame: Gaussian appearance, local water content, and water-loss curve"
-    }
+    },
+    "size_bytes": 1131316
   },
   {
     "method": "megas",
@@ -310,7 +328,8 @@
     "r_frame_rate": "30/1",
     "duration": "6.000000",
     "nb_frames": "180",
-    "sha256": "52ae71e893cd5a921becd9fba38a2d019ed5071219eefe2e73baea40519f3466"
+    "sha256": "c6705292b9c1ac43f85bcac1973ea480c225c6b77bcda8a15e23b89fd1a4662d",
+    "size_bytes": 1777371
   },
   {
     "method": "gaussian_splashing",
@@ -324,7 +343,8 @@
     "r_frame_rate": "30/1",
     "duration": "6.000000",
     "nb_frames": "180",
-    "sha256": "58a2a6cb6f76f27e4a44a276e6c447b9bdba63d24f870c4a89ad10f8627e5e44"
+    "sha256": "07d351ad437c5dc8a57aaeb81cc988c8bfa241c356ee1a6362a033cd2292ddc0",
+    "size_bytes": 2116484
   },
   {
     "method": "gaussian_splashing",
@@ -338,7 +358,8 @@
     "r_frame_rate": "30/1",
     "duration": "6.000000",
     "nb_frames": "180",
-    "sha256": "813caf52e532fb11d48bdc58dd71085e593b426f5f761b0d236328e60796fdfd"
+    "sha256": "5907d482cd89084de72286248fb6c62bb8b6d3048883f19093860c9cbc6b050d",
+    "size_bytes": 1383030
   },
   {
     "method": "water_sand",
@@ -352,7 +373,8 @@
     "r_frame_rate": "30/1",
     "duration": "6.000000",
     "nb_frames": "180",
-    "sha256": "c6126cad63331b4ab1834d4dbc8e37e3be1d6a41a9b1e202a6b59a19e81d6a08"
+    "sha256": "59896beb215c1b375a115d8481c120b0a8d26488d9be92b16ef42c36c0237f49",
+    "size_bytes": 3445276
   },
   {
     "method": "water_sand",
@@ -366,7 +388,8 @@
     "r_frame_rate": "30/1",
     "duration": "6.000000",
     "nb_frames": "180",
-    "sha256": "7a90f7e5aefc4ad59d2bddf19263cea649d0fe48912fc5e90248b89e43f8b513"
+    "sha256": "3f3e840f4841b5b7ab2beb4b8a280918ee8a8f11466c08598a979ab5816de174",
+    "size_bytes": 7066834
   },
   {
     "method": "water_sand",
@@ -380,7 +403,8 @@
     "r_frame_rate": "30/1",
     "duration": "6.000000",
     "nb_frames": "180",
-    "sha256": "82f4efc4170451bcc947b9f3f5f65d6b911e9330f8e481d711c398e2b432524a"
+    "sha256": "b5f255125cf0076786f00d2b271687bd73406eb70934c3548ade919fe2842575",
+    "size_bytes": 4418031
   },
   {
     "method": "enlivening_gs",
@@ -394,7 +418,8 @@
     "r_frame_rate": "30/1",
     "duration": "4.233333",
     "nb_frames": "127",
-    "sha256": "59ba03031a61a7b08fed1392a3dcf0897790b94810a9296cd87582dc78df0a3a"
+    "sha256": "e3c0b7063ca32337d34c389e43d7fd85bd542eba050cb3c9cd69c0b83c7b7e85",
+    "size_bytes": 1018823
   },
   {
     "method": "enlivening_gs",
@@ -408,7 +433,8 @@
     "r_frame_rate": "30/1",
     "duration": "4.233333",
     "nb_frames": "127",
-    "sha256": "48c8dc80d77bdc09ae13abf2d372ef544e73c3a48f1a98bfead693cc2eea8119"
+    "sha256": "d49f0f62ad47dfaccf6335245b0f64a126cf73cc1547e2c55075892b03b4d86d",
+    "size_bytes": 1353203
   },
   {
     "method": "enlivening_gs",
@@ -422,7 +448,8 @@
     "r_frame_rate": "30/1",
     "duration": "4.233333",
     "nb_frames": "127",
-    "sha256": "51d9cea5a1982435b427a4aed531a100dd17c1bd4e6d1d5e0f28b431bc1f61d2"
+    "sha256": "a3b809775263ba292b98218109c76829ee190e47520af48e699a07d360057461",
+    "size_bytes": 1192348
   },
   {
     "method": "magnetic_mpm",
@@ -436,7 +463,8 @@
     "r_frame_rate": "30/1",
     "duration": "6.033333",
     "nb_frames": "181",
-    "sha256": "c3c831b4280060a55fe6e42d31123d2128271e8010a36f567e12ace377308973"
+    "sha256": "d13c59c036434a8b5190f79b05a319de0f94e55b6031e8a4546f0a0463f71c2c",
+    "size_bytes": 585413
   },
   {
     "method": "magnetic_mpm",
@@ -450,7 +478,8 @@
     "r_frame_rate": "30/1",
     "duration": "6.033333",
     "nb_frames": "181",
-    "sha256": "dcecdd8c3efeb4bbcc123a510c67cc0f708e58ede0e12d46db84fd0c08f63737"
+    "sha256": "f3ab53b9d469676146bcd12006f7ebac28904be64bc35447a106dc4ec70ee1a6",
+    "size_bytes": 585774
   },
   {
     "method": "magnetic_mpm",
@@ -464,7 +493,8 @@
     "r_frame_rate": "30/1",
     "duration": "6.033333",
     "nb_frames": "181",
-    "sha256": "6b21558d5e1d802fee507251f44364871cddfb0103d413e25b752ae35a84dfbc"
+    "sha256": "3be0dde719dade1b695e5d809e0abeac315db41ae68179f0da829b56617451fd",
+    "size_bytes": 628333
   },
   {
     "method": "surface_tension",
@@ -478,7 +508,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "180",
     "duration": "6.000000",
-    "sha256": "aa88738c5743ca5acbf5d63c181d534553d15d48b8228e854cb38059e49b3ebc"
+    "sha256": "491c26eab1e768df9bd07e6057b0e5f371f91e6b59153c18163a60cc65a4b54c",
+    "size_bytes": 2261004
   },
   {
     "method": "surface_tension",
@@ -492,7 +523,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "240",
     "duration": "8.000000",
-    "sha256": "38b27bf20fc30ecc2660a4831017a353a00985a51498dce1e0b855d6fc2c6504"
+    "sha256": "9de833adbf55ddd9c09b884550c30810cfe1a200847ff8276f6e71ed78236d14",
+    "size_bytes": 2165492
   },
   {
     "method": "surface_tension",
@@ -506,7 +538,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "240",
     "duration": "8.000000",
-    "sha256": "16218daf2dfaf40c3461dbc07ca1bfd5e6a983dc8d7352a7b6fa5b2aa180e0bf"
+    "sha256": "124ecc8a5f4cbb55a22d8bac65f014adc7558ab0e1aef4b0d9927a1e6f0aa8ec",
+    "size_bytes": 2479621
   },
   {
     "method": "ice_melting",
@@ -520,7 +553,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "240",
     "duration": "8.000000",
-    "sha256": "f0e8f5b622f735663ad9d5c96f8a19b6be1e414a92106f50f0ded75d83b97018"
+    "sha256": "efffae2a383bbb363e17564f946fbfb79ea5335285d0db7366f636cdeadf4f1c",
+    "size_bytes": 3439615
   },
   {
     "method": "ice_melting",
@@ -534,7 +568,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "240",
     "duration": "8.000000",
-    "sha256": "5efa0830c12d0a6e5734618f8172c8130582b77d5970c3d369a6a7fd4c3a6729"
+    "sha256": "75f8c585da4f57035ee368cbbed04eac8401c083400c2238e60f1e6a13c6f36e",
+    "size_bytes": 1622654
   },
   {
     "method": "ice_melting",
@@ -548,7 +583,8 @@
     "r_frame_rate": "30/1",
     "nb_frames": "240",
     "duration": "8.000000",
-    "sha256": "3a5abdd1de192f38c2a8d47dd0f31dead93dcf6e48784596871aa914ed61e972"
+    "sha256": "c740ca2a10f39bcf6fd692ca3b90fe8d0c5c3dd903b7df659d735868c495ee24",
+    "size_bytes": 4361801
   },
   {
     "method": "firex_gs",
@@ -557,12 +593,13 @@
     "paper": "https://helgewrede.github.io/firex/",
     "video": "media/firex_gs/firewoods.mp4",
     "command": "python -m physstudio run firex firewoods --gpu 0",
-    "sha256": "bf2ab9a6f66d24cff8633d1d2d18310d735c9b73e2b53c733f9184f79a52d4b9",
+    "sha256": "47f4ea400715c65580577636b5ff8e256d7756cf1650a0826c0edc1652825d59",
     "width": 1280,
     "height": 800,
     "r_frame_rate": "30/1",
     "duration": "14.000000",
-    "nb_frames": "420"
+    "nb_frames": "420",
+    "size_bytes": 5386097
   },
   {
     "method": "firex_gs",
@@ -571,12 +608,13 @@
     "paper": "https://helgewrede.github.io/firex/",
     "video": "media/firex_gs/playground.mp4",
     "command": "python -m physstudio run firex playground --gpu 0",
-    "sha256": "456daef7f95a05eca451952b596e488e4b3d7ac136ae8022fb786e8f253605a7",
+    "sha256": "bf9793a68e03f043f31b83d302df03c547a4461671573cc523fc59c87bdbc79c",
     "width": 1280,
     "height": 800,
     "r_frame_rate": "30/1",
     "duration": "15.000000",
-    "nb_frames": "450"
+    "nb_frames": "450",
+    "size_bytes": 7135491
   },
   {
     "method": "firex_gs",
@@ -585,12 +623,13 @@
     "paper": "https://helgewrede.github.io/firex/",
     "video": "media/firex_gs/bonsai.mp4",
     "command": "python -m physstudio run firex bonsai --gpu 0",
-    "sha256": "3bc593b99ef20d2ec79d60b64f19f97b24ec6f5ce579a9c02b45f5c281a46fe1",
+    "sha256": "dec6152c06c142f214b9829477edba4041ff5240726b187411fe0db059a1f81f",
     "width": 1280,
     "height": 800,
     "r_frame_rate": "30/1",
     "duration": "15.000000",
-    "nb_frames": "450"
+    "nb_frames": "450",
+    "size_bytes": 9492157
   },
   {
     "method": "implicit_mixture",
@@ -599,12 +638,13 @@
     "paper": "https://doi.org/10.1145/3610548.3618215",
     "video": "media/implicit_mixture/tea_brewing.mp4",
     "command": "python -m physstudio run mixture tea --gpu 0",
-    "sha256": "e4563db11aa917fa53ed7ac952a5c084c362f563598610a1d547ff049a20f336",
+    "sha256": "57010e9336102a23f561c69c543e8f6e6ebf342da32641c340efce6fd8acece0",
     "width": 1280,
     "height": 800,
     "r_frame_rate": "24/1",
     "nb_frames": "241",
-    "duration": "10.042000"
+    "duration": "10.042000",
+    "size_bytes": 1319181
   },
   {
     "method": "implicit_mixture",
@@ -613,12 +653,13 @@
     "paper": "https://doi.org/10.1145/3610548.3618215",
     "video": "media/implicit_mixture/density_inversion.mp4",
     "command": "python -m physstudio run mixture separation --gpu 0",
-    "sha256": "55e2f755e98ec718c2ebe7de2432ce33cdcd5b4521103e844073d33908578066",
+    "sha256": "f65b4dfb7daf7b955a017499409915341245e193e76c7592f66717880a6f4f61",
     "width": 1280,
     "height": 800,
     "r_frame_rate": "24/1",
     "nb_frames": "121",
-    "duration": "5.042000"
+    "duration": "5.042000",
+    "size_bytes": 1160241
   },
   {
     "method": "implicit_mixture",
@@ -627,12 +668,13 @@
     "paper": "https://doi.org/10.1145/3610548.3618215",
     "video": "media/implicit_mixture/chromatic_collision.mp4",
     "command": "python -m physstudio run mixture collision --gpu 0",
-    "sha256": "51a99cba8ce343704aeffdff325c09bc5684cbee611777af061d60883909b878",
+    "sha256": "c72fcd1b25b3dafe23574010d84d30e46e772987e841b10ebcc6ff092ba627a1",
     "width": 1280,
     "height": 800,
     "r_frame_rate": "24/1",
     "nb_frames": "121",
-    "duration": "5.042000"
+    "duration": "5.042000",
+    "size_bytes": 1107296
   },
   {
     "method": "ice_solidification",
@@ -641,12 +683,13 @@
     "paper": "https://doi.org/10.1016/j.jcp.2004.11.039",
     "video": "media/ice_solidification/cold_finger.mp4",
     "command": "python -m physstudio run freezing cold_finger --gpu 0",
-    "sha256": "41841f931c37025d800a20ab3dd43c6eac650a46ad44bf37f9fd707620655ade",
+    "sha256": "ed07c027d38b177066da964515d05197bf27740169ccd974556cfadd4a542a05",
     "width": 1280,
     "height": 800,
     "r_frame_rate": "30/1",
     "nb_frames": "181",
-    "duration": "6.034000"
+    "duration": "6.034000",
+    "size_bytes": 3512631
   },
   {
     "method": "ice_solidification",
@@ -655,12 +698,13 @@
     "paper": "https://doi.org/10.1016/j.jcp.2004.11.039",
     "video": "media/ice_solidification/cascade.mp4",
     "command": "python -m physstudio run freezing cascade --gpu 0",
-    "sha256": "4c6dec1ecd96ce8de1105d780c4f16b92c87ecc4134571c61c9bd1edf64c42d1",
+    "sha256": "b54a7b40debfbc5a188a5af317d302cd4ea5383fbefc9095e0f6b57902025a7b",
     "width": 1280,
     "height": 800,
     "r_frame_rate": "30/1",
     "nb_frames": "241",
-    "duration": "8.034000"
+    "duration": "8.034000",
+    "size_bytes": 1893661
   },
   {
     "method": "ice_solidification",
@@ -669,12 +713,13 @@
     "paper": "https://doi.org/10.1016/j.jcp.2004.11.039",
     "video": "media/ice_solidification/ice_cast.mp4",
     "command": "python -m physstudio run freezing ice_cast --gpu 0",
-    "sha256": "7159136abf9740c2a1df303645ef73b23552782c5cd885fcf6d162efc46dc9ca",
+    "sha256": "f02898cc8062c5f079d83a199d90d1b7e305d2f745590b6e679a31d8289c7795",
     "width": 1280,
     "height": 800,
     "r_frame_rate": "30/1",
     "nb_frames": "241",
-    "duration": "8.034000"
+    "duration": "8.034000",
+    "size_bytes": 1825183
   },
   {
     "method": "rhizomorph",
@@ -688,7 +733,8 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "4c59905e532ec839a7183ffb05b000ddc1566a07906e7c9852a1010d3da60185"
+    "sha256": "447f2b654c09a51adc058e1a9da1f85fce0c56c99825ca52b9405008ece056a7",
+    "size_bytes": 1720372
   },
   {
     "method": "rhizomorph",
@@ -702,7 +748,8 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "4eb5d45b6ad283008052c890bc1ba89fcf6f36d9f6b0fd0a61f538cfc4261a07"
+    "sha256": "ac66bb50e0a81d0bfd23c68db1dec920180f810ed777dd8dcdba414ffb25c1b4",
+    "size_bytes": 2153965
   },
   {
     "method": "rhizomorph",
@@ -716,7 +763,8 @@
     "r_frame_rate": "30/1",
     "duration": "8.000000",
     "nb_frames": "240",
-    "sha256": "db51dbd2a6e7357f9b491f24d1f92dffe4801b40328adef9130163747fc9b169"
+    "sha256": "7a3c67743ab369ef3fd56f40eec929e8afd781dbb6629ba01feebfc45e31783a",
+    "size_bytes": 1942708
   },
   {
     "method": "windy_trees",
@@ -725,13 +773,13 @@
     "paper": "https://storage.googleapis.com/pirk.io/projects/windy_trees/index.html",
     "video": "media/windy_trees/oak_taproot.mp4",
     "command": "python -m physstudio run windy_trees oak_taproot --gpu 0",
-    "sha256": "1be50a38f50a84cac6c221428d8f807a549788d817d7d4a05d3249af37c64e01",
+    "sha256": "e917c894902d049e0a8fa5e84aa5398f45e5d53ee8693db618bf6367987b3179",
     "width": 1280,
     "height": 720,
     "r_frame_rate": "30/1",
     "nb_frames": "301",
     "duration": "10.034000",
-    "size_bytes": 8134166
+    "size_bytes": 6731139
   },
   {
     "method": "windy_trees",
@@ -740,13 +788,13 @@
     "paper": "https://storage.googleapis.com/pirk.io/projects/windy_trees/index.html",
     "video": "media/windy_trees/maple_heart.mp4",
     "command": "python -m physstudio run windy_trees maple_heart --gpu 0",
-    "sha256": "4e4ed81215f31fc559668cfac35c00a1329ca4ceebcc38f4c270b64326ba3034",
+    "sha256": "ef6cf938dfdeb71e7e7bf5c907924a93570921c8f33992402a8baaba83908347",
     "width": 1280,
     "height": 720,
     "r_frame_rate": "30/1",
     "nb_frames": "301",
     "duration": "10.034000",
-    "size_bytes": 10880187
+    "size_bytes": 8713628
   },
   {
     "method": "windy_trees",
@@ -755,13 +803,13 @@
     "paper": "https://storage.googleapis.com/pirk.io/projects/windy_trees/index.html",
     "video": "media/windy_trees/birch_lateral.mp4",
     "command": "python -m physstudio run windy_trees birch_lateral --gpu 0",
-    "sha256": "e6531e7a33dd874c50dd59c9e9a9630c0b47cc079e4761b8d66eb69a33d14063",
+    "sha256": "bf0e1c977039cf941cafb77a4c4b0caa39594d98f604a26ce295e427d241b2fd",
     "width": 1280,
     "height": 720,
     "r_frame_rate": "30/1",
     "nb_frames": "301",
     "duration": "10.034000",
-    "size_bytes": 8867117
+    "size_bytes": 7269333
   },
   {
     "method": "magnetic_rigid",
@@ -770,8 +818,8 @@
     "paper": "https://doi.org/10.1111/cgf.15185",
     "video": "media/magnetic_rigid/compass_garden.mp4",
     "command": "python -m physstudio run magnetic_rigid compass_garden --gpu 0",
-    "sha256": "b2aa47eeb9adf217acd37c1278526bd6fd181a5ba64f3f33f137cd177bbcd044",
-    "size_bytes": 2827268,
+    "sha256": "bf3984a484d30978a72e072254115123f3757a401d269b15be5b03a06a03d65f",
+    "size_bytes": 1809824,
     "width": 1280,
     "height": 720,
     "r_frame_rate": "30/1",
@@ -785,8 +833,8 @@
     "paper": "https://doi.org/10.1111/cgf.15185",
     "video": "media/magnetic_rigid/magnetic_globe.mp4",
     "command": "python -m physstudio run magnetic_rigid magnetic_globe --gpu 0",
-    "sha256": "f7b6197bbc3350f8ef53464c5198047af247bfa2fe5ace853be4461281462ab9",
-    "size_bytes": 1343477,
+    "sha256": "2b0fab093b45a8732f6c05aa795bc720cf60edf21a09e9f6af177e4d683f623a",
+    "size_bytes": 997720,
     "width": 1280,
     "height": 720,
     "r_frame_rate": "30/1",
@@ -800,8 +848,8 @@
     "paper": "https://doi.org/10.1111/cgf.15185",
     "video": "media/magnetic_rigid/magnetic_crane.mp4",
     "command": "python -m physstudio run magnetic_rigid magnetic_crane --gpu 0",
-    "sha256": "b2aed88d944c5236936641df0d5aefd63c47b37fd1749de257d8cc9343c6450d",
-    "size_bytes": 1602052,
+    "sha256": "85a261659505b14fa569af478cb448c2c88ad458ed4b7befc1ee59270b33eb0e",
+    "size_bytes": 1119917,
     "width": 1280,
     "height": 720,
     "r_frame_rate": "30/1",
@@ -830,8 +878,8 @@
     "paper": "https://doi.org/10.1145/3528223.3530174",
     "video": "media/melp_thin_film/driven_bubble.mp4",
     "command": "python -m physstudio run thin_film driven_bubble --gpu 0",
-    "sha256": "dedf3749f63bc10ad326ef2fe28c425856045cff1c7d7062de1a24599c980944",
-    "size_bytes": 1270279,
+    "sha256": "b48a2deff18771902edc4eedf49125f6a5ac9d72a00b40bb834ccefcafabb680",
+    "size_bytes": 934492,
     "width": 1280,
     "height": 720,
     "r_frame_rate": "30/1",
@@ -845,8 +893,8 @@
     "paper": "https://doi.org/10.1145/3528223.3530174",
     "video": "media/melp_thin_film/bubble_collision.mp4",
     "command": "python -m physstudio run thin_film bubble_collision --gpu 0",
-    "sha256": "f348543199ed9608ddf38560fecf0f8c2a62203fe3d4dfe8802b77f329ff5f2d",
-    "size_bytes": 1172244,
+    "sha256": "a77a6860a688dd9efad8df20d2b07b45bdfd35b170d8d2a849f1bdc5079b1fe3",
+    "size_bytes": 887021,
     "width": 1280,
     "height": 720,
     "r_frame_rate": "30/1",
@@ -861,8 +909,8 @@
     "project": "https://github.com/google-deepmind/mujoco_warp",
     "video": "media/robot_pouring/flower.mp4",
     "command": "python -m physstudio run robot_pouring flower --gpu 0",
-    "sha256": "c28b477a3a8260c2100b8a8e5919fe0b87ed32be9cc6528ec54d6cf5fad0037d",
-    "size_bytes": 969953,
+    "sha256": "552c88af761c0c40fdba714eba926fe64e945934e1bd2689e9cfa2d5dfa743d4",
+    "size_bytes": 705299,
     "width": 1280,
     "height": 720,
     "r_frame_rate": "25/1",
@@ -903,5 +951,95 @@
     "nb_frames": "232",
     "duration": "9.280000",
     "controller": "reference"
+  },
+  {
+    "method": "power_plastics",
+    "scene": "letters",
+    "label": "Bubble Letters",
+    "paper": "https://doi.org/10.1145/3618344",
+    "video": "media/power_plastics/letters.mp4",
+    "command": "python -m physstudio run power_plastics letters --gpu 0",
+    "sha256": "edf8f80bd6af2eccf109b247f490fa718dde01a789b309e4aa50251acce0aa61",
+    "size_bytes": 3056935,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "144",
+    "duration": "6.000000"
+  },
+  {
+    "method": "power_plastics",
+    "scene": "flush",
+    "label": "Water and Foam",
+    "paper": "https://doi.org/10.1145/3618344",
+    "video": "media/power_plastics/flush.mp4",
+    "command": "python -m physstudio run power_plastics flush --gpu 0",
+    "sha256": "ccafb57f4e36b061b897a8db9fd9d17088bfc8893e15671267a7340f1c89f16b",
+    "size_bytes": 4256413,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "144",
+    "duration": "6.000000"
+  },
+  {
+    "method": "power_plastics",
+    "scene": "palm",
+    "label": "Dropping Bubbles",
+    "paper": "https://doi.org/10.1145/3618344",
+    "video": "media/power_plastics/palm.mp4",
+    "command": "python -m physstudio run power_plastics palm --gpu 0",
+    "sha256": "1aa0865e60cded08219b21697bac637bd0faac9f70d161d546bb607314e0e153",
+    "size_bytes": 1703115,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "144",
+    "duration": "6.000000"
+  },
+  {
+    "method": "dynamic_duo",
+    "scene": "honey",
+    "label": "Honey on Chintz",
+    "paper": "https://doi.org/10.1145/3641519.3657449",
+    "video": "media/dynamic_duo/honey.mp4",
+    "command": "python -m physstudio run dynamic_duo honey --gpu 0",
+    "sha256": "7ad262121d7302e5860b770334f6192c38b5575e140cccf27a5724dfe9673ee7",
+    "size_bytes": 4958064,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "288",
+    "duration": "12.000000"
+  },
+  {
+    "method": "dynamic_duo",
+    "scene": "sand",
+    "label": "Colored Sand",
+    "paper": "https://doi.org/10.1145/3641519.3657449",
+    "video": "media/dynamic_duo/sand.mp4",
+    "command": "python -m physstudio run dynamic_duo sand --gpu 0",
+    "sha256": "a912353f3920cd0203ef74173aae1f740f4951b3949fabc17a96e13290611e98",
+    "size_bytes": 2292465,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "144",
+    "duration": "6.000000"
+  },
+  {
+    "method": "dynamic_duo",
+    "scene": "boat",
+    "label": "Bronze Launch",
+    "paper": "https://doi.org/10.1145/3641519.3657449",
+    "video": "media/dynamic_duo/boat.mp4",
+    "command": "python -m physstudio run dynamic_duo boat --gpu 0",
+    "sha256": "5e08060fc2c169cc239758b5673f8219f600fd8bf5d132e0f8af7aca0953f3de",
+    "size_bytes": 847748,
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "nb_frames": "240",
+    "duration": "10.000000"
   }
 ]

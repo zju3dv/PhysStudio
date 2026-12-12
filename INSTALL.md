@@ -214,3 +214,39 @@ Torch and Gymnasium APIs, PPO commands, environment variables and staged replay
 are in [Robot Pouring](robot_pouring/README.md). `--frames` saves a shorter prefix
 at full 2,272-particle resolution and unchanged 25 Hz controls, including frame
 zero. The three videos use the reference controller.
+
+[Power Plastics](power_plastics/README.md) uses the shared Warp environment,
+PyMCubes for the hand surface, a C++17 compiler with OpenMP, FFmpeg with
+libx264 and the [OptiX 7.7 headers](https://github.com/NVIDIA/optix-dev/tree/v7.7.0).
+The tracer was built on Linux with CUDA Toolkit 12.1 and a compatible NVIDIA
+driver. Set `CUDA_HOME` for this command if your default toolkit differs.
+
+```bash
+python -m pip install -r power_plastics/requirements.txt
+git clone --branch v7.7.0 --depth 1 https://github.com/NVIDIA/optix-dev.git .cache/optix-dev
+export OPTIX_ROOT="$PWD/.cache/optix-dev"
+python -m physstudio run power_plastics letters --frames 3 --width 320 --gpu 0
+```
+
+The three scenes are procedural. A short run preserves resolution, the
+timestep, future particle births and the camera path. Use a width divisible
+by 32 for 16:9 output. The [run guide](power_plastics/README.md) covers
+simulation-only use, resuming, rendering and video encoding.
+
+## Dynamic Duo
+
+Use the base Python environment, a C++17 compiler, Eigen 3 headers and a
+CUDA toolkit with nvcc. For film output, install Blender 4.0.2 with Cycles
+and OptiX support, plus FFmpeg with libx264 and ffprobe. The first run
+compiles the native solver locally. No asset download is needed.
+
+```bash
+python -m pip install -r dynamic_duo/requirements.txt
+export CUDA_HOME="$(dirname "$(dirname "$(command -v nvcc)")")"
+export BLENDER="$(command -v blender)"
+python -m physstudio run dynamic_duo boat --frames 3 --width 320 --gpu 0 --output outputs/duo_test
+```
+
+Set `EIGEN3_INCLUDE_DIR` if the headers are outside `/usr/include/eigen3`.
+The [run guide](dynamic_duo/README.md) covers the three presets, checkpoint
+recovery, the alternate full-tank camera and the staged workflow.

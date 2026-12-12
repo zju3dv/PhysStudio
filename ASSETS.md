@@ -116,3 +116,16 @@ in `data/robot_pouring/franka_emika_panda/`; fonts live in
 `data/robot_pouring/fonts/`. Both respect `PHYSSTUDIO_DATA_ROOT`. Cup, vessels,
 plant and studio geometry are procedural. [Asset pins](robot_pouring/references/panda_assets.json) ·
 [Font pins](robot_pouring/references/fonts.json).
+
+[Power Plastics](power_plastics/README.md) builds the letter strokes,
+hexagonal glass, liquid inlet, ceramic bowl, open hand and lighting in code.
+The presets include all seeds and material settings. No scene download is
+required. The renderer needs separately installed [OptiX headers](INSTALL.md).
+All three videos and their previews come from PhysStudio simulations.
+[References](power_plastics/references/sources.json).
+
+[Dynamic Duo](dynamic_duo/README.md) builds the cloth meshes and cutouts,
+floral print, silk, tartan, sand, water tank, hull and marine screw locally.
+The presets include seeds and material settings. The animations come from
+PhysStudio simulations. No scene download or pretrained weights are needed.
+[Research references](dynamic_duo/references/sources.json).

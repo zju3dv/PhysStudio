@@ -85,6 +85,6 @@ three-frame prefixes agree within 4.1e-13 m in position and 1.2e-10 m/s in veloc
 Nine frozen frames rendered at 1280 x 720 and 48 samples differ by at most one
 8-bit channel level, with mean differences below 0.000054.
 
-The three showcase MP4s are byte-identical to the accepted videos. Every frame
-of their 96-frame looping GIF previews decodes. Existing 54 launcher plans,
-55 media records and 21 README showcase sections remain unchanged.
+The three original files matched the accepted video hashes before
+[gallery compression](../VALIDATION.md#gallery-encoding). Every frame of the
+96-frame looping GIF previews decodes.

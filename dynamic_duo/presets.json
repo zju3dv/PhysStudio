@@ -1,0 +1,48 @@
+{
+  "honey": {
+    "dx": 0.0023,
+    "stream_radius": 0.012,
+    "aspect": 2.75,
+    "speed": 1.15,
+    "viscosity": 72.0,
+    "pour": 1.1,
+    "steps": 700,
+    "cells": 144,
+    "cells_y": 66,
+    "frames": 144
+  },
+  "sand": {
+    "cells": 40,
+    "dx": 0.0066,
+    "vents": 8,
+    "ring": 0.08,
+    "opening": 0.025,
+    "friction_angle": 24.0,
+    "mu": 0.24,
+    "release": 1.16,
+    "lift_z": 0.378,
+    "close": 0.895,
+    "steps": 1080,
+    "lift_start": 0.054,
+    "lift_end": 0.825,
+    "jitter": 0.26,
+    "lattice_angle": 27.0,
+    "wall_friction": 0.835,
+    "pile_top": 0.202,
+    "grain_radius": 0.054,
+    "self_start": 0.33,
+    "max_iter": 1920,
+    "frames": 144
+  },
+  "boat": {
+    "steps": 956,
+    "frames": 240,
+    "coast_start": 1.32,
+    "coast_end": 1.64
+  },
+  "friction": {
+    "high": 1.1,
+    "mid": 0.44,
+    "low": 0.045
+  }
+}

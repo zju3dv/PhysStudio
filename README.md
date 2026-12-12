@@ -13,8 +13,8 @@
 [DiffWind](#diffwind) · [Plant Wilting](#plant-wilting) · [PhysSkin](#physskin) · [MeGAS](#megas)<br>
 [Gaussian Splashing](#gaussian-splashing) · [Water + Sand](#water-sand) · [EnliveningGS](#enliveninggs) · [Magnetic MPM](#magnetic-mpm)<br>
 [Capillary Contact](#capillary-contact) · [Ice Melting](#ice-melting) · [Fire-X GS](#fire-x-gs) · [Multi-fluid](#multi-fluid)<br>
-[Ice Solidification](#ice-solidification) · [Tree & Root Growth](#rhizomorph) · [Windy Trees](#windy-trees)<br>
-[Magnetic Rigid Bodies](#magnetic-rigid-bodies) · [Thin-Film Bubbles](#thin-film-bubbles) · [Robot Pouring](#robot-pouring)
+[Ice Solidification](#ice-solidification) · [Tree & Root Growth](#rhizomorph) · [Windy Trees](#windy-trees) · [Magnetic Rigid Bodies](#magnetic-rigid-bodies)<br>
+[Thin-Film Bubbles](#thin-film-bubbles) · [Robot Pouring](#robot-pouring) · [Power Plastics](#power-plastics) · [Dynamic Duo](#dynamic-duo)
 
 [**Get started**](INSTALL.md) &nbsp; / &nbsp; [**Download assets**](ASSETS.md) &nbsp; / &nbsp; [**Video gallery**](media/index.html)
 
@@ -393,6 +393,38 @@ Water + Sand combines [Volume-Preserving LBM-MPM Coupling for Air-Water-Sand Mix
 
 ---
 
+<a id="power-plastics"></a>
+
+## <img src="media/project-icons/power-plastics.svg" width="32" height="32" align="absmiddle" alt=""> Power Plastics
+
+[Power Plastics](https://doi.org/10.1145/3618344) models how individual bubbles share films as foam folds over a hand, settles in a glass, and spills over the rim of a bowl.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/power_plastics/letters.mp4"><img src="media/power_plastics/letters.gif" width="360" alt="Bubble Letters"></a><br><b>Bubble Letters</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/power_plastics/flush.mp4"><img src="media/power_plastics/flush.gif" width="360" alt="Water and Foam"></a><br><b>Water and Foam</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/power_plastics/palm.mp4"><img src="media/power_plastics/palm.gif" width="360" alt="Dropping Bubbles"></a><br><b>Dropping Bubbles</b></td>
+</tr></table>
+
+[**Code & run guide →**](power_plastics/README.md)
+
+---
+
+<a id="dynamic-duo"></a>
+
+## <img src="media/project-icons/dynamic-duo.svg" width="32" height="32" align="absmiddle" alt=""> Dynamic Duo
+
+[A Dynamic Duo of Finite Elements and Material Points](https://doi.org/10.1145/3641519.3657449) couples solids and flowing materials as honey folds onto fabric, sand pours through a lifted cloth, and a spinning propeller drives a boat through water.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/dynamic_duo/honey.mp4"><img src="media/dynamic_duo/honey.gif" width="360" alt="Honey on Chintz"></a><br><b>Honey on Chintz</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/dynamic_duo/sand.mp4"><img src="media/dynamic_duo/sand.gif" width="360" alt="Colored Sand"></a><br><b>Colored Sand</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/dynamic_duo/boat.mp4"><img src="media/dynamic_duo/boat.gif" width="360" alt="Bronze Launch"></a><br><b>Bronze Launch</b></td>
+</tr></table>
+
+[**Code & run guide →**](dynamic_duo/README.md)
+
+---
+
 ## Run a demo
 
 See [installation](INSTALL.md) for the CUDA environment, then:
@@ -431,6 +463,8 @@ windy_trees/          Two-way SPH wind, elastic branches, and air-particle paths
 magnetic_rigid/       Coupled rigid contact, dipole fields, and induced magnetization
 melp_thin_film/       Moving thin films, capillary recoil, and bubble contact
 robot_pouring/       Batched Panda manipulation, Warp liquids, and RL interfaces
+power_plastics/       Volume-constrained foam cells, plastic flow, and liquid coupling
+dynamic_duo/          Coupled FEM and MPM for honey, sand, fabric, and a propeller boat
 physstudio/           Shared launcher, paths, and download utilities
 media/                Demo videos, animated previews, and an HTML gallery
 ```

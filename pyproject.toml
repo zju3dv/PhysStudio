@@ -12,13 +12,17 @@ license = "Apache-2.0 AND MIT AND BSD-2-Clause AND BSD-3-Clause"
 license-files = ["LICENSE", "NOTICE", "THIRD_PARTY.md", "*/LICENSE.reference"]
 dependencies = ["torch>=2.4,<2.5", "numpy==1.26.4", "scipy==1.14.0", "Pillow==10.4.0", "plyfile==1.1", "warp-lang==1.6.2", "gsplat==1.5.3", "osqp==1.0.5", "ninja==1.11.1.3", "trimesh==4.5.3", "matplotlib>=3.7,<4"]
 
+[project.optional-dependencies]
+power_plastics = ["PyMCubes==0.1.6"]
+
 [project.scripts]
 physstudio = "physstudio.__main__:main"
 
 [tool.setuptools.packages.find]
-include = ["physstudio*", "rainy_gs*", "gaussian_splashing*", "enlivening_gs*", "magnetic_mpm*", "snowy_gs*", "lava_gs*", "water_sand*", "plant_wilting*", "storm_gs*", "thunder_gs*", "surface_tension*", "ice_melting*", "firex_gs*", "implicit_mixture*", "ice_solidification*", "rhizomorph*", "windy_trees*", "magnetic_rigid*", "melp_thin_film*", "robot_pouring*"]
+include = ["physstudio*", "rainy_gs*", "gaussian_splashing*", "enlivening_gs*", "magnetic_mpm*", "snowy_gs*", "lava_gs*", "water_sand*", "plant_wilting*", "storm_gs*", "thunder_gs*", "surface_tension*", "ice_melting*", "firex_gs*", "implicit_mixture*", "ice_solidification*", "rhizomorph*", "windy_trees*", "magnetic_rigid*", "melp_thin_film*", "robot_pouring*", "power_plastics*", "dynamic_duo*"]
 
 [tool.setuptools.package-data]
+dynamic_duo = ["README.md", "METHOD.md", "VALIDATION.md", "requirements.txt", "presets.json", "references/*.json", "*.cpp", "*.cu"]
 rainy_gs = ["configs/*.json"]
 lava_gs = ["configs/*.json"]
 water_sand = ["LICENSE.reference", "references/*.json", "README.md"]
@@ -40,5 +44,7 @@ windy_trees = ["references/*.json", "requirements.txt", "dense_wind.json", "READ
 magnetic_rigid = ["references/*.json", "requirements.txt", "README.md", "METHOD.md", "VALIDATION.md"]
 
 melp_thin_film = ["references/*.json", "requirements.txt", "README.md", "METHOD.md", "VALIDATION.md"]
+
+power_plastics = ["README.md", "METHOD.md", "VALIDATION.md", "references/*.json", "requirements.txt", "simulation/*.json", "rendering/*.json", "rendering/*.cpp", "rendering/*.h", "rendering/*.cu", "surface/*.cpp"]
 
 robot_pouring = ["references/*.json", "references/*.txt", "LICENSE.reference", "requirements*.txt", "README.md", "METHOD.md", "VALIDATION.md"]

@@ -90,5 +90,5 @@ are unchanged, with only launcher and portable-path additions.
 Nine frozen-state frames were rendered at 1280 x 720 and 32 samples and compared
 with the accepted images. Mean absolute channel differences are below 0.018
 on the 0–255 scale. Eight frames differ by at most one level; two channels in
-the initial crane frame differ by two. All three published MP4s retain the
-accepted SHA-256 hashes, and every frame of each GIF preview decodes.
+the initial crane frame differ by two. All three original MP4 hashes were verified before
+[gallery compression](../VALIDATION.md#gallery-encoding). Every GIF frame decodes.

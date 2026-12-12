@@ -32,6 +32,8 @@ SCENES = {
     "magnetic_rigid": ("compass_garden", "magnetic_crane", "magnetic_globe"),
     "thin_film": ("giant_recoil", "driven_bubble", "bubble_collision"),
     "robot_pouring": ("basin", "precision", "flower"),
+    "power_plastics": ("letters", "flush", "palm"),
+    "dynamic_duo": ("honey", "sand", "boat"),
 }
 
 
@@ -50,6 +52,12 @@ def command(module, **options):
 
 def plan(args):
     out = args.output
+    if args.method == "dynamic_duo":
+        return [command("dynamic_duo.harness", scene=args.scene, output=out,
+                        gpu=args.gpu, frames=args.frames, width=args.width)]
+    if args.method == "power_plastics":
+        return [command("power_plastics.harness", scene=args.scene, output=out,
+                        gpu=args.gpu, frames=args.frames, width=args.width)]
     if args.method == "robot_pouring":
         return [command("robot_pouring.harness", scene=args.scene, output=out,
                         gpu=args.gpu, frames=args.frames, width=args.width)]
@@ -330,6 +338,17 @@ def main():
         parser.error("This method requires at least two frames")
     if args.width is not None and (args.width < 32 or args.width % 2):
         parser.error("--width must be even and at least 32")
+    if args.method == "power_plastics":
+        if args.frames is not None and args.frames > 144:
+            parser.error("Power Plastics supports up to 144 recorded frames")
+        if args.width is not None and args.width % 32:
+            parser.error("Power Plastics uses a 16:9 frame with even dimensions. Choose a multiple of 32")
+    if args.method == "dynamic_duo":
+        limit = 240 if args.scene == "boat" else 144
+        if args.frames is not None and not 2 <= args.frames <= limit:
+            parser.error(f"Dynamic Duo requires 2 to {limit} frames per shot")
+        if args.width is not None and args.width % 32:
+            parser.error("Choose a multiple of 32 for an even 16:9 frame")
     args.output = (
         (args.output or ROOT / "outputs" / args.method / args.scene)
         .expanduser()

@@ -23,11 +23,43 @@ listed in [INSTALL.md](INSTALL.md).
 | Magnetic Rigid Bodies | Three public pipelines, magnetic/contact checks, full audits and frozen-state rendering |
 | Thin-Film Bubbles | Three public pipelines, conservative transfers, implicit operators, continuous contact, full audits and frozen-state rendering |
 | Robot Pouring | CPU MuJoCo parity, liquid/load balance, independent resets, Gymnasium API, three public pipelines and frozen-state rendering |
-| Launcher | All 60 presets; existing 57 command plans unchanged by the Robot Pouring addition |
+| Power Plastics | Three GPU pipelines, transport, finite walls, liquid topology, and full-resolution replay |
+| Dynamic Duo | Three GPU pipelines, contact, APIC transfer, journal bearing, recovery and full-resolution replay |
+| Launcher | All 66 presets with 63 prior command plans unchanged |
 | Downloads | ZIP extraction, CRC-checked cache, destination confinement; SuperSplat manifest, conversion, and camera setup |
-| Media | All 61 MP4s decoded; preview files and hashes verified; MeGAS full-frame looping preview |
+| Media | All 67 MP4s decoded with preview files and hashes verified, MeGAS full-frame looping preview |
 | Package | Wheel includes all method modules, reference attribution, and Plant Wilting, Ice Melting, and Fire-X GS runtime/download metadata |
 | Source | Python syntax, English text, portable paths, local documentation links |
+
+## Gallery encoding
+
+The gallery uses fast-start H.264. We re-encoded 57 existing videos with
+libx264 at CRF 19–21 and kept their original frame counts, dimensions,
+presentation timestamps and color tags. The 61 earlier MP4s now occupy
+182.50 MB, down from 248.39 MB. The three additional Power Plastics clips
+add 9.02 MB. Original GIF and JPG previews are unchanged.
+
+Across the 57 re-encodes, the minimum per-video mean SSIM was 0.9852 and
+the minimum PSNR was 42.34 dB, measured on decoded YUV against
+the previous MP4s. This is lossy compression. The official MeGAS video,
+Giant Bubble Recoil, Basin Transfer and Precision Pour retain their original
+files. The [manifest](media/manifest.json) records current hashes.
+
+Dynamic Duo adds three full-length 24 fps H.264 videos at 1280 × 720,
+using 8.10 MB in total compared with 40.02 MB for the 1080p masters.
+The comparison below measures compression against Lanczos downscales
+of the masters at the same output resolution.
+
+| Film | Frames | MB | CRF | Mean SSIM | PSNR |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Honey on Chintz | 288 | 4.96 | 22 | 0.9860 | 41.70 dB |
+| Colored Sand | 144 | 2.29 | 22 | 0.9882 | 42.51 dB |
+| Bronze Launch | 240 | 0.85 | 25 | 0.9927 | 47.13 dB |
+
+## Method checks
+
+The original release checks below refer to the files at each method’s
+introduction, before gallery compression.
 
 End-to-end checks render two video frames; Rhizomorph runs its complete 180-step
 development trajectory. The Playground
@@ -184,5 +216,17 @@ Render resumes preserve PNGs and reject changed settings. A 128-transition
 PPO check updates and reloads a policy; task convergence is not established.
 The wheel includes all 26 method files, notices and asset pins; installed-wheel
 imports pass, and the existing 315 package files remain unchanged except for
-the separately updated launcher. The three showcase MP4s retain the reviewed
-Google Sans typography and exact video hashes. [Method validation](robot_pouring/VALIDATION.md).
+the separately updated launcher. The three showcase videos retain the reviewed
+Google Sans typography. [Method validation](robot_pouring/VALIDATION.md).
+
+Power Plastics ran each preset for three frames through the public
+launcher, including numerical and film checks, OptiX rendering and full H.264
+decoding. The simulations use the same initialization as the complete
+144-frame recordings. The [method validation](power_plastics/VALIDATION.md)
+includes numerical tolerances and frozen-state comparisons.
+
+Dynamic Duo ran three samples per shot through the launcher and checked
+all five simulation prefixes against their recordings. Four full-resolution
+renders from saved states differed by less than 0.05 on average per 8-bit
+color channel. See [method validation](dynamic_duo/VALIDATION.md) for
+the full recording audits, numerical checks and recovery tests.

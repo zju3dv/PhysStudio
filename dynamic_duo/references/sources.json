@@ -1,0 +1,28 @@
+{
+  "title": "A Dynamic Duo of Finite Elements and Material Points",
+  "authors": [
+    "Xuan Li",
+    "Minchen Li",
+    "Xuchen Han",
+    "Huamin Wang",
+    "Yin Yang",
+    "Chenfanfu Jiang"
+  ],
+  "venue": "ACM SIGGRAPH 2024 Conference Papers",
+  "publication": "https://doi.org/10.1145/3641519.3657449",
+  "paper": "https://xuan-li.github.io/pdf/publications/li2024dynamicduo.pdf",
+  "video": "https://www.youtube.com/watch?v=qSDfoOZwFpo",
+  "figures": {
+    "honey": [
+      1,
+      6
+    ],
+    "sand": [
+      9
+    ],
+    "boat": [
+      4
+    ]
+  },
+  "scope": "Independent implementation and original procedural scenes. The paper and video serve as research references."
+}

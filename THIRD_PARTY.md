@@ -140,3 +140,21 @@ Cycles rendering. The videos use Google Sans by the Google Sans Project Authors;
 font downloads retain the [SIL Open Font License](robot_pouring/references/GoogleSans-OFL.txt).
 Robot meshes and font binaries are downloaded separately and are not bundled.
 [Source metadata](robot_pouring/references/sources.json).
+
+[Power Plastics](https://doi.org/10.1145/3618344) is by Ziyin Qu, Minchen Li,
+Yin Yang, Chenfanfu Jiang and Fernando de Goes. PhysStudio independently
+implements the solver in Warp, the surface reconstruction in C++ and
+the renderer in CUDA and OptiX. See the [algorithm and video references](power_plastics/references/sources.json).
+[NVIDIA OptiX headers](https://github.com/NVIDIA/optix-dev/tree/v7.7.0)
+and [PyMCubes](https://github.com/pmneila/PyMCubes) are installed separately
+under their upstream terms. The authors’ video serves as a visual reference.
+All featured meshes and frames were generated here.
+
+[A Dynamic Duo of Finite Elements and Material Points](https://doi.org/10.1145/3641519.3657449)
+is by Xuan Li, Minchen Li, Xuchen Han, Huamin Wang, Yin Yang and Chenfanfu
+Jiang. PhysStudio implements the method independently in Warp, C++ and CUDA.
+The authors’ paper and film inform the experiments and visual design.
+PhysStudio generates all geometry, textures and frames. [Eigen](https://eigen.tuxfamily.org/),
+[Blender](https://www.blender.org/) and [FFmpeg](https://ffmpeg.org/) are
+separate runtime tools and libraries under their respective licenses.
+[References](dynamic_duo/references/sources.json).
