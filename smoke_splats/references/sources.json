@@ -1,0 +1,38 @@
+{
+  "paper": {
+    "title": "LagrangianSplats: Divergence-Free Transport of Gaussian Primitives for Fluid Reconstruction",
+    "authors": [
+      "Ningxiao Tao",
+      "Baoquan Chen",
+      "Mengyu Chu"
+    ],
+    "doi": "https://doi.org/10.1145/3799902.3811188",
+    "project": "https://taoningxiao.github.io/lagrangiansplats/",
+    "preprint": "https://arxiv.org/abs/2605.09299",
+    "video": "https://drive.google.com/file/d/1tIE-u1iUoxtvsYSlITk23rTcN2kQwP-6/view"
+  },
+  "reference_implementation": {
+    "url": "https://github.com/taoningxiao/LagrangianSplats/tree/180f61a8b56a39f3a71df168c54c87669081acff",
+    "use": "Reference for Gaussian transport and visual composition. No upstream code, frames or saved parameters are distributed."
+  },
+  "interpolation": "https://www.cs.ucr.edu/~craigs/papers/2021-div-free/paper.pdf",
+  "runtime": [
+    {
+      "name": "Warp",
+      "version": "1.6.2",
+      "url": "https://github.com/NVIDIA/warp"
+    },
+    {
+      "name": "gsplat",
+      "version": "1.5.3",
+      "url": "https://github.com/nerfstudio-project/gsplat"
+    },
+    {
+      "name": "Blender",
+      "version": "4.2.9 LTS",
+      "url": "https://www.blender.org/download/lts/4-2/",
+      "license": "https://www.blender.org/about/license/",
+      "use": "Generate the closed Suzanne obstacle locally from mesh.primitive_monkey_add."
+    }
+  ]
+}

@@ -28,9 +28,10 @@ listed in [INSTALL.md](INSTALL.md).
 | Anthesis | Three GPU pipelines, transport and bending controls, 504 states, OpenUSD export and full-resolution replay |
 | Black Holes | Three GPU pipelines, light paths, disk transport, orbit, 696 trajectory samples and full-resolution replay |
 | AnisoMPM | Three full-particle GPU runs, constitutive checks, 515 saved states and 12 full-resolution replay frames |
-| Launcher | All 75 presets with 72 prior command plans unchanged |
+| Smoke Splats | Three forward GPU runs at full grid resolution, Gaussian projection and MP4 encoding |
+| Launcher | All 78 presets with 75 prior command plans unchanged |
 | Downloads | ZIP extraction, CRC-checked cache, destination confinement; SuperSplat manifest, conversion, and camera setup |
-| Media | All 76 MP4s decoded with preview files and hashes verified, MeGAS full-frame looping preview |
+| Media | All 79 MP4s with preview files and hashes verified, MeGAS full-frame looping preview |
 | Package | Wheel includes all method modules, reference attribution, and Plant Wilting, Ice Melting, and Fire-X GS runtime/download metadata |
 | Source | Python syntax, English text, portable paths, local documentation links |
 
@@ -79,6 +80,10 @@ AnisoMPM adds 209, 120 and 120 frames at 24 fps in showcase order.
 The three 1280 × 720 H.264 clips total 6.79 MB, down from 29.10 MB for the
 1080p masters. Every presentation timestamp matches. Mean SSIM against the
 masters downsampled with Lanczos ranges from 0.9873 to 0.9898.
+
+Smoke Splats adds three 960 × 1080 H.264 movies totaling 3.24 MB. Each
+contains 216 frames at 30 fps. The gallery uses the original encodes and
+the GIFs and posters derive from those files.
 
 ## Method checks
 
@@ -269,3 +274,8 @@ original settling intervals and particle counts. The surface reconstruction
 matched all three saved edge histories and the sampled mesh arrays exactly.
 See [method validation](anisompm/VALIDATION.md) for the numerical tests and
 replay comparison.
+
+Smoke Splats ran four movie frames per scene through the launcher at
+320 × 360. The grid, emission rates, time steps and camera timing match the
+full scenes. See the [smoke checks](smoke_splats/VALIDATION.md) for the
+recorded flow and solid-boundary diagnostics.

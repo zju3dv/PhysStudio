@@ -37,6 +37,7 @@ SCENES = {
     "anthesis": ("lily", "rose", "dahlia"),
     "black_holes": ("corona", "caustic", "binary"),
     "anisompm": ("pork", "meat", "orange"),
+    "smoke_splats": ("suzanne", "sphere", "biplume"),
 }
 
 
@@ -57,6 +58,9 @@ def plan(args):
     out = args.output
     if args.method == "anisompm":
         return [command("anisompm.harness", scene=args.scene, output=out,
+                        gpu=args.gpu, frames=args.frames, width=args.width)]
+    if args.method == "smoke_splats":
+        return [command("smoke_splats.harness", scene=args.scene, output=out,
                         gpu=args.gpu, frames=args.frames, width=args.width)]
     if args.method == "black_holes":
         return [command("black_holes.harness", scene=args.scene, output=out,
@@ -379,6 +383,13 @@ def main():
             parser.error(str(e))
     if args.method == "anisompm":
         from anisompm import validate
+
+        try:
+            validate(args.scene, args.frames, args.width, args.gpu)
+        except ValueError as e:
+            parser.error(str(e))
+    if args.method == "smoke_splats":
+        from smoke_splats import validate
 
         try:
             validate(args.scene, args.frames, args.width, args.gpu)

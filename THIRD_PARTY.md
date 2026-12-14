@@ -194,3 +194,18 @@ NASA media are bundled. [References](black_holes/references/sources.json).
   fracture surface technique. Blender supplies Greg Zaal's CC0 studio
   environment at render time. See [sources](anisompm/references/sources.json)
   for the pinned references.
+
+## Smoke Splats
+
+- Ningxiao Tao, Baoquan Chen and Mengyu Chu. [LagrangianSplats: Divergence-Free Transport of Gaussian Primitives for Fluid Reconstruction](https://doi.org/10.1145/3799902.3811188).
+  The [project](https://taoningxiao.github.io/lagrangiansplats/),
+  [code](https://github.com/taoningxiao/LagrangianSplats/tree/180f61a8b56a39f3a71df168c54c87669081acff)
+  and [supplementary video](https://drive.google.com/file/d/1tIE-u1iUoxtvsYSlITk23rTcN2kQwP-6/view)
+  informed the Gaussian trajectories and the three compositions. PhysStudio
+  supplies its own forward solver, scene settings, rendering and videos.
+  No author code, trained models, recordings or reference frames are bundled.
+- [Blender](https://www.blender.org/about/license/) supplies its built-in
+  Suzanne primitive and remesher at runtime. The generated mesh stays local.
+  [gsplat](https://github.com/nerfstudio-project/gsplat) projects and sorts
+  the Gaussians. [Warp](https://github.com/NVIDIA/warp) runs the simulation
+  and optical integration kernels. See the [source list](smoke_splats/references/sources.json).

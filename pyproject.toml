@@ -21,9 +21,10 @@ power_plastics = ["PyMCubes==0.1.6"]
 physstudio = "physstudio.__main__:main"
 
 [tool.setuptools.packages.find]
-include = ["physstudio*", "rainy_gs*", "gaussian_splashing*", "enlivening_gs*", "magnetic_mpm*", "snowy_gs*", "lava_gs*", "water_sand*", "plant_wilting*", "storm_gs*", "thunder_gs*", "surface_tension*", "ice_melting*", "firex_gs*", "implicit_mixture*", "ice_solidification*", "rhizomorph*", "windy_trees*", "magnetic_rigid*", "melp_thin_film*", "robot_pouring*", "power_plastics*", "dynamic_duo*", "anthesis*", "black_holes*", "anisompm*"]
+include = ["physstudio*", "rainy_gs*", "gaussian_splashing*", "enlivening_gs*", "magnetic_mpm*", "snowy_gs*", "lava_gs*", "water_sand*", "plant_wilting*", "storm_gs*", "thunder_gs*", "surface_tension*", "ice_melting*", "firex_gs*", "implicit_mixture*", "ice_solidification*", "rhizomorph*", "windy_trees*", "magnetic_rigid*", "melp_thin_film*", "robot_pouring*", "power_plastics*", "dynamic_duo*", "anthesis*", "black_holes*", "anisompm*", "smoke_splats*"]
 
 [tool.setuptools.package-data]
+smoke_splats = ["README.md", "METHOD.md", "VALIDATION.md", "requirements.txt", "presets.json", "references/*.json"]
 anisompm = ["README.md", "METHOD.md", "VALIDATION.md", "requirements.txt", "presets.json", "references/*.json", "*.cpp"]
 black_holes = ["README.md", "METHOD.md", "VALIDATION.md", "requirements.txt", "presets.json", "references/*.json", "*.cu"]
 anthesis = ["README.md", "METHOD.md", "VALIDATION.md", "requirements.txt", "presets.json", "references/*.json"]

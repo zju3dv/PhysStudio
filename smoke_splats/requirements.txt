@@ -1,0 +1,6 @@
+# Install a CUDA build of PyTorch 2.4 first. See ../INSTALL.md.
+numpy==1.26.4
+Pillow==10.4.0
+warp-lang==1.6.2
+gsplat==1.5.3
+ninja==1.11.1.3

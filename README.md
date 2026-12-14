@@ -15,7 +15,7 @@
 [Capillary Contact](#capillary-contact) · [Ice Melting](#ice-melting) · [Fire-X GS](#fire-x-gs) · [Multi-fluid](#multi-fluid)<br>
 [Ice Solidification](#ice-solidification) · [Tree & Root Growth](#rhizomorph) · [Windy Trees](#windy-trees) · [Magnetic Rigid Bodies](#magnetic-rigid-bodies)<br>
 [Thin-Film Bubbles](#thin-film-bubbles) · [Robot Pouring](#robot-pouring) · [Power Plastics](#power-plastics)<br>
-[Dynamic Duo](#dynamic-duo) · [Anthesis](#anthesis) · [Black Holes](#black-holes) · [AnisoMPM](#anisompm)
+[Dynamic Duo](#dynamic-duo) · [Anthesis](#anthesis) · [Black Holes](#black-holes) · [AnisoMPM](#anisompm) · [Smoke Splats](#smoke-splats)
 
 [**Get started**](INSTALL.md) &nbsp; / &nbsp; [**Download assets**](ASSETS.md) &nbsp; / &nbsp; [**Video gallery**](media/index.html)
 
@@ -474,6 +474,22 @@ Anthesis revisits three flowers from [Predictive 4D Generation with Latent State
 
 ---
 
+<a id="smoke-splats"></a>
+
+## <img src="media/project-icons/smoke-splats.svg" width="32" height="32" align="absmiddle" alt=""> Smoke Splats
+
+A forward simulation uses the moving Gaussians of [LagrangianSplats](https://taoningxiao.github.io/lagrangiansplats/) to trace a puff curling past Suzanne’s ears, a plume splitting around a sphere, and two colliding smoke jets.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/smoke_splats/suzanne.mp4"><img src="media/smoke_splats/suzanne.gif" width="360" alt="Suzanne"></a><br><b>Suzanne</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/smoke_splats/sphere.mp4"><img src="media/smoke_splats/sphere.gif" width="360" alt="Sphere"></a><br><b>Sphere</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/smoke_splats/biplume.mp4"><img src="media/smoke_splats/biplume.gif" width="360" alt="Biplume"></a><br><b>Biplume</b></td>
+</tr></table>
+
+[**Code & run guide →**](smoke_splats/README.md)
+
+---
+
 ## Run a demo
 
 See [installation](INSTALL.md) for the CUDA environment, then:
@@ -517,6 +533,7 @@ dynamic_duo/          Coupled FEM and MPM for honey, sand, fabric, and a propell
 anthesis/             Water transport, elastic petals, and flower opening
 black_holes/          Curved light paths, rotating disks and gravitational lensing
 anisompm/             Fiber-guided fracture and evolving crack surfaces
+smoke_splats/         Forward smoke simulation and 3D Gaussian rendering
 physstudio/           Shared launcher, paths, and download utilities
 media/                Demo videos, animated previews, and an HTML gallery
 ```
@@ -543,4 +560,3 @@ media retain their upstream terms; see [ASSETS.md](ASSETS.md) and the credits.
 ## Acknowledgements
 
 We thank the authors of the research papers that inspired PhysStudio for their contributions to physics-based animation and simulation. Their ideas and methods provide the foundation for the implementations explored in this project. We also thank the developers and maintainers of the open-source libraries, tools, and resources that make this work possible.
-

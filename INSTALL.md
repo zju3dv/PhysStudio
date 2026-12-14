@@ -301,3 +301,16 @@ python -m physstudio run anisompm orange --gpu 0 --frames 4 --width 320 --output
 
 Only Dongpo Pork and Beef need the download. The [run guide](anisompm/README.md)
 covers checkpoints, frame selection and rendering from a saved simulation.
+
+## Smoke Splats
+
+Use the base CUDA environment above with FFmpeg, libx264 and ffprobe.
+Only Suzanne needs [Blender 4.2 LTS](https://www.blender.org/download/lts/4-2/)
+to generate a mesh once. Put `blender` on PATH or set `BLENDER` to its executable.
+
+```bash
+python -m physstudio run smoke_splats biplume --gpu 0 --frames 4 --width 320 --output outputs/smoke_test
+```
+
+The [run guide](smoke_splats/README.md) covers all three presets and replay
+from recorded particle positions. No training or asset download is required.

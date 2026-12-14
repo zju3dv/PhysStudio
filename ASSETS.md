@@ -61,6 +61,7 @@ data/
   surface_tension/{food_apple_01,dry_quiver_leaf,wooden_bowl_02}/
   ice_melting/bunny.ply
   anisompm/{porkBelly500k.mesh,meat_500k.mesh}
+  smoke_splats/suzanne/{asset.json,suzanne.npz}
 ```
 
 Downloaded models and source data retain their upstream licenses and attribution.
@@ -149,3 +150,12 @@ extracts only the pork and beef meshes. The [asset manifest](anisompm/references
 pins the archive and both files by byte count and SHA-256. For a local ZIP,
 run `python -m anisompm.fetch --archive /path/to/Data.zip`. Orange Slice
 generates its pulp, rind, membranes and juice sacs locally.
+
+[Smoke Splats](smoke_splats/README.md) generates its smoke sources and analytic
+sphere in code. The first Suzanne simulation runs [a Blender script](smoke_splats/export_suzanne.py)
+that subdivides the built-in monkey, bridges the eye rims and remeshes it into
+a closed solid. Run `python -m smoke_splats.assets` to prepare it separately.
+The cache under `$PHYSSTUDIO_DATA_ROOT/smoke_splats/suzanne/` defaults to
+`data/smoke_splats/suzanne/`. Its metadata records the Blender version and
+SHA-256 hashes of the exporter and mesh. Replay reads the posed mesh saved
+with the simulation.

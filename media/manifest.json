@@ -1176,5 +1176,50 @@
     "r_frame_rate": "24/1",
     "duration": "5.000000",
     "nb_frames": "120"
+  },
+  {
+    "method": "smoke_splats",
+    "scene": "suzanne",
+    "label": "Suzanne",
+    "paper": "https://taoningxiao.github.io/lagrangiansplats/",
+    "video": "media/smoke_splats/suzanne.mp4",
+    "command": "python -m physstudio run smoke_splats suzanne --gpu 0",
+    "sha256": "773458aab7ad72de30dce6125661007a03c447a87564081b4075aecd45971c9b",
+    "size_bytes": 1200387,
+    "width": 960,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "duration": "7.200000",
+    "nb_frames": "216"
+  },
+  {
+    "method": "smoke_splats",
+    "scene": "sphere",
+    "label": "Sphere",
+    "paper": "https://taoningxiao.github.io/lagrangiansplats/",
+    "video": "media/smoke_splats/sphere.mp4",
+    "command": "python -m physstudio run smoke_splats sphere --gpu 0",
+    "sha256": "6288fe62d4b1f74b1c3e3302d0d85a9874c297f41558953c6de6d48bc9f8a93b",
+    "size_bytes": 1220540,
+    "width": 960,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "duration": "7.200000",
+    "nb_frames": "216"
+  },
+  {
+    "method": "smoke_splats",
+    "scene": "biplume",
+    "label": "Biplume",
+    "paper": "https://taoningxiao.github.io/lagrangiansplats/",
+    "video": "media/smoke_splats/biplume.mp4",
+    "command": "python -m physstudio run smoke_splats biplume --gpu 0",
+    "sha256": "9b8ac1d88d8cdaba6b37a91b56d8ad045867952ad41862e1e0e741e0c09e2507",
+    "size_bytes": 815938,
+    "width": 960,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "duration": "7.200000",
+    "nb_frames": "216"
   }
 ]
