@@ -31,6 +31,21 @@ PhysGaussian, and the SuperSplat authors credited in the LavaGS presets; [ASSETS
 Models, camera archives, paper PDFs, and third-party binary packages are not
 included in this repository. The implementation demos are rendered by PhysStudio using those publicly released assets.
 
+The PhysSkin team supplied the source for the **PhysSkin × NeDO** comparison
+([video](media/physskin/nedo.mp4)), including the VBD and NeDO baselines.
+The 720p copy, short GIF, JPG and full-length WebP are derived from the source video.
+The second WebP in the README pairs a silent preview of [The Tide Room](https://x.com/huahuo359/status/2133021324213997801/video/1)
+with a link to the original film on X. Both previews use the authors’ source footage.
+
+The README links to the official [PhysSkin](https://zju3dv.github.io/PhysSkin/),
+[PhysSkin++](https://zju3dv.github.io/PhysSkin_plus/) and
+[DiffWind](https://github.com/zju3dv/DiffWind) demonstrations.
+
+The [overview](media/overview.mp4) and its animated WebP preview combine
+PhysStudio renders with the PhysSkin × NeDO comparison, the MeGAS phase
+transition and the [DiffWind flag](https://github.com/zju3dv/DiffWind/blob/main/media/results/flag_view0.mp4).
+The animated previews in `media/paper-previews/` are excerpts from the linked demonstrations.
+
 The MeGAS showcase uses the official Bidirectional Phase-Change Editing video from the [MeGAS project page](https://zju3dv.github.io/MeGAS/). The README plays a full-frame animated loop, and the video gallery autoplays the original MP4. The source URL and hash are recorded in `media/manifest.json`. [MeGAS code](https://github.com/zju3dv/MeGAS).
 
 Water + Sand adapts constitutive and coupling routines from the

@@ -65,10 +65,13 @@ def main():
             check=True,
             capture_output=True,
         )
-        assert p.with_suffix(".gif").stat().st_size > 0
+        preview = ".webp" if entry["method"] == "overview" else ".gif"
+        assert p.with_suffix(preview).stat().st_size > 0
         assert p.with_suffix(".jpg").stat().st_size > 0
         counts[entry["method"]] = counts.get(entry["method"], 0) + 1
-    assert all(n == (1 if method == "megas" else 3) for method, n in counts.items())
+    showcases = {"megas", "physskin", "overview"}
+    assert showcases <= counts.keys()
+    assert all(n == (1 if method in showcases else 3) for method, n in counts.items())
     print(
         json.dumps(
             dict(passed=True, text_files=checked, videos=len(videos), methods=counts),

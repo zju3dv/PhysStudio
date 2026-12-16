@@ -1,5 +1,47 @@
 [
   {
+    "method": "overview",
+    "scene": "overview",
+    "label": "PhysStudio overview",
+    "video": "media/overview.mp4",
+    "preview": {
+      "format": "webp",
+      "width": 800,
+      "height": 450,
+      "fps": 8,
+      "loop": 0
+    },
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "20.000000",
+    "nb_frames": "480",
+    "sha256": "25110fbb4f0d6b4631d031fea49e338fc6747ecdc581ef7e97fbb9ecc1715718",
+    "size_bytes": 4703252
+  },
+  {
+    "method": "physskin",
+    "scene": "nedo",
+    "label": "PhysSkin × NeDO",
+    "paper": "https://arxiv.org/abs/2603.23194",
+    "github": "https://github.com/zju3dv/PhysSkin",
+    "video": "media/physskin/nedo.mp4",
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "30/1",
+    "duration": "82.266667",
+    "nb_frames": "2468",
+    "sha256": "d697853ab15d10ca759cb1c670f45787391e23bbd7858d81d22648d5fe75dcde",
+    "size_bytes": 10639042,
+    "preview": {
+      "format": "gif",
+      "width": 544,
+      "height": 306,
+      "fps": 10,
+      "loop": 0
+    }
+  },
+  {
     "method": "thunder_gs",
     "scene": "firewoods",
     "label": "Firewoods",

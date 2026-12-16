@@ -31,11 +31,18 @@ listed in [INSTALL.md](INSTALL.md).
 | Smoke Splats | Three forward GPU runs at full grid resolution, Gaussian projection and MP4 encoding |
 | Launcher | All 78 presets with 75 prior command plans unchanged |
 | Downloads | ZIP extraction, CRC-checked cache, destination confinement; SuperSplat manifest, conversion, and camera setup |
-| Media | All 79 MP4s with preview files and hashes verified, MeGAS full-frame looping preview |
+| Media | 81 packaged MP4s with preview files and hashes, including the overview and PhysSkin × NeDO |
 | Package | Wheel includes all method modules, reference attribution, and Plant Wilting, Ice Melting, and Fire-X GS runtime/download metadata |
 | Source | Python syntax, English text, portable paths, local documentation links |
 
 ## Gallery encoding
+
+The README opens with the [PhysStudio overview](media/overview.mp4).
+It runs for 20 seconds at 1280 × 720 and 24 fps, with four five-second grids.
+Its preview is an 800 × 450 animated WebP. The PhysSkin × NeDO comparison
+retains all 2,468 source frames at 30 fps with AAC audio. Both videos use
+fast-start H.264. The [manifest](media/manifest.json) records the packaged
+files.
 
 The gallery uses fast-start H.264. We re-encoded 57 existing videos with
 libx264 at CRF 19–21 and kept their original frame counts, dimensions,
