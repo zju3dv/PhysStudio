@@ -16,7 +16,7 @@ Our growing collection explores how [materials](#materials) deform and fracture,
 
 We used **GPT Astra** to help implement numerical solvers in **NVIDIA Warp**. The code and scene configurations reveal how choices such as spatial discretization and contact handling shape the resulting motion. [Launch post on X ↗](https://x.com/huahuo359/status/2132716907946221631)
 
-[**PhysSkin**](#physskin) &nbsp; · &nbsp; [**MeGAS**](#megas) &nbsp; · &nbsp; [**DiffWind**](#diffwind) &nbsp; · &nbsp; [Browse all demos](#demos) &nbsp; · &nbsp; [Contributors](#contributors)
+[**PhysSkin**](#physskin) &nbsp; · &nbsp; [**MeGAS**](#megas) &nbsp; · &nbsp; [**DiffWind**](#diffwind) &nbsp; · &nbsp; [Browse all demos](#demos) &nbsp; · &nbsp; [Contributors](#contributors) &nbsp; · &nbsp; [Cite](#citation)
 
 ## Our papers
 
@@ -616,9 +616,29 @@ media/                Demo videos, animated previews, and video metadata
 
 [Yuanhang Lei](https://github.com/huahuo359) · [Zesong Yang](https://yzszy.github.io/) · [Baofei Liu](https://github.com/LaBaFan) · [Zixuan Wang](https://github.com/wzxtsl) · [Minghao Feng](https://github.com/fightingff) · [Tao Cheng](https://tao-cheng.cc) · [Xingxuan Li](https://github.com/Leo11-strive) · Weiran Shi
 
-We are grateful to our advisors, [Prof. Hujun Bao](https://person.zju.edu.cn/en/0093140), [Prof. Zhaopeng Cui](https://zhpcui.github.io/), [Dr. Siyuan Huang](https://siyuanhuang.com/), [Prof. Peter Yichen Chen](https://peterchencyc.com/), and [Prof. Ruizhen Hu](https://csse.szu.edu.cn/staff/ruizhenhu/), for their guidance and support.
+We are grateful to our advisors, [Prof. Ruizhen Hu](https://csse.szu.edu.cn/staff/ruizhenhu/), [Prof. Peter Yichen Chen](https://peterchencyc.com/), [Dr. Siyuan Huang](https://siyuanhuang.com/), [Prof. Hujun Bao](https://person.zju.edu.cn/en/0093140), and [Prof. Zhaopeng Cui](https://zhpcui.github.io/), for their guidance and support.
 
 This project follows the [all-contributors](https://allcontributors.org/) specification. Contributions of any kind are welcome!
+
+## Citation
+
+If you use PhysStudio in your research, please cite it using the BibTeX entry below. For individual methods, please also cite the original papers linked in the demo gallery.
+
+```bibtex
+@misc{Lei2026PhysStudio,
+  author = {Lei, Yuanhang and Yang, Zesong and Liu, Baofei and
+            Wang, Zixuan and Feng, Minghao and Cheng, Tao and
+            Li, Xingxuan and Shi, Weiran and Hu, Ruizhen and
+            Chen, Peter Yichen and Huang, Siyuan and Bao, Hujun and
+            Cui, Zhaopeng},
+  title  = {{PhysStudio}: An Open-Source World Simulator for
+            Physics-Based Animation},
+  year   = {2026},
+  url    = {https://github.com/zju3dv/PhysStudio}
+}
+```
+
+[Download BibTeX](https://raw.githubusercontent.com/zju3dv/PhysStudio/main/PhysStudio.bib) · [Project page](https://zju3dv.github.io/PhysStudio/#citation)
 
 ## License
 

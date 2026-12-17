@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use PhysStudio in your research, please cite the software. For individual methods, please also cite the original papers linked in the demo gallery."
+type: software
+title: "PhysStudio: An Open-Source World Simulator for Physics-Based Animation"
+authors:
+  - family-names: Lei
+    given-names: Yuanhang
+  - family-names: Yang
+    given-names: Zesong
+  - family-names: Liu
+    given-names: Baofei
+  - family-names: Wang
+    given-names: Zixuan
+  - family-names: Feng
+    given-names: Minghao
+  - family-names: Cheng
+    given-names: Tao
+  - family-names: Li
+    given-names: Xingxuan
+  - family-names: Shi
+    given-names: Weiran
+  - family-names: Hu
+    given-names: Ruizhen
+  - family-names: Chen
+    given-names: Peter Yichen
+  - family-names: Huang
+    given-names: Siyuan
+  - family-names: Bao
+    given-names: Hujun
+  - family-names: Cui
+    given-names: Zhaopeng
+date-released: "2026-12-15"
+repository-code: https://github.com/zju3dv/PhysStudio
+url: https://zju3dv.github.io/PhysStudio/
