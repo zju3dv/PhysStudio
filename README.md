@@ -6,7 +6,7 @@
 
 <a href="media/overview.mp4"><img src="media/overview.webp" width="960" alt="Watch the 20-second PhysStudio overview with four animated grids of physics simulations"></a>
 
-[**▶ Watch overview**](media/overview.mp4) &nbsp; · &nbsp; [**▶ PhysSkin × NeDO**](media/physskin/nedo.mp4) &nbsp; · &nbsp; [Get started](INSTALL.md) &nbsp; · &nbsp; [Assets](ASSETS.md)
+[**▶ Watch overview**](media/overview.mp4) &nbsp; · &nbsp; [**Online simulator ↗**](https://zju3dv.github.io/PhysStudio/simulator/index.html) &nbsp; · &nbsp; [**▶ PhysSkin × NeDO**](media/physskin/nedo.mp4) &nbsp; · &nbsp; [Get started](INSTALL.md) &nbsp; · &nbsp; [Assets](ASSETS.md)
 
 </div>
 
@@ -18,7 +18,18 @@ We used **GPT Astra** to help implement numerical solvers in **NVIDIA Warp**. Th
 
 [**PhysSkin**](#physskin) &nbsp; · &nbsp; [**NeuralCut**](#neuralcut) &nbsp; · &nbsp; [**MeGAS**](#megas) &nbsp; · &nbsp; [**DiffWind**](#diffwind) &nbsp; · &nbsp; [Browse all demos](#demos) &nbsp; · &nbsp; [Contributors](#contributors) &nbsp; · &nbsp; [Cite](#citation)
 
-## Our papers
+<a id="our-papers"></a>
+
+## Featured research
+
+### <img src="media/physskin/superskin.webp" width="106" align="absmiddle" alt="SuperSkin"> PhysSkin × NeDO
+
+The [**online simulator**](https://zju3dv.github.io/PhysStudio/simulator/index.html) brings seven interactive scenes to your browser. Pull the dinosaur’s snout and let go, drop LuLu from different heights, or change the wind direction and watch the poppies bend in real time.
+
+<p align="center">
+  <a href="https://zju3dv.github.io/PhysStudio/simulator/index.html"><img src="media/physskin/simulator.webp" width="864" alt="Try the PhysSkin × NeDO simulator. A dinosaur stretches, LuLu bounces back after a fall, and poppies sway in the wind."></a><br>
+  <a href="https://zju3dv.github.io/PhysStudio/simulator/index.html"><b>Try it live ↗</b></a> &nbsp; · &nbsp; <a href="https://zju3dv.github.io/PhysStudio/site/simulator.mp4">▶ Watch demo</a>
+</p>
 
 <a id="physskin"></a>
 
@@ -654,7 +665,7 @@ This project follows the [all-contributors](https://allcontributors.org/) specif
 
 ## Citation
 
-If you use PhysStudio in your research, please cite it using the BibTeX entry below. For individual methods, please also cite the original papers linked in the demo gallery.
+If you find our code, demos, or documentation helpful in your research, please consider citing PhysStudio.
 
 ```bibtex
 @misc{Lei2026PhysStudio,
