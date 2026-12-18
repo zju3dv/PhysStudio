@@ -16,7 +16,7 @@ Our growing collection explores how [materials](#materials) deform and fracture,
 
 We used **GPT Astra** to help implement numerical solvers in **NVIDIA Warp**. The code and scene configurations reveal how choices such as spatial discretization and contact handling shape the resulting motion. [Launch post on X ↗](https://x.com/huahuo359/status/2132716907946221631)
 
-[**PhysSkin**](#physskin) &nbsp; · &nbsp; [**MeGAS**](#megas) &nbsp; · &nbsp; [**DiffWind**](#diffwind) &nbsp; · &nbsp; [Browse all demos](#demos) &nbsp; · &nbsp; [Contributors](#contributors) &nbsp; · &nbsp; [Cite](#citation)
+[**PhysSkin**](#physskin) &nbsp; · &nbsp; [**NeuralCut**](#neuralcut) &nbsp; · &nbsp; [**MeGAS**](#megas) &nbsp; · &nbsp; [**DiffWind**](#diffwind) &nbsp; · &nbsp; [Browse all demos](#demos) &nbsp; · &nbsp; [Contributors](#contributors) &nbsp; · &nbsp; [Cite](#citation)
 
 ## Our papers
 
@@ -38,6 +38,22 @@ PhysSkin learns a continuous skinning field from a static 3D shape and uses it t
 </table>
 
 **PhysSkin × NeDO** combines learned skinning fields with NeDO-style optimization. PhysSkin predicts the fields from static geometry to define a low-dimensional deformation subspace. A lightweight solver then simulates motion directly in that subspace. [Read the announcement on X ↗](https://x.com/huahuo359/status/2132720538992947387)
+
+<a id="neuralcut"></a>
+
+### <img src="media/project-icons/neuralcut.svg" width="32" height="32" align="absmiddle" alt=""> NeuralCut
+
+**ICLR 2027** · [Paper](https://openreview.net/forum?id=45wFFQOeSK) · [Project](https://zju3dv.github.io/NeuralCut/) · [Code](https://github.com/zju3dv/NeuralCut)
+
+NeuralCut uses PhysSkin-style reduced-order simulation for real-time cutting of deformable objects. It adjusts neural skinning weights based on the geometry of each cut, allowing the two sides to move apart while the uncut material stays connected.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><a href="https://github.com/huahuo359/open_access_assets/blob/main/NeuralCut/videos/video_fruit_cut2.mp4"><img src="media/paper-previews/neuralcut-fruit_cut2.webp" width="360" alt="A blade slices several pieces of fruit in midair"></a><br><b>Multi-object cutting</b></td>
+    <td align="center" valign="top" width="33%"><a href="https://github.com/huahuo359/open_access_assets/blob/main/NeuralCut/videos/video_character_cut.mp4"><img src="media/paper-previews/neuralcut-character_cut.webp" width="360" alt="Soft characters recoil as a blade cuts through them"></a><br><b>Character cutting</b></td>
+    <td align="center" valign="top" width="33%"><a href="https://github.com/huahuo359/open_access_assets/blob/main/NeuralCut/videos/video_curved_cut.mp4"><img src="media/paper-previews/neuralcut-curved_cut.webp" width="360" alt="A robot guides a blade along a curved path through fruit"></a><br><b>Curved cutting</b></td>
+  </tr>
+</table>
 
 <a id="megas"></a>
 
@@ -79,7 +95,7 @@ DiffWind couples airflow and deformable objects in a differentiable simulator to
 | Fluids | [Thin-Film Bubbles](#thin-film-bubbles) · [Multi-fluid](#multi-fluid) · [Capillary Contact](#capillary-contact) · [Smoke Splats](#smoke-splats) · [Gaussian Splashing](#gaussian-splashing) |
 | Heat | [MeGAS](#demo-megas) · [Ice Melting](#ice-melting) · [Ice Solidification](#ice-solidification) · [LavaGS](#lavags) · [Fire-X GS](#fire-x-gs) |
 | Weather | [DiffWind](#demo-diffwind) · [ThunderGS](#thundergs) · [StormGS](#stormgs) · [SnowyGS](#snowygs) · [RainyGS](#rainygs) |
-| Motion | [PhysSkin](#demo-physskin) · [Robot Pouring](#robot-pouring) · [EnliveningGS](#enliveninggs) |
+| Motion | [PhysSkin](#demo-physskin) · [NeuralCut](#demo-neuralcut) · [Robot Pouring](#robot-pouring) · [EnliveningGS](#enliveninggs) |
 | Fields | [Black Holes](#black-holes) · [Magnetic Rigid Bodies](#magnetic-rigid-bodies) · [Magnetic MPM](#magnetic-mpm) |
 | Nature | [Anthesis](#anthesis) · [Tree & Root Growth](#rhizomorph) · [Windy Trees](#windy-trees) · [Plant Wilting](#plant-wilting) |
 
@@ -410,6 +426,22 @@ SnowyGS combines [A Material Point Method for Snow Simulation](https://alexey.st
 </table>
 
 [**Code & run guide →**](https://github.com/zju3dv/PhysSkin)
+
+<a id="demo-neuralcut"></a>
+
+### <img src="media/project-icons/neuralcut.svg" width="32" height="32" align="absmiddle" alt=""> NeuralCut
+
+[NeuralCut: Data-Free Learning of Neural Reduced-Order Cut Simulation](https://openreview.net/forum?id=45wFFQOeSK) learns how a cut changes the way a 3D object deforms, without training on simulation trajectories.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><a href="https://github.com/huahuo359/open_access_assets/blob/main/NeuralCut/videos/video_fruit_cut2.mp4"><img src="media/paper-previews/neuralcut-fruit_cut2.webp" width="360" alt="A blade slices several pieces of fruit in midair"></a><br><b>Multi-object cutting</b></td>
+    <td align="center" valign="top" width="33%"><a href="https://github.com/huahuo359/open_access_assets/blob/main/NeuralCut/videos/video_character_cut.mp4"><img src="media/paper-previews/neuralcut-character_cut.webp" width="360" alt="Soft characters recoil as a blade cuts through them"></a><br><b>Character cutting</b></td>
+    <td align="center" valign="top" width="33%"><a href="https://github.com/huahuo359/open_access_assets/blob/main/NeuralCut/videos/video_curved_cut.mp4"><img src="media/paper-previews/neuralcut-curved_cut.webp" width="360" alt="A robot guides a blade along a curved path through fruit"></a><br><b>Curved cutting</b></td>
+  </tr>
+</table>
+
+[**Code →**](https://github.com/zju3dv/NeuralCut) · [**Project →**](https://zju3dv.github.io/NeuralCut/)
 
 <a id="robot-pouring"></a>
 

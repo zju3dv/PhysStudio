@@ -41,6 +41,9 @@ The README links to the official [PhysSkin](https://zju3dv.github.io/PhysSkin/),
 [PhysSkin++](https://zju3dv.github.io/PhysSkin_plus/) and
 [DiffWind](https://github.com/zju3dv/DiffWind) demonstrations.
 
+The [NeuralCut](https://zju3dv.github.io/NeuralCut/) icon and posters come from the official project page.
+The three animated README previews are excerpts from the authors’ [original videos](https://github.com/huahuo359/open_access_assets/tree/main/NeuralCut/videos), which the gallery streams directly.
+
 The [overview](media/overview.mp4) and its animated WebP preview combine
 PhysStudio renders with the PhysSkin × NeDO comparison, the MeGAS phase
 transition and the [DiffWind flag](https://github.com/zju3dv/DiffWind/blob/main/media/results/flag_view0.mp4).
