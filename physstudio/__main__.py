@@ -12,6 +12,7 @@ from .paths import ROOT, data_path
 
 
 SCENES = {
+    "hydraulic_press": ("can", "copper", "porcelain"),
     "rain": ("playground", "firewoods", "train"),
     "splashing": ("liquify", "wave", "plunge"),
     "enlivening": ("bread", "wolf", "vasedeck"),
@@ -56,6 +57,9 @@ def command(module, **options):
 
 def plan(args):
     out = args.output
+    if args.method == "hydraulic_press":
+        return [command("hydraulic_press.harness", scene=args.scene, output=out,
+                        gpu=args.gpu, frames=args.frames, width=args.width)]
     if args.method == "anisompm":
         return [command("anisompm.harness", scene=args.scene, output=out,
                         gpu=args.gpu, frames=args.frames, width=args.width)]
@@ -393,6 +397,13 @@ def main():
 
         try:
             validate(args.scene, args.frames, args.width, args.gpu)
+        except ValueError as e:
+            parser.error(str(e))
+    if args.method == "hydraulic_press":
+        from hydraulic_press import validate_options
+
+        try:
+            validate_options(args.scene, args.frames, args.width, args.gpu)
         except ValueError as e:
             parser.error(str(e))
     args.output = (

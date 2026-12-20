@@ -314,3 +314,16 @@ python -m physstudio run smoke_splats biplume --gpu 0 --frames 4 --width 320 --o
 
 The [run guide](smoke_splats/README.md) covers all three presets and replay
 from recorded particle positions. No training or asset download is required.
+
+## Hydraulic Press
+
+Use a CUDA GPU, Blender 4.2 with OptiX and FFmpeg with libx264. Set
+`BLENDER` if the executable is outside your PATH. Only porcelain requires
+the additional PyBullet wheel.
+
+```bash
+python -m pip install -r hydraulic_press/requirements.txt
+python -m physstudio run hydraulic_press can --gpu 0 --frames 3 --width 320 --output outputs/press_smoke
+```
+
+See the [run guide](hydraulic_press/README.md) for the three full recordings.

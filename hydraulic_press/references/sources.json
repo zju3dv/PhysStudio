@@ -1,0 +1,8 @@
+{
+  "visual_reference": "https://x.com/saturnddd/status/2134388371980226741",
+  "numerical_method": "https://matthias-research.github.io/pages/publications/XPBD.pdf",
+  "implementation_reference": "https://github.com/InteractiveComputerGraphics/PositionBasedDynamics/blob/master/PositionBasedDynamics/XPBD.cpp",
+  "warp": "https://github.com/NVIDIA/warp",
+  "rigid_body_engine": "https://github.com/bulletphysics/bullet3",
+  "wordmark": "https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg"
+}

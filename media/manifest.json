@@ -1263,5 +1263,71 @@
     "r_frame_rate": "30/1",
     "duration": "7.200000",
     "nb_frames": "216"
+  },
+  {
+    "method": "hydraulic_press",
+    "scene": "can",
+    "label": "Aluminium Can",
+    "command": "python -m physstudio run hydraulic_press can --gpu 0",
+    "video": "media/hydraulic_press/can.mp4",
+    "preview": {
+      "format": "gif",
+      "width": 320,
+      "height": 320,
+      "fps": 10,
+      "loop": 0
+    },
+    "width": 1080,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "duration": "6.000000",
+    "nb_frames": "180",
+    "sha256": "86177153e86c3a86a37d13e12feee90eda58c699e2b7779675974adb0cab8de5",
+    "size_bytes": 4687478,
+    "reference": "https://x.com/saturnddd/status/2134388371980226741"
+  },
+  {
+    "method": "hydraulic_press",
+    "scene": "copper",
+    "label": "Copper Honeycomb",
+    "command": "python -m physstudio run hydraulic_press copper --gpu 0",
+    "video": "media/hydraulic_press/copper.mp4",
+    "preview": {
+      "format": "gif",
+      "width": 320,
+      "height": 320,
+      "fps": 10,
+      "loop": 0
+    },
+    "width": 1080,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "duration": "6.000000",
+    "nb_frames": "180",
+    "sha256": "aea749495463a2c5698054bb8822d757cc28e2adea74c1dab3ca258a5dc133e6",
+    "size_bytes": 6526318,
+    "reference": "https://x.com/saturnddd/status/2134388371980226741"
+  },
+  {
+    "method": "hydraulic_press",
+    "scene": "porcelain",
+    "label": "Porcelain Vase",
+    "command": "python -m physstudio run hydraulic_press porcelain --gpu 0",
+    "video": "media/hydraulic_press/porcelain.mp4",
+    "preview": {
+      "format": "gif",
+      "width": 320,
+      "height": 320,
+      "fps": 10,
+      "loop": 0
+    },
+    "width": 1080,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "duration": "6.000000",
+    "nb_frames": "180",
+    "sha256": "609d4f66bb03552d06a35257b58c6497ce200c5af855a5cdfe47c59209e4913a",
+    "size_bytes": 5710611,
+    "reference": "https://x.com/saturnddd/status/2134388371980226741"
   }
 ]

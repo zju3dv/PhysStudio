@@ -227,3 +227,16 @@ NASA media are bundled. [References](black_holes/references/sources.json).
   [gsplat](https://github.com/nerfstudio-project/gsplat) projects and sorts
   the Gaussians. [Warp](https://github.com/NVIDIA/warp) runs the simulation
   and optical integration kernels. See the [source list](smoke_splats/references/sources.json).
+
+## Hydraulic Press
+
+- The [original post by @saturnddd on X](https://x.com/saturnddd/status/2134388371980226741) informed the presentation.
+  PhysStudio supplies the solver, generated geometry, camera, sounds and rendered footage.
+- The [Coca-Cola wordmark](https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg)
+  appears on the custom label in `hydraulic_press/wrap.png` and the can previews.
+  The linked file identifies the mark as a simple logo. The Coca-Cola Company
+  retains its trademark rights. The project license grants no trademark rights.
+  The demo has no affiliation with or endorsement from The Coca-Cola Company.
+- [NVIDIA Warp](https://github.com/NVIDIA/warp), [PyBullet](https://github.com/bulletphysics/bullet3)
+  and [Blender](https://www.blender.org/) are external runtime dependencies.
+  See [method references](hydraulic_press/references/sources.json).

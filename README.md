@@ -102,7 +102,7 @@ DiffWind couples airflow and deformable objects in a differentiable simulator to
 
 | Topic | Projects |
 | :--- | :--- |
-| Materials | [AnisoMPM](#anisompm) · [Dynamic Duo](#dynamic-duo) · [Power Plastics](#power-plastics) · [Water + Sand](#water-sand) |
+| Materials | [Hydraulic Press](#hydraulic-press) · [AnisoMPM](#anisompm) · [Dynamic Duo](#dynamic-duo) · [Power Plastics](#power-plastics) · [Water + Sand](#water-sand) |
 | Fluids | [Thin-Film Bubbles](#thin-film-bubbles) · [Multi-fluid](#multi-fluid) · [Capillary Contact](#capillary-contact) · [Smoke Splats](#smoke-splats) · [Gaussian Splashing](#gaussian-splashing) |
 | Heat | [MeGAS](#demo-megas) · [Ice Melting](#ice-melting) · [Ice Solidification](#ice-solidification) · [LavaGS](#lavags) · [Fire-X GS](#fire-x-gs) |
 | Weather | [DiffWind](#demo-diffwind) · [ThunderGS](#thundergs) · [StormGS](#stormgs) · [SnowyGS](#snowygs) · [RainyGS](#rainygs) |
@@ -111,6 +111,20 @@ DiffWind couples airflow and deformable objects in a differentiable simulator to
 | Nature | [Anthesis](#anthesis) · [Tree & Root Growth](#rhizomorph) · [Windy Trees](#windy-trees) · [Plant Wilting](#plant-wilting) |
 
 ## Materials
+
+<a id="hydraulic-press"></a>
+
+### <img src="media/project-icons/hydraulic-press.svg" width="32" height="32" align="absmiddle" alt=""> Hydraulic Press
+
+A hydraulic press folds an aluminium can, collapses copper honeycomb cells and shatters a porcelain vase. [Original post on X ↗](https://x.com/saturnddd/status/2134388371980226741)
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/hydraulic_press/can.mp4"><img src="media/hydraulic_press/can.gif" width="360" alt="Aluminium Can"></a><br><b>Aluminium Can</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/hydraulic_press/copper.mp4"><img src="media/hydraulic_press/copper.gif" width="360" alt="Copper Honeycomb"></a><br><b>Copper Honeycomb</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/hydraulic_press/porcelain.mp4"><img src="media/hydraulic_press/porcelain.gif" width="360" alt="Porcelain Vase"></a><br><b>Porcelain Vase</b></td>
+</tr></table>
+
+[**Code & run guide →**](hydraulic_press/README.md)
 
 <a id="anisompm"></a>
 
@@ -642,6 +656,7 @@ power_plastics/       Volume-constrained foam cells, plastic flow, and liquid co
 dynamic_duo/          Coupled FEM and MPM for honey, sand, fabric, and a propeller boat
 anthesis/             Water transport, elastic petals, and flower opening
 black_holes/          Curved light paths, rotating disks and gravitational lensing
+hydraulic_press/      Thin-shell buckling, honeycomb collapse and brittle fracture
 anisompm/             Fiber-guided fracture and evolving crack surfaces
 smoke_splats/         Forward smoke simulation and 3D Gaussian rendering
 physstudio/           Shared launcher, paths, and download utilities

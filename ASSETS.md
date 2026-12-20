@@ -159,3 +159,11 @@ The cache under `$PHYSSTUDIO_DATA_ROOT/smoke_splats/suzanne/` defaults to
 `data/smoke_splats/suzanne/`. Its metadata records the Blender version and
 SHA-256 hashes of the exporter and mesh. Replay reads the posed mesh saved
 with the simulation.
+
+## Hydraulic Press
+
+The [three press scenes](hydraulic_press/README.md) build geometry from
+presets. The solver needs no training data or downloaded meshes. The renderer
+generates the ceramic decoration and uses a packaged can wrap. Override the
+wrap with a 2:1 PNG at `$PHYSSTUDIO_DATA_ROOT/hydraulic_press/wrap.png`.
+See the [artwork attribution](THIRD_PARTY.md#hydraulic-press).

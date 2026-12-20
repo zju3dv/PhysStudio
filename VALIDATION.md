@@ -286,3 +286,9 @@ Smoke Splats ran four movie frames per scene through the launcher at
 320 × 360. The grid, emission rates, time steps and camera timing match the
 full scenes. See the [smoke checks](smoke_splats/VALIDATION.md) for the
 recorded flow and solid-boundary diagnostics.
+
+## Hydraulic Press
+
+[Hydraulic Press validation](hydraulic_press/VALIDATION.md) covers the
+three CUDA workflows, geometry and contact tests, short launcher runs,
+full-length state checks and the limits of the reaction estimates.

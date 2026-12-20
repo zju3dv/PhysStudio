@@ -1,0 +1,28 @@
+{
+  "can": {
+    "frames": 180,
+    "fps": 30,
+    "backend": "Warp CUDA",
+    "substeps": 12,
+    "iterations": 52,
+    "stroke": {"top_dm": 3.24, "low_dm": 0.61, "stop_s": 3.86, "release_s": 4.23}
+  },
+  "copper": {
+    "frames": 180,
+    "fps": 30,
+    "backend": "Warp CUDA",
+    "substeps": 14,
+    "iterations": 18,
+    "stroke": {"top_dm": 3.03, "low_dm": 0.9, "stop_s": 3.68, "release_s": 4.13}
+  },
+  "porcelain": {
+    "frames": 180,
+    "fps": 30,
+    "backend": "Warp CUDA + PyBullet",
+    "seed": 631,
+    "substeps": 9,
+    "steps_per_second": 1080,
+    "iterations": 26,
+    "stroke": {"top_dm": 3.03, "low_dm": 0.365, "stop_s": 3.93, "release_s": 4.21}
+  }
+}
