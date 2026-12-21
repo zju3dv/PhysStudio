@@ -6,7 +6,7 @@
 
 <a href="media/overview.mp4"><img src="media/overview.webp" width="960" alt="Watch the 20-second PhysStudio overview with four animated grids of physics simulations"></a>
 
-[**▶ Watch overview**](media/overview.mp4) &nbsp; · &nbsp; [**Online simulator ↗**](https://zju3dv.github.io/PhysStudio/simulator/index.html) &nbsp; · &nbsp; [**▶ PhysSkin × NeDO**](media/physskin/nedo.mp4) &nbsp; · &nbsp; [Get started](INSTALL.md) &nbsp; · &nbsp; [Assets](ASSETS.md)
+[**▶ Watch overview**](media/overview.mp4) &nbsp; · &nbsp; [**Deformation Transfer ↗**](https://zju3dv.github.io/PhysStudio/deformation_transfer/index.html) &nbsp; · &nbsp; [**Online simulator ↗**](https://zju3dv.github.io/PhysStudio/simulator/index.html) &nbsp; · &nbsp; [**▶ PhysSkin × NeDO**](media/physskin/nedo.mp4) &nbsp; · &nbsp; [Get started](INSTALL.md) &nbsp; · &nbsp; [Assets](ASSETS.md)
 
 </div>
 
@@ -21,6 +21,17 @@ We used **GPT Astra** to help implement numerical solvers in **NVIDIA Warp**. Th
 <a id="our-papers"></a>
 
 ## Featured research
+
+<a id="deformation-transfer"></a>
+
+### <img src="media/physskin/superskin.webp" width="106" align="absmiddle" alt="SuperSkin"> Deformation Transfer
+
+Pull LuLu up by the head and watch Chibi Spider-Man stretch and spring back. The [**interactive demo**](https://zju3dv.github.io/PhysStudio/deformation_transfer/index.html) simulates LuLu and transfers its deformation to Spider-Man in real time. Try different pairs from seven models, swap their roles, or adjust how strongly the target responds.
+
+<p align="center">
+  <a href="https://zju3dv.github.io/PhysStudio/deformation_transfer/index.html"><img src="media/physskin/transfer.webp" width="864" alt="LuLu stretches, leans to one side and springs back. Chibi Spider-Man follows the same motion."></a><br>
+  <a href="https://zju3dv.github.io/PhysStudio/deformation_transfer/index.html"><b>Try it live ↗</b></a> &nbsp; · &nbsp; <a href="https://zju3dv.github.io/PhysStudio/site/transfer.mp4">▶ Watch demo</a>
+</p>
 
 ### <img src="media/physskin/superskin.webp" width="106" align="absmiddle" alt="SuperSkin"> PhysSkin × NeDO
 
