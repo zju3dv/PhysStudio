@@ -16,7 +16,7 @@ Our growing collection explores how [materials](#materials) deform and fracture,
 
 We used **GPT Astra** to help implement numerical solvers in **NVIDIA Warp**. The code and scene configurations reveal how choices such as spatial discretization and contact handling shape the resulting motion. [Launch post on X ↗](https://x.com/huahuo359/status/2132716907946221631)
 
-[**PhysSkin**](#physskin) &nbsp; · &nbsp; [**NeuralCut**](#neuralcut) &nbsp; · &nbsp; [**MeGAS**](#megas) &nbsp; · &nbsp; [**DiffWind**](#diffwind) &nbsp; · &nbsp; [Browse all demos](#demos) &nbsp; · &nbsp; [Contributors](#contributors) &nbsp; · &nbsp; [Cite](#citation)
+[**PhysSkin**](#physskin) &nbsp; · &nbsp; [**NeuralCut**](#neuralcut) &nbsp; · &nbsp; [**Agent∇Sim**](#agentsim) &nbsp; · &nbsp; [**MeGAS**](#megas) &nbsp; · &nbsp; [**DiffWind**](#diffwind) &nbsp; · &nbsp; [Browse all demos](#demos) &nbsp; · &nbsp; [Contributors](#contributors) &nbsp; · &nbsp; [Cite](#citation)
 
 <a id="our-papers"></a>
 
@@ -77,6 +77,22 @@ NeuralCut uses PhysSkin-style reduced-order simulation for real-time cutting of 
   </tr>
 </table>
 
+<a id="agentsim"></a>
+
+### <img src="media/project-icons/agentsim.svg" width="32" height="32" align="absmiddle" alt=""> Agent∇Sim
+
+[Paper](https://cdn.jsdelivr.net/gh/fightingff/assets@61e278189d14d54a67a04911f01d663f4890aeeb/agentsim/AgentSim.pdf) · [Project](https://zju3dv.github.io/AgentDiffSim/)
+
+Agent∇Sim uses simulation feedback and optimization history to coordinate physical modeling, numerical exploration, and gradient-based refinement, recovering executable physical systems from observed motion.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/huahuo359/open_access_assets/eb7ab82c5dc3ca3f13d7ba1f153bc1e140cdf83a/AgentDiffSim/videos/teaser-motion.mp4"><img src="media/paper-previews/agentsim-teaser.webp" width="360" alt="Teaser in Agent∇Sim"></a><br><b>Teaser</b></td>
+    <td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/huahuo359/open_access_assets/eb7ab82c5dc3ca3f13d7ba1f153bc1e140cdf83a/AgentDiffSim/videos/pulley-load.mp4"><img src="media/paper-previews/agentsim-pulley.webp" width="360" alt="Pulley intervention in Agent∇Sim"></a><br><b>Pulley intervention</b></td>
+    <td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/huahuo359/open_access_assets/eb7ab82c5dc3ca3f13d7ba1f153bc1e140cdf83a/AgentDiffSim/videos/real-world-airflow.mp4"><img src="media/paper-previews/agentsim-wind.webp" width="360" alt="Wind-driven reconstruction in Agent∇Sim"></a><br><b>Wind-driven reconstruction</b></td>
+  </tr>
+</table>
+
 <a id="megas"></a>
 
 ### <img src="media/project-icons/megas.svg" width="32" height="32" align="absmiddle" alt=""> MeGAS
@@ -117,7 +133,7 @@ DiffWind couples airflow and deformable objects in a differentiable simulator to
 | Fluids | [Thin-Film Bubbles](#thin-film-bubbles) · [Multi-fluid](#multi-fluid) · [Capillary Contact](#capillary-contact) · [Smoke Splats](#smoke-splats) · [Gaussian Splashing](#gaussian-splashing) |
 | Heat | [MeGAS](#demo-megas) · [Ice Melting](#ice-melting) · [Ice Solidification](#ice-solidification) · [LavaGS](#lavags) · [Fire-X GS](#fire-x-gs) |
 | Weather | [DiffWind](#demo-diffwind) · [ThunderGS](#thundergs) · [StormGS](#stormgs) · [SnowyGS](#snowygs) · [RainyGS](#rainygs) |
-| Motion | [PhysSkin](#demo-physskin) · [NeuralCut](#demo-neuralcut) · [Robot Pouring](#robot-pouring) · [EnliveningGS](#enliveninggs) |
+| Motion | [PhysSkin](#demo-physskin) · [NeuralCut](#demo-neuralcut) · [Agent∇Sim](#demo-agentsim) · [Robot Pouring](#robot-pouring) · [EnliveningGS](#enliveninggs) |
 | Fields | [Black Holes](#black-holes) · [Magnetic Rigid Bodies](#magnetic-rigid-bodies) · [Magnetic MPM](#magnetic-mpm) |
 | Nature | [Anthesis](#anthesis) · [Tree & Root Growth](#rhizomorph) · [Windy Trees](#windy-trees) · [Plant Wilting](#plant-wilting) |
 
@@ -478,6 +494,22 @@ SnowyGS combines [A Material Point Method for Snow Simulation](https://alexey.st
 </table>
 
 [**Code →**](https://github.com/zju3dv/NeuralCut) · [**Project →**](https://zju3dv.github.io/NeuralCut/)
+
+<a id="demo-agentsim"></a>
+
+### <img src="media/project-icons/agentsim.svg" width="32" height="32" align="absmiddle" alt=""> Agent∇Sim
+
+[Paper](https://cdn.jsdelivr.net/gh/fightingff/assets@61e278189d14d54a67a04911f01d663f4890aeeb/agentsim/AgentSim.pdf) · [Project](https://zju3dv.github.io/AgentDiffSim/)
+
+Agent∇Sim uses simulation feedback and optimization history to coordinate physical modeling, numerical exploration, and gradient-based refinement, recovering executable physical systems from observed motion.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/huahuo359/open_access_assets/eb7ab82c5dc3ca3f13d7ba1f153bc1e140cdf83a/AgentDiffSim/videos/teaser-motion.mp4"><img src="media/paper-previews/agentsim-teaser.webp" width="360" alt="Teaser in Agent∇Sim"></a><br><b>Teaser</b></td>
+    <td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/huahuo359/open_access_assets/eb7ab82c5dc3ca3f13d7ba1f153bc1e140cdf83a/AgentDiffSim/videos/pulley-load.mp4"><img src="media/paper-previews/agentsim-pulley.webp" width="360" alt="Pulley intervention in Agent∇Sim"></a><br><b>Pulley intervention</b></td>
+    <td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/huahuo359/open_access_assets/eb7ab82c5dc3ca3f13d7ba1f153bc1e140cdf83a/AgentDiffSim/videos/real-world-airflow.mp4"><img src="media/paper-previews/agentsim-wind.webp" width="360" alt="Wind-driven reconstruction in Agent∇Sim"></a><br><b>Wind-driven reconstruction</b></td>
+  </tr>
+</table>
 
 <a id="robot-pouring"></a>
 
