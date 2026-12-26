@@ -1,0 +1,23 @@
+{
+  "sharpa_wave": {
+    "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/sharpa_wave",
+    "revision": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+    "derived_from": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/6eea427eb24189519f32b9f21674cd534d3f973c",
+    "license": "Apache-2.0",
+    "license_file": "hands/sharpa_wave/LICENSE",
+    "documentation": "hands/sharpa_wave/README.md",
+    "contents": "Unmodified MJCF files, left and right CAD assets, documentation, preview image and mirroring script. Used in solo and duo."
+  },
+  "calibration": {
+    "path": "hands/calibration.npz",
+    "generator": "hands/paths.py",
+    "purpose": "Joint-angle waypoints and unloaded endpoint poses fitted to the bundled finger surfaces."
+  },
+  "software": {
+    "warp": "https://github.com/NVIDIA/warp",
+    "numpy": "https://numpy.org/",
+    "scipy": "https://scipy.org/",
+    "cycles": "https://www.blender.org/features/rendering/",
+    "ffmpeg": "https://ffmpeg.org/"
+  }
+}

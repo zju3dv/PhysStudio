@@ -1,0 +1,8 @@
+{
+  "scene": "protector",
+  "blender": "4.2.9 LTS",
+  "width": 1080,
+  "spp": 18,
+  "sha256": "8529e04c5988d7823049fb4b2c1ec6292650bb7722245370f0e7312da1887e8b",
+  "engine": "Cycles OptiX"
+}

@@ -1,0 +1,26 @@
+{
+  "airplane": {
+    "frames": 360,
+    "fps": 24,
+    "width": 1080,
+    "substeps": 40,
+    "samples": 16,
+    "rays": 12
+  },
+  "tear": {
+    "frames": 168,
+    "fps": 24,
+    "width": 1080,
+    "substeps": 20,
+    "samples": 16,
+    "rays": 12
+  },
+  "tissue": {
+    "frames": 288,
+    "fps": 24,
+    "width": 1080,
+    "substeps": 48,
+    "samples": 19,
+    "rays": 10
+  }
+}

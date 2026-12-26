@@ -1,0 +1,38 @@
+{
+  "ziplock": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 24,
+    "backend": "Warp CUDA",
+    "substeps": 24,
+    "seed": 7481,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "zipper": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 24,
+    "seed": 7481,
+    "solve": "solve_zipper.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "snack": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 22,
+    "backend": "Warp CUDA",
+    "substeps": 24,
+    "seed": 7481,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  }
+}

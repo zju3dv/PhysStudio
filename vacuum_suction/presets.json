@@ -1,0 +1,38 @@
+{
+  "glass": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 400,
+    "seed": null,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "repair": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 400,
+    "seed": null,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "hook": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 400,
+    "seed": null,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  }
+}

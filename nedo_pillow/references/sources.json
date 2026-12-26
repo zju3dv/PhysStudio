@@ -1,0 +1,8 @@
+{
+  "project": "https://zhoujingyu.com/nedo/",
+  "paper": "https://zhoujingyu.com/nedo.pdf",
+  "warp": "https://github.com/NVIDIA/warp",
+  "checkpoint": "checkpoints/2026-12-05.pt",
+  "checkpoint_sha256": "2be06733c735120e89ad008b1a79e216290a3026db9b83d5cb6389e06b3c498f",
+  "solver_sha256": "6702d44dd49699dbdfd54cdeca8d528e08b4bb0a0301c599c4d8cc3cf92ce159"
+}

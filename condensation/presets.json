@@ -1,0 +1,65 @@
+{
+  "cola": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 26,
+    "backend": "Warp CUDA",
+    "scripts": {
+      "model.py": "model.py",
+      "render.py": "render.py",
+      "solve.py": "solve_cola.py",
+      "validate.py": "validate.py"
+    },
+    "audit": {
+      "script": "validate.py",
+      "full": [],
+      "recorded": [
+        "--metrics-only"
+      ]
+    },
+    "substeps": 12
+  },
+  "mirror": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 20,
+    "backend": "Warp CUDA",
+    "scripts": {
+      "model.py": "model.py",
+      "render.py": "render.py",
+      "solve.py": "solve_mirror.py",
+      "validate.py": "validate.py"
+    },
+    "audit": {
+      "script": "validate.py",
+      "full": [],
+      "recorded": [
+        "--metrics-only"
+      ]
+    },
+    "substeps": 12
+  },
+  "wiper": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 20,
+    "backend": "Warp CUDA",
+    "scripts": {
+      "model.py": "model.py",
+      "render.py": "render.py",
+      "solve.py": "solve_wiper.py",
+      "validate.py": "validate.py"
+    },
+    "audit": {
+      "script": "validate.py",
+      "full": [],
+      "recorded": [
+        "--metrics-only"
+      ]
+    },
+    "substeps": 12
+  }
+}

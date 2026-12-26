@@ -1,0 +1,68 @@
+{
+  "paste": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 22,
+    "backend": "Warp CUDA",
+    "scripts": {
+      "render.py": "render.py",
+      "render_paste.py": "render_paste.py",
+      "solve.py": "solve_paste.py",
+      "verify.py": "verify.py",
+      "impact.py": "impact.py"
+    },
+    "audit": {
+      "script": "verify.py",
+      "full": [
+        "--states"
+      ],
+      "recorded": []
+    },
+    "substeps": 192
+  },
+  "ketchup": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 20,
+    "backend": "Warp CUDA",
+    "scripts": {
+      "render.py": "render.py",
+      "render_ketchup.py": "render_ketchup.py",
+      "solve.py": "solve_ketchup.py",
+      "verify.py": "verify.py",
+      "impact.py": "impact.py"
+    },
+    "audit": {
+      "script": "verify.py",
+      "full": [
+        "--states"
+      ],
+      "recorded": []
+    },
+    "substeps": 192
+  },
+  "oobleck": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 20,
+    "backend": "Warp CUDA",
+    "scripts": {
+      "impact.py": "impact.py",
+      "render.py": "render.py",
+      "render_oobleck.py": "render_oobleck.py",
+      "solve.py": "solve_oobleck.py",
+      "verify.py": "verify.py"
+    },
+    "audit": {
+      "script": "verify.py",
+      "full": [
+        "--states"
+      ],
+      "recorded": []
+    },
+    "adaptive_sampling": true
+  }
+}

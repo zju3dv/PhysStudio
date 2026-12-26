@@ -1,0 +1,4 @@
+# The launcher uses only the standard library. Create a separate CUDA
+# environment from the upstream NeDO environment.yml for simulation.
+# The offline pattern checks use NumPy. Blender includes its own NumPy.
+numpy>=1.24

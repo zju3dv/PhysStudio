@@ -1,0 +1,18 @@
+{
+  "scene": "carton",
+  "render_sha256": "edb678876423d358fd22ebdfb368cef4c4654b78c2d91cf340aa0c9bb9e08f4a",
+  "sha256": "edb678876423d358fd22ebdfb368cef4c4654b78c2d91cf340aa0c9bb9e08f4a",
+  "width": 1080,
+  "resolution": [
+    1080,
+    1080
+  ],
+  "samples": 18,
+  "devices": [
+    "NVIDIA GeForce RTX 4090"
+  ],
+  "seed": 731,
+  "blender": "4.2.9 LTS",
+  "engine": "Cycles OptiX",
+  "denoising": "OptiX"
+}

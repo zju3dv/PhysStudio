@@ -1,0 +1,5 @@
+{
+  "warp": "https://github.com/NVIDIA/warp",
+  "renderer": "https://www.blender.org/features/rendering/",
+  "assets": "Procedural geometry, materials, lighting and camera paths. No external model or texture files required."
+}

@@ -167,3 +167,13 @@ presets. The solver needs no training data or downloaded meshes. The renderer
 generates the ceramic decoration and uses a packaged can wrap. Override the
 wrap with a 2:1 PNG at `$PHYSSTUDIO_DATA_ROOT/hydraulic_press/wrap.png`.
 See the [artwork attribution](THIRD_PARTY.md#hydraulic-press).
+
+## Everyday Physics
+
+Pipetting, computer cleaning and sponge scenes generate their geometry procedurally. Paper Lab ships five CC0 surface maps with [checksums](paper_lab/surface/checksums.txt) and [source credits](paper_lab/references/sources.json).
+
+The [pillowcase](nedo_pillow/README.md) and [garment](nedo_garments/README.md) scenes generate their own patterns and colliders. Obtain NeDO Standalone and its checkpoint separately from the [authors](https://zhoujingyu.com/nedo/). The [reference hashes](nedo_garments/references/sources.json) identify the upstream files used here. The asset downloader does not install NeDO.
+
+## Manipulation and Material Response
+
+The [cube package](cube_manipulation/README.md) includes the hand meshes, MJCF files and calibration data for the one-hand and two-hand scenes. See [third-party credits](THIRD_PARTY.md#manipulation-and-material-response). Each package provides scene definitions and reference records. Simulation states, render caches and frame sequences are generated locally. The [media manifest](media/manifest.json) identifies the compressed H.264 clips, and each has a JPEG poster and an animated WebP preview.

@@ -1,7 +1,6 @@
 # Release validation
 
-Validated from the PhysStudio checkout on Linux / RTX 3090 with the environment
-listed in [INSTALL.md](INSTALL.md).
+The original checks used Linux and an RTX 3090 with the environment in [INSTALL.md](INSTALL.md). For additional environments and test coverage, see each method guide.
 
 | Area | Completed checks |
 | :--- | :--- |
@@ -29,17 +28,18 @@ listed in [INSTALL.md](INSTALL.md).
 | Black Holes | Three GPU pipelines, light paths, disk transport, orbit, 696 trajectory samples and full-resolution replay |
 | AnisoMPM | Three full-particle GPU runs, constitutive checks, 515 saved states and 12 full-resolution replay frames |
 | Smoke Splats | Three forward GPU runs at full grid resolution, Gaussian projection and MP4 encoding |
-| Launcher | All 78 presets with 75 prior command plans unchanged |
+| Launcher | 138 preset command plans, including 39 Manipulation and Material Response scenes |
 | Downloads | ZIP extraction, CRC-checked cache, destination confinement; SuperSplat manifest, conversion, and camera setup |
-| Media | 81 packaged MP4s with preview files and hashes, including the overview and PhysSkin × NeDO |
+| Media | 141 packaged MP4s with preview files and hashes, including the overview and PhysSkin × NeDO |
 | Package | Wheel includes all method modules, reference attribution, and Plant Wilting, Ice Melting, and Fire-X GS runtime/download metadata |
 | Source | Python syntax, English text, portable paths, local documentation links |
 
 ## Gallery encoding
 
 The README opens with the [PhysStudio overview](media/overview.mp4).
-It runs for 20 seconds at 1280 × 720 and 24 fps, with four five-second grids.
-Its preview is an 800 × 450 animated WebP. The PhysSkin × NeDO comparison
+It runs for 30 seconds at 1280 × 720 and 24 fps, with six five-second grids.
+The last two grids start at 0:20 and 0:25. The 800 × 450 animated WebP
+preview follows the same sequence at 8 fps. The PhysSkin × NeDO comparison
 retains all 2,468 source frames at 30 fps with AAC audio. Both videos use
 fast-start H.264. The [manifest](media/manifest.json) records the packaged
 files.
@@ -292,3 +292,38 @@ recorded flow and solid-boundary diagnostics.
 [Hydraulic Press validation](hydraulic_press/VALIDATION.md) covers the
 three CUDA workflows, geometry and contact tests, short launcher runs,
 full-length state checks and the limits of the reaction estimates.
+
+## Everyday Physics
+
+The 18 square films contain 3,720 frames over 153 seconds. Transfer Pipette runs at 30 fps. The other 17 films run at 24 fps. The [manifest](media/manifest.json) identifies each packaged MP4 by SHA-256. Run `python tools/check_release.py` to verify the packaged videos and local documentation links.
+
+| Project | What to inspect |
+| --- | --- |
+| [Pipetting](pipette_lab/VALIDATION.md) | Liquid volume, dose events and bridge separation |
+| [Computer cleaning](computer_cleaning/VALIDATION.md) | Particle accounting, contact and transport |
+| [Sponge and water](sponge_lab/VALIDATION.md) | Absorption, compression and water balance |
+| [Paper](paper_lab/VALIDATION.md) | Crease motion, opening seams and tissue extraction |
+| [Pillowcases](nedo_pillow/VALIDATION.md) | Cover geometry and contact with the rigid forms |
+| [Garments](nedo_garments/VALIDATION.md) | Gripper release order, rail contact and self-intersection checks |
+
+The 18 downloadable H.264 videos retain the original 1080 x 1080 resolution, timing and frame counts. Encoding with libx264 at CRF 20-24 reduced the total from 158.94 MiB to 43.96 MiB. Per-clip mean SSIM against the original encodes ranges from 0.9762 to 0.9916. Animated WebP previews run at 8 fps at 280 x 280. Both formats use lossy compression.
+
+## Manipulation and Material Response
+
+These 39 recordings use 144 frames at 24 fps and 1080 × 1080 pixels. The H.264 distribution copies total 82.71 MB, down from 179.40 MB. The lowest per-clip mean SSIM against the first encodes was 0.9766. The manifest hashes refer to the distribution copies. WebP previews use 280 × 280 pixels at 8 fps.
+
+The guides below report the original simulation checks. Packaging checks cover launch plans, source and asset integrity, links and media decoding. They do not constitute a second GPU run.
+
+- [Cube Manipulation](cube_manipulation/VALIDATION.md)
+- [Cables and Connectors](cables_connectors/VALIDATION.md)
+- [Boxes and Packaging](boxes_packaging/VALIDATION.md)
+- [Clips and Latches](clips_latches/VALIDATION.md)
+- [Elastic Fitting](elastic_fitting/VALIDATION.md)
+- [Bags, Pouches and Fasteners](bag_fasteners/VALIDATION.md)
+- [Office Supplies](office_supplies/VALIDATION.md)
+- [Adhesion and Peeling](adhesion_peeling/VALIDATION.md)
+- [Suction Cups](vacuum_suction/VALIDATION.md)
+- [Baking and Cooking](baking/VALIDATION.md)
+- [Inflation and Deflation](pneumatic_membranes/VALIDATION.md)
+- [Condensation](condensation/VALIDATION.md)
+- [Non-Newtonian Fluids](non_newtonian/VALIDATION.md)

@@ -26,8 +26,10 @@ def main():
             ast.parse(text, filename=str(p))
             if p.name != "check_release.py":
                 assert all(
-                    s not in text for s in ["/mnt/", "experiments.", "experiments/"]
+                    s not in text for s in ["/mnt/", "experiments/"]
                 ), str(p)
+                # Reject internal module paths while allowing prose ending in "experiments."
+                assert not re.search(r"\bexperiments\.[A-Za-z_]", text), str(p)
         if p.suffix in {".md", ".html"}:
             links = re.findall(r"!?\[[^\]]*\]\(([^)]+)\)", text)
             links += re.findall(r'(?:href|src)="([^"{}]+)"', text)
@@ -65,7 +67,9 @@ def main():
             check=True,
             capture_output=True,
         )
-        preview = ".webp" if entry["method"] == "overview" else ".gif"
+        preview_format = entry.get("preview", {}).get("format", "gif")
+        assert preview_format in {"gif", "webp"}, str(p)
+        preview = "." + preview_format
         assert p.with_suffix(preview).stat().st_size > 0
         assert p.with_suffix(".jpg").stat().st_size > 0
         counts[entry["method"]] = counts.get(entry["method"], 0) + 1

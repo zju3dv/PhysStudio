@@ -1,0 +1,12 @@
+{
+  "scene": "battery",
+  "render_sha256": "cdee98f712304024a7d35ae1636c0b90425865110607cc95123db306bb5bd475",
+  "renderer_sha256": "cdee98f712304024a7d35ae1636c0b90425865110607cc95123db306bb5bd475",
+  "resolution": 1080,
+  "samples": 18,
+  "engine": "CYCLES",
+  "device": "OPTIX",
+  "denoiser": "OPTIX",
+  "blender": "4.2.9 LTS",
+  "fps": 24
+}

@@ -327,3 +327,50 @@ python -m physstudio run hydraulic_press can --gpu 0 --frames 3 --width 320 --ou
 ```
 
 See the [run guide](hydraulic_press/README.md) for the three full recordings.
+
+## Everyday Physics
+
+From the repository root, choose one guide below and install its `requirements.txt`. Use FFmpeg with libx264 and ffprobe for the videos. For Cycles scenes, set `BLENDER_BIN` to the Blender executable if it is outside PATH.
+
+| Guide | Simulation | Rendering and additional tools |
+| --- | --- | --- |
+| [Pipetting](pipette_lab/README.md) | Warp | Blender Cycles |
+| [Computer cleaning](computer_cleaning/README.md) | Warp | Blender Cycles |
+| [Sponge and water](sponge_lab/README.md) | Warp, SciPy | C++14 compiler for liquid surfaces, Blender Cycles |
+| [Paper](paper_lab/README.md) | Warp | Warp ray tracing with bundled surface maps |
+| [Pillowcases](nedo_pillow/README.md) and [garments](nedo_garments/README.md) | External NeDO Standalone and checkpoint | Separate CUDA environment, Blender Cycles |
+
+The NeDO guides explain how to set `NEDO_ROOT` and `NEDO_PYTHON`. Keep the NeDO environment separate from the main installation. A dry run only prints the command and needs no GPU or model download.
+
+```bash
+python -m physstudio run nedo_garments trousers --gpu 0 --dry-run
+python -m physstudio run paper_lab tear --gpu 0 --frames 3 --width 320 --output outputs/paper_smoke
+```
+
+Choose a fresh output directory for each run. A short render can still require the complete simulation for trajectory checks. See individual guides for the meaning of `--frames`.
+
+## Manipulation and Material Response
+
+All 39 presets use NVIDIA Warp on CUDA and Blender 4.2.9 with Cycles and OptiX. Install FFmpeg with libx264 and ffprobe. Set `BLENDER_BIN` to the Blender executable if needed. From the repository root, install the requirements of the selected package in a separate Python environment. For example, to inspect the launch command and then render the first 12 frames of the two-hand cube scene, run
+
+```bash
+python -m physstudio run cube_manipulation duo --gpu 0 --dry-run
+python -m pip install -r cube_manipulation/requirements.txt
+python -m physstudio run cube_manipulation duo --gpu 0 --frames 12 --width 512 --output outputs/cube-test
+```
+
+Choose a fresh output directory. The simulation covers the full trajectory even for a short render. Omit the frame and width overrides to produce a full clip. Each package guide describes the model assumptions, files and checks for its presets.
+
+- [Cube Manipulation](cube_manipulation/README.md) · `solo`, `duo`, `robot`
+- [Cables and Connectors](cables_connectors/README.md) · `usbc`, `ethernet`, `ribbon`
+- [Boxes and Packaging](boxes_packaging/README.md) · `carton`, `pizza`, `unbox`
+- [Clips and Latches](clips_latches/README.md) · `cableclip`, `buckle`, `battery`
+- [Elastic Fitting](elastic_fitting/README.md) · `casefit`, `earbud`, `oring`
+- [Bags, Pouches and Fasteners](bag_fasteners/README.md) · `ziplock`, `zipper`, `snack`
+- [Office Supplies](office_supplies/README.md) · `stapler`, `paperclip`, `stamp`
+- [Adhesion and Peeling](adhesion_peeling/README.md) · `protector`, `tape`, `label`
+- [Suction Cups](vacuum_suction/README.md) · `glass`, `repair`, `hook`
+- [Baking and Cooking](baking/README.md) · `bread`, `cookie`, `pancake`
+- [Inflation and Deflation](pneumatic_membranes/README.md) · `pack`, `balloon`, `cushion`
+- [Condensation](condensation/README.md) · `cola`, `mirror`, `wiper`
+- [Non-Newtonian Fluids](non_newtonian/README.md) · `paste`, `ketchup`, `oobleck`

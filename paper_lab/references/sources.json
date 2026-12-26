@@ -1,0 +1,21 @@
+{
+  "warp": "https://github.com/NVIDIA/warp",
+  "textures": [
+    {
+      "title": "Wood Table 001",
+      "authors": ["Dimitrios Savva", "Rico Cilliers"],
+      "source": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "terms": "https://polyhaven.com/license",
+      "files": ["wood_table_001_diff_4k.jpg", "wood_nor.jpg", "wood_rough.jpg"]
+    },
+    {
+      "title": "Paper 001",
+      "authors": ["ambientCG"],
+      "source": "https://ambientcg.com/view?id=Paper001",
+      "license": "CC0-1.0",
+      "terms": "https://docs.ambientcg.com/license/",
+      "files": ["Paper001_2K-JPG_NormalGL.jpg", "Paper001_2K-JPG_Displacement.jpg"]
+    }
+  ]
+}

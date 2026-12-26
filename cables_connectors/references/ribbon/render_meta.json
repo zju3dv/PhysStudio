@@ -1,0 +1,19 @@
+{
+  "scene": "ribbon",
+  "engine": "Cycles",
+  "device": "OPTIX",
+  "devices": [
+    "NVIDIA GeForce RTX 4090"
+  ],
+  "blender": "4.2.9 LTS",
+  "denoiser": "OPTIX",
+  "seed": 42,
+  "width": 1080,
+  "resolution": [
+    1080,
+    1080
+  ],
+  "samples": 20,
+  "render_sha256": "dee9249382c0607cf6ed5109ab2a2ef25872af91c94e9d8d99ed91faa49b40bb",
+  "sha256": "dee9249382c0607cf6ed5109ab2a2ef25872af91c94e9d8d99ed91faa49b40bb"
+}

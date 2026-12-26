@@ -1,0 +1,23 @@
+{
+  "blower": {
+    "frames": 168,
+    "fps": 24,
+    "width": 1080,
+    "substeps": 12,
+    "samples": 40
+  },
+  "brush": {
+    "frames": 168,
+    "fps": 24,
+    "width": 1080,
+    "substeps": 12,
+    "samples": 40
+  },
+  "vacuum": {
+    "frames": 192,
+    "fps": 24,
+    "width": 1080,
+    "substeps": 12,
+    "samples": 48
+  }
+}

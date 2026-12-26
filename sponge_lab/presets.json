@@ -1,0 +1,29 @@
+{
+  "sponge": {
+    "frames": 216,
+    "fps": 24,
+    "width": 1080,
+    "samples": 64,
+    "backend": "Warp CUDA",
+    "substeps": 24,
+    "simulation_hz": 24
+  },
+  "soak": {
+    "frames": 192,
+    "fps": 24,
+    "width": 1080,
+    "samples": 48,
+    "backend": "Warp CUDA",
+    "substeps": 24,
+    "simulation_hz": 24
+  },
+  "roller": {
+    "frames": 192,
+    "fps": 24,
+    "width": 1080,
+    "samples": 48,
+    "backend": "Warp CUDA",
+    "substeps": 24,
+    "simulation_hz": 24
+  }
+}

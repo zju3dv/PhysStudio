@@ -1,0 +1,38 @@
+{
+  "bread": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 4,
+    "seed": 68122,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "cookie": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 4,
+    "seed": 68123,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "pancake": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 4,
+    "seed": 68124,
+    "solve": "solve_pancake.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  }
+}

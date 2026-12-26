@@ -1,6 +1,7 @@
 """Run the curated PhysStudio demos from portable presets."""
 
 import argparse
+from importlib import import_module
 import json
 import os
 from pathlib import Path
@@ -11,7 +12,30 @@ import sys
 from .paths import ROOT, data_path
 
 
+EVERYDAY = {
+    "cube_manipulation": ("solo", "duo", "robot"),
+    "cables_connectors": ("usbc", "ethernet", "ribbon"),
+    "boxes_packaging": ("carton", "pizza", "unbox"),
+    "clips_latches": ("cableclip", "buckle", "battery"),
+    "elastic_fitting": ("casefit", "earbud", "oring"),
+    "bag_fasteners": ("ziplock", "zipper", "snack"),
+    "office_supplies": ("stapler", "paperclip", "stamp"),
+    "adhesion_peeling": ("protector", "tape", "label"),
+    "vacuum_suction": ("glass", "repair", "hook"),
+    "baking": ("bread", "cookie", "pancake"),
+    "pneumatic_membranes": ("pack", "balloon", "cushion"),
+    "condensation": ("cola", "mirror", "wiper"),
+    "non_newtonian": ("paste", "ketchup", "oobleck"),
+    "pipette_lab": ("transfer", "wells", "bridge"),
+    "computer_cleaning": ("blower", "brush", "vacuum"),
+    "sponge_lab": ("sponge", "soak", "roller"),
+    "paper_lab": ("airplane", "tear", "tissue"),
+    "nedo_pillow": ("sleeve", "cushion", "bolster"),
+    "nedo_garments": ("fold", "hanger", "trousers"),
+}
+
 SCENES = {
+    **EVERYDAY,
     "hydraulic_press": ("can", "copper", "porcelain"),
     "rain": ("playground", "firewoods", "train"),
     "splashing": ("liquify", "wave", "plunge"),
@@ -57,6 +81,9 @@ def command(module, **options):
 
 def plan(args):
     out = args.output
+    if args.method in EVERYDAY:
+        return [command(f"{args.method}.harness", scene=args.scene, output=out,
+                        gpu=args.gpu, frames=args.frames, width=args.width)]
     if args.method == "hydraulic_press":
         return [command("hydraulic_press.harness", scene=args.scene, output=out,
                         gpu=args.gpu, frames=args.frames, width=args.width)]
@@ -399,8 +426,8 @@ def main():
             validate(args.scene, args.frames, args.width, args.gpu)
         except ValueError as e:
             parser.error(str(e))
-    if args.method == "hydraulic_press":
-        from hydraulic_press import validate_options
+    if args.method in EVERYDAY or args.method == "hydraulic_press":
+        validate_options = import_module(args.method).validate_options
 
         try:
             validate_options(args.scene, args.frames, args.width, args.gpu)

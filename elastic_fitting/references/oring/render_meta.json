@@ -1,0 +1,18 @@
+{
+  "scene": "oring",
+  "blender": "4.2.9 LTS",
+  "devices": [
+    "NVIDIA GeForce RTX 3090"
+  ],
+  "engine": "Cycles OptiX",
+  "denoiser": "OptiX",
+  "resolution": [
+    1080,
+    1080
+  ],
+  "width": 1080,
+  "samples": 20,
+  "render_sha256": "24e5f012998c56479d06ecb3b87c27157175db19cc4fa0880313d68165ac9e83",
+  "sha256": "24e5f012998c56479d06ecb3b87c27157175db19cc4fa0880313d68165ac9e83",
+  "seed": 319
+}

@@ -1,0 +1,1036 @@
+{
+  "solo": {
+    "solver_sha256": "a58d623622be97dfc3732fb28949e5e04438611a7113c71b5566548b6a32715e",
+    "renderer_sha256": "6ee915e5aa05aae0e5728ec8c225fb3b4b7b49b4e31abeda893bdbd331c7dfcc",
+    "reference_movie_sha256": "37291695b1a321d1374464ebe2a8f4022bc490253b6980be7bc852e86e317c60",
+    "solver": {
+      "scene": "solo",
+      "frames": 144,
+      "fps": 24,
+      "seed": 0,
+      "device": "cuda:0",
+      "scramble": [
+        "U",
+        "R",
+        "U'",
+        "R'"
+      ],
+      "known_inverse": [
+        "R",
+        "U",
+        "R'",
+        "U'"
+      ],
+      "fixed_core": true,
+      "inertia_kg_m2": 1.9692346153846154e-05,
+      "dt_seconds": 0.00043402777777777775,
+      "friction": 0.61,
+      "pad_stiffness_N_m": 3300.0,
+      "detent_Nm": 0.0159,
+      "damping_Nms": 0.0011,
+      "first": 5,
+      "period": 31,
+      "fingers": [
+        [
+          [
+            "right",
+            1
+          ],
+          [
+            "right",
+            2
+          ]
+        ],
+        [
+          [
+            "right",
+            4
+          ],
+          [
+            "right",
+            3
+          ]
+        ],
+        [
+          [
+            "right",
+            1
+          ],
+          [
+            "right",
+            2
+          ]
+        ],
+        [
+          [
+            "right",
+            4
+          ],
+          [
+            "right",
+            3
+          ]
+        ]
+      ],
+      "digit_names": [
+        [
+          "right_index",
+          "right_middle"
+        ],
+        [
+          "right_little",
+          "right_ring"
+        ],
+        [
+          "right_index",
+          "right_middle"
+        ],
+        [
+          "right_little",
+          "right_ring"
+        ]
+      ],
+      "max_pad_compression_mm": 0.4179485265367079,
+      "fixed_wrist": true,
+      "hinges_per_hand": 22,
+      "joint_limits_checked": true,
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/sharpa_wave",
+      "limitations": "Known inverse. Kinematic joints and rigid posts. Fixture restrains the core and inactive layers. Two material contact patches, reduced torsional dynamics and a passive fourfold detent. Illustrative friction and bearing parameters.",
+      "right_wrist_pose": [
+        [
+          -0.7071067811865476,
+          0.7020217188328346,
+          0.08464931356480453,
+          0.04338156177916759
+        ],
+        [
+          0.0,
+          0.11971220728891936,
+          -0.9928086358538663,
+          0.162352777226848
+        ],
+        [
+          -0.7071067811865476,
+          -0.7020217188328346,
+          -0.08464931356480453,
+          0.0586184382208324
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "frictionless_max_rad": 0.0,
+      "terminal_error_rad": [
+        7.347264562085343e-06,
+        2.9365208487064365e-06,
+        -6.870427403882218e-06,
+        -2.8173115591556552e-06
+      ],
+      "terminal_rates_rad_s": [
+        -0.0001600794930709526,
+        -0.00012638038606382906,
+        0.00017836398910731077,
+        0.00012082481407560408
+      ],
+      "peak_normal_N": 2.633635997772217,
+      "peak_torque_Nm": 0.0224335677921772,
+      "release_angles_deg": [
+        -61.13038635253906,
+        -81.80552673339844,
+        61.39973449707031,
+        81.79048919677734
+      ],
+      "pair_contact_seconds": [
+        0.59765625,
+        0.599392361111111,
+        0.59765625,
+        0.5989583333333333
+      ],
+      "pair_positive_power_seconds": [
+        0.37543402777777773,
+        0.30512152777777773,
+        0.3064236111111111,
+        0.30902777777777773
+      ],
+      "per_digit_peak_normal_N": [
+        [
+          1.2881139516830444,
+          1.2591191530227661
+        ],
+        [
+          1.379194736480713,
+          1.2553582191467285
+        ],
+        [
+          1.2880955934524536,
+          1.259116768836975
+        ],
+        [
+          1.3792301416397095,
+          1.2553582191467285
+        ]
+      ],
+      "per_digit_peak_torque_Nm": [
+        [
+          0.015092666260898113,
+          0.007770867552608252
+        ],
+        [
+          0.013028464280068874,
+          0.008288174867630005
+        ],
+        [
+          0.01357293501496315,
+          0.006505386903882027
+        ],
+        [
+          0.013472714461386204,
+          0.00843788217753172
+        ]
+      ],
+      "per_digit_net_work_mJ": [
+        [
+          6.000380992889404,
+          3.1894783973693848
+        ],
+        [
+          4.256655693054199,
+          2.654866933822632
+        ],
+        [
+          6.525899887084961,
+          2.65569806098938
+        ],
+        [
+          4.049160003662109,
+          2.8614373207092285
+        ]
+      ],
+      "per_digit_positive_work_share": [
+        [
+          0.6517267227172852,
+          0.34827330708503723
+        ],
+        [
+          0.6122309565544128,
+          0.38776910305023193
+        ],
+        [
+          0.6893590688705444,
+          0.31064099073410034
+        ],
+        [
+          0.6032463312149048,
+          0.39675372838974
+        ]
+      ],
+      "lead_only_max_deg": [
+        20.28083610534668,
+        15.07051944732666,
+        20.059293746948242,
+        14.923395156860352
+      ],
+      "helper_only_max_deg": [
+        12.143672943115234,
+        11.25954532623291,
+        12.144959449768066,
+        11.255168914794922
+      ],
+      "lead_only_final_deg": [
+        -0.00015113827248569578,
+        -8.625331975053996e-05,
+        8.152332156896591e-05,
+        8.652837277622893e-05
+      ],
+      "helper_only_final_deg": [
+        -6.782921991543844e-05,
+        -5.7951427152147517e-05,
+        6.467624189099297e-05,
+        5.779254934168421e-05
+      ],
+      "contact_drive_mismatch_deg": 0.18447954697847613,
+      "facelets_misplaced": [
+        12,
+        16,
+        22,
+        12,
+        0
+      ],
+      "solved": true,
+      "independent_facelet_check": true
+    },
+    "render": {
+      "scene": "solo",
+      "blender": "4.2.9 LTS",
+      "engine": "Cycles OptiX",
+      "devices": [
+        "NVIDIA GeForce RTX 3090"
+      ],
+      "seed": 1441,
+      "width": 1080,
+      "samples": 20,
+      "sha256": "6ee915e5aa05aae0e5728ec8c225fb3b4b7b49b4e31abeda893bdbd331c7dfcc"
+    },
+    "geometry": {
+      "scene": "solo",
+      "frames": 144,
+      "fk_verified": true,
+      "fixed_wrists": true,
+      "joint_limits_checked": true,
+      "hands": {
+        "right": {
+          "wrist_max_translation_mm": 0.0,
+          "wrist_max_rotation_deg": 0.0,
+          "max_fk_error": 8.881784197001252e-16,
+          "joint_limit_margin_rad": 0.0,
+          "hinges_moving_over_1deg": 17,
+          "hinge_excursion_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            35.9295,
+            2.0785,
+            58.1417,
+            16.0967,
+            18.7195,
+            6.2017,
+            52.3156,
+            17.0426,
+            26.8249,
+            15.5563,
+            42.8913,
+            17.742,
+            6.5034,
+            27.4435,
+            7.5798,
+            57.7202,
+            14.2833
+          ],
+          "peak_joint_speed_rad_s": 7.08027829698724
+        }
+      },
+      "hard_min_clearance_mm": 0.07769406592209559,
+      "pad_max_compression_mm": 0.3860803441976413,
+      "off_target_max_penetration_mm": 0.0,
+      "contact_frames": 60,
+      "two_pad_frames": 59,
+      "contact_frames_by_move": [
+        14,
+        15,
+        15,
+        15
+      ],
+      "contact_details": [
+        {
+          "move": "R",
+          "hand": "right",
+          "digits": [
+            "index",
+            "middle"
+          ],
+          "frames_by_digit": [
+            14,
+            15
+          ],
+          "both_frames": 14
+        },
+        {
+          "move": "U",
+          "hand": "right",
+          "digits": [
+            "pinky",
+            "ring"
+          ],
+          "frames_by_digit": [
+            15,
+            15
+          ],
+          "both_frames": 15
+        },
+        {
+          "move": "R'",
+          "hand": "right",
+          "digits": [
+            "index",
+            "middle"
+          ],
+          "frames_by_digit": [
+            15,
+            15
+          ],
+          "both_frames": 15
+        },
+        {
+          "move": "U'",
+          "hand": "right",
+          "digits": [
+            "pinky",
+            "ring"
+          ],
+          "frames_by_digit": [
+            15,
+            15
+          ],
+          "both_frames": 15
+        }
+      ],
+      "self_intersection_frames": 0,
+      "scope": "Saved frames only. Depth and clearance use visual vertices and full-pitch cubie boxes. Link checks test proper triangle crossings, excluding same-body, direct parent and MJCF-excluded pairs. No continuous collision test. Fixture checks cover moving hand meshes against the floor, seat and central pedestal envelopes. Wrist posts, cables and fasteners are not individually checked. Negative AABB gaps indicate overlapping bounds only. The projected gap uses the tilted stage x-axis.",
+      "max_tactile_gap_error_mm": 3.469446951953614e-14,
+      "load_contact_match": true,
+      "min_hand_above_floor_mm": 133.45099559304737,
+      "seat_gap_bound_mm": 19.94573800993662,
+      "base_gap_bound_mm": 51.950995593047374,
+      "substeps_per_frame": 96,
+      "force_controls_verified": true,
+      "min_per_digit_positive_work_share": 0.31064101049989884,
+      "simultaneous_positive_power_seconds": [
+        0.37543402777777773,
+        0.30512152777777773,
+        0.3064236111111111,
+        0.30902777777777773
+      ],
+      "max_bearing_residual_Nm": 2.2980789883683336e-08,
+      "puzzle_trace_verified": true,
+      "state_sha256": "fd5be30a93c24069854b9b6f644c5c528512f7823d75afd50d76bf90c700e522"
+    }
+  },
+  "duo": {
+    "solver_sha256": "a58d623622be97dfc3732fb28949e5e04438611a7113c71b5566548b6a32715e",
+    "renderer_sha256": "6ee915e5aa05aae0e5728ec8c225fb3b4b7b49b4e31abeda893bdbd331c7dfcc",
+    "reference_movie_sha256": "4ffeb2d8a22e93085440897aaa114972088e6f3751ee177a10279b21b15aa73f",
+    "solver": {
+      "scene": "duo",
+      "frames": 144,
+      "fps": 24,
+      "seed": 0,
+      "device": "cuda:0",
+      "scramble": [
+        "U'",
+        "R",
+        "U'",
+        "R'",
+        "U"
+      ],
+      "known_inverse": [
+        "U'",
+        "R",
+        "U",
+        "R'",
+        "U"
+      ],
+      "fixed_core": true,
+      "inertia_kg_m2": 1.9692346153846154e-05,
+      "dt_seconds": 0.00043402777777777775,
+      "friction": 0.61,
+      "pad_stiffness_N_m": 3300.0,
+      "detent_Nm": 0.0159,
+      "damping_Nms": 0.0011,
+      "first": 4,
+      "period": 25,
+      "fingers": [
+        [
+          [
+            "left",
+            1
+          ],
+          [
+            "left",
+            2
+          ]
+        ],
+        [
+          [
+            "right",
+            1
+          ],
+          [
+            "right",
+            2
+          ]
+        ],
+        [
+          [
+            "left",
+            1
+          ],
+          [
+            "left",
+            2
+          ]
+        ],
+        [
+          [
+            "right",
+            1
+          ],
+          [
+            "right",
+            2
+          ]
+        ],
+        [
+          [
+            "left",
+            1
+          ],
+          [
+            "left",
+            2
+          ]
+        ]
+      ],
+      "digit_names": [
+        [
+          "left_index",
+          "left_middle"
+        ],
+        [
+          "right_index",
+          "right_middle"
+        ],
+        [
+          "left_index",
+          "left_middle"
+        ],
+        [
+          "right_index",
+          "right_middle"
+        ],
+        [
+          "left_index",
+          "left_middle"
+        ]
+      ],
+      "max_pad_compression_mm": 0.38745451580143864,
+      "fixed_wrist": true,
+      "hinges_per_hand": 22,
+      "joint_limits_checked": true,
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/sharpa_wave",
+      "limitations": "Known inverse. Kinematic joints and rigid posts. Fixture restrains the core and inactive layers. Two material contact patches, reduced torsional dynamics and a passive fourfold detent. Illustrative friction and bearing parameters.",
+      "left_wrist_pose": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.012
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.162
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          0.095
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "right_wrist_pose": [
+        [
+          -1.0,
+          0.0,
+          0.0,
+          0.095
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.162
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.012
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "frictionless_max_rad": 0.0,
+      "terminal_error_rad": [
+        2.436240645842247e-05,
+        -2.436240645842247e-05,
+        -2.4004778589770126e-05,
+        2.4004778589770126e-05,
+        -2.4004778589770126e-05
+      ],
+      "terminal_rates_rad_s": [
+        -0.0005733969737775624,
+        0.0005733969737775624,
+        0.0005970841157250106,
+        -0.0005970841157250106,
+        0.0005970841157250106
+      ],
+      "peak_normal_N": 2.5325605869293213,
+      "peak_torque_Nm": 0.02310691401362419,
+      "release_angles_deg": [
+        77.41371154785156,
+        -77.41371154785156,
+        -77.55338287353516,
+        77.55338287353516,
+        -77.55338287353516
+      ],
+      "pair_contact_seconds": [
+        0.48263888888888884,
+        0.48263888888888884,
+        0.48263888888888884,
+        0.48263888888888884,
+        0.48263888888888884
+      ],
+      "pair_positive_power_seconds": [
+        0.2560763888888889,
+        0.2560763888888889,
+        0.2578125,
+        0.2578125,
+        0.2578125
+      ],
+      "per_digit_peak_normal_N": [
+        [
+          1.2785999774932861,
+          1.2721164226531982
+        ],
+        [
+          1.2785999774932861,
+          1.2721164226531982
+        ],
+        [
+          1.2785999774932861,
+          1.2721164226531982
+        ],
+        [
+          1.2785999774932861,
+          1.2721164226531982
+        ],
+        [
+          1.2785999774932861,
+          1.2721164226531982
+        ]
+      ],
+      "per_digit_peak_torque_Nm": [
+        [
+          0.013608506880700588,
+          0.009498406201601028
+        ],
+        [
+          0.013608506880700588,
+          0.009498403407633305
+        ],
+        [
+          0.013410994783043861,
+          0.009209692478179932
+        ],
+        [
+          0.013410994783043861,
+          0.009209693409502506
+        ],
+        [
+          0.013410994783043861,
+          0.009209692478179932
+        ]
+      ],
+      "per_digit_net_work_mJ": [
+        [
+          4.376957416534424,
+          4.010135650634766
+        ],
+        [
+          4.376958847045898,
+          4.010134696960449
+        ],
+        [
+          4.909615516662598,
+          3.481881856918335
+        ],
+        [
+          4.909614562988281,
+          3.4818828105926514
+        ],
+        [
+          4.909615516662598,
+          3.481881856918335
+        ]
+      ],
+      "per_digit_positive_work_share": [
+        [
+          0.5836929082870483,
+          0.41630712151527405
+        ],
+        [
+          0.5836929678916931,
+          0.4163069725036621
+        ],
+        [
+          0.600975513458252,
+          0.39902451634407043
+        ],
+        [
+          0.600975513458252,
+          0.3990245461463928
+        ],
+        [
+          0.600975513458252,
+          0.39902451634407043
+        ]
+      ],
+      "lead_only_max_deg": [
+        15.069990158081055,
+        15.069992065429688,
+        15.07313346862793,
+        15.07313346862793,
+        15.07313346862793
+      ],
+      "helper_only_max_deg": [
+        11.367796897888184,
+        11.367796897888184,
+        11.364065170288086,
+        11.364065170288086,
+        11.364065170288086
+      ],
+      "lead_only_final_deg": [
+        -0.0013364356709644198,
+        0.0013364361366257071,
+        0.0012022246373817325,
+        -0.0012022240553051233,
+        0.0012022246373817325
+      ],
+      "helper_only_final_deg": [
+        -0.0009676387999206781,
+        0.0009676387999206781,
+        0.0009698255453258753,
+        -0.0009698255453258753,
+        0.0009698255453258753
+      ],
+      "contact_drive_mismatch_deg": 0.1958076588029072,
+      "facelets_misplaced": [
+        16,
+        19,
+        24,
+        22,
+        12,
+        0
+      ],
+      "solved": true,
+      "independent_facelet_check": true
+    },
+    "render": {
+      "scene": "duo",
+      "blender": "4.2.9 LTS",
+      "engine": "Cycles OptiX",
+      "devices": [
+        "NVIDIA GeForce RTX 3090"
+      ],
+      "seed": 1441,
+      "width": 1080,
+      "samples": 20,
+      "sha256": "6ee915e5aa05aae0e5728ec8c225fb3b4b7b49b4e31abeda893bdbd331c7dfcc"
+    },
+    "geometry": {
+      "scene": "duo",
+      "frames": 144,
+      "fk_verified": true,
+      "fixed_wrists": true,
+      "joint_limits_checked": true,
+      "hands": {
+        "left": {
+          "wrist_max_translation_mm": 0.0,
+          "wrist_max_rotation_deg": 0.0,
+          "max_fk_error": 8.881784197001252e-16,
+          "joint_limit_margin_rad": 1.27675647831893e-15,
+          "hinges_moving_over_1deg": 8,
+          "hinge_excursion_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            23.7989,
+            3.9198,
+            56.0923,
+            17.7774,
+            23.7359,
+            9.8817,
+            37.1777,
+            16.3586,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_joint_speed_rad_s": 6.578368559093128
+        },
+        "right": {
+          "wrist_max_translation_mm": 0.0,
+          "wrist_max_rotation_deg": 0.0,
+          "max_fk_error": 8.881784197001252e-16,
+          "joint_limit_margin_rad": 1.27675647831893e-15,
+          "hinges_moving_over_1deg": 8,
+          "hinge_excursion_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            23.7989,
+            3.9198,
+            56.0923,
+            17.7774,
+            23.7359,
+            9.8817,
+            37.1777,
+            16.3586,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_joint_speed_rad_s": 6.578368571830805
+        }
+      },
+      "hard_min_clearance_mm": 0.08359399647565706,
+      "pad_max_compression_mm": 0.3811753375853547,
+      "off_target_max_penetration_mm": 0.0,
+      "contact_frames": 60,
+      "two_pad_frames": 60,
+      "contact_frames_by_move": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "contact_details": [
+        {
+          "move": "U'",
+          "hand": "left",
+          "digits": [
+            "index",
+            "middle"
+          ],
+          "frames_by_digit": [
+            12,
+            12
+          ],
+          "both_frames": 12
+        },
+        {
+          "move": "R",
+          "hand": "right",
+          "digits": [
+            "index",
+            "middle"
+          ],
+          "frames_by_digit": [
+            12,
+            12
+          ],
+          "both_frames": 12
+        },
+        {
+          "move": "U",
+          "hand": "left",
+          "digits": [
+            "index",
+            "middle"
+          ],
+          "frames_by_digit": [
+            12,
+            12
+          ],
+          "both_frames": 12
+        },
+        {
+          "move": "R'",
+          "hand": "right",
+          "digits": [
+            "index",
+            "middle"
+          ],
+          "frames_by_digit": [
+            12,
+            12
+          ],
+          "both_frames": 12
+        },
+        {
+          "move": "U",
+          "hand": "left",
+          "digits": [
+            "index",
+            "middle"
+          ],
+          "frames_by_digit": [
+            12,
+            12
+          ],
+          "both_frames": 12
+        }
+      ],
+      "self_intersection_frames": 0,
+      "scope": "Saved frames only. Depth and clearance use visual vertices and full-pitch cubie boxes. Link checks test proper triangle crossings, excluding same-body, direct parent and MJCF-excluded pairs. No continuous collision test. Fixture checks cover moving hand meshes against the floor, seat and central pedestal envelopes. Wrist posts, cables and fasteners are not individually checked. Negative AABB gaps indicate overlapping bounds only. The projected gap uses the tilted stage x-axis.",
+      "hand_pair_aabb_min_gap_mm": -3.2730363308236257,
+      "hand_pair_intersection_frames": 0,
+      "max_tactile_gap_error_mm": 4.85722573273506e-14,
+      "load_contact_match": true,
+      "min_hand_above_floor_mm": 109.31289234963585,
+      "seat_gap_bound_mm": 22.07270670723417,
+      "base_gap_bound_mm": 27.812892349635842,
+      "hand_pair_projected_gap_mm": 1.3915063989201446,
+      "substeps_per_frame": 96,
+      "force_controls_verified": true,
+      "min_per_digit_positive_work_share": 0.39902442434784635,
+      "simultaneous_positive_power_seconds": [
+        0.2560763888888889,
+        0.2560763888888889,
+        0.2578125,
+        0.2578125,
+        0.2578125
+      ],
+      "max_bearing_residual_Nm": 1.304701085710902e-08,
+      "puzzle_trace_verified": true,
+      "state_sha256": "ed1291d2516b132a18a865aa7d0d9bb4a89ad85246a1a644eab8978d95aa26a0"
+    }
+  },
+  "robot": {
+    "solver_sha256": "277019278e742f9a1938e6fb1a0f700d6b2ef3d7e776e22db5de4961d5efe7d0",
+    "renderer_sha256": "088c23997462e47d7386678d062a6d424a8062e99b27bff380ce12504330c52f",
+    "reference_movie_sha256": "d17e76b55a94ca0864e8733c2a8b08acd8abab2aca122b3283b9303ef38923ff",
+    "solver": {
+      "scene": "robot",
+      "frames": 144,
+      "fps": 24,
+      "seed": 0,
+      "device": "cuda:0",
+      "scramble": [
+        "U'",
+        "F",
+        "R",
+        "D'",
+        "L",
+        "B'",
+        "U",
+        "R'",
+        "F'"
+      ],
+      "known_inverse": [
+        "F",
+        "R",
+        "U'",
+        "B",
+        "L'",
+        "D",
+        "R'",
+        "F'",
+        "U"
+      ],
+      "fixed_core": true,
+      "inertia_kg_m2": 1.9692346153846154e-05,
+      "dt_seconds": 0.00043402777777777775,
+      "friction": 0.89,
+      "limitations": "Known inverse, kinematic manipulators. Ideal constraints hold inactive layers. One dynamic coordinate per move. No full-body dynamics or autonomous planning.",
+      "frictionless_max_rad": 0.0,
+      "terminal_error_rad": [
+        7.549789948768648e-08,
+        7.549789948768648e-08,
+        -7.549789948768648e-08,
+        7.549789948768648e-08,
+        -7.549789948768648e-08,
+        7.549789948768648e-08,
+        -7.549789948768648e-08,
+        -7.549789948768648e-08,
+        7.549789948768648e-08
+      ],
+      "terminal_rates_rad_s": [
+        -9.263542324333685e-07,
+        -9.263542324333685e-07,
+        9.263542324333685e-07,
+        -9.263542324333685e-07,
+        9.263542324333685e-07,
+        -9.263542324333685e-07,
+        9.263542324333685e-07,
+        9.263542324333685e-07,
+        -9.263542324333685e-07
+      ],
+      "peak_normal_N": 8.447999954223633,
+      "peak_torque_Nm": 0.018351197242736816,
+      "peak_lag_deg": 0.30052831768989563,
+      "facelets_misplaced": [
+        40,
+        40,
+        41,
+        40,
+        37,
+        33,
+        26,
+        22,
+        12,
+        0
+      ],
+      "solved": true,
+      "independent_facelet_check": true
+    },
+    "render": {
+      "scene": "robot",
+      "blender": "4.2.9 LTS",
+      "engine": "Cycles OptiX",
+      "devices": [
+        "NVIDIA GeForce RTX 4090"
+      ],
+      "seed": 1441,
+      "width": 1080,
+      "samples": 20,
+      "sha256": "088c23997462e47d7386678d062a6d424a8062e99b27bff380ce12504330c52f"
+    },
+    "geometry": {
+      "scene": "robot",
+      "frames": 144,
+      "substeps_per_frame": 96,
+      "facelets_misplaced": [
+        40,
+        40,
+        41,
+        40,
+        37,
+        33,
+        26,
+        22,
+        12,
+        0
+      ],
+      "puzzle_trace_verified": true,
+      "opposed_chucks_verified": true,
+      "frictionless_max_rad": 0.0,
+      "max_bearing_residual_Nm": 2.18395909291208e-08,
+      "state_sha256": "9f61ea19fc37483e7f0f9960c0747068f4d3ac71b1516c25fdec4e39b44cc538",
+      "scope": "Cached states and chuck commands. No CAD interference or hardware tests."
+    }
+  }
+}

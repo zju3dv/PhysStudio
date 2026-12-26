@@ -1,0 +1,38 @@
+{
+  "cableclip": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 2048,
+    "seed": 0,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "buckle": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 2048,
+    "seed": 0,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "battery": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 2048,
+    "seed": 0,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  }
+}

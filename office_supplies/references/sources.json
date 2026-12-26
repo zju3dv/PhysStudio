@@ -1,0 +1,7 @@
+{
+  "warp": "https://github.com/NVIDIA/warp",
+  "numpy": "https://numpy.org/",
+  "cycles": "https://www.blender.org/features/rendering/",
+  "ffmpeg": "https://ffmpeg.org/",
+  "scipy": "https://scipy.org/"
+}

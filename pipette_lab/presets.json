@@ -1,0 +1,29 @@
+{
+  "transfer": {
+    "frames": 240,
+    "fps": 30,
+    "width": 1080,
+    "samples": 48,
+    "backend": "Warp CUDA",
+    "substeps": 384,
+    "simulation_hz": 60
+  },
+  "wells": {
+    "frames": 192,
+    "fps": 24,
+    "width": 1080,
+    "samples": 48,
+    "backend": "Warp CUDA",
+    "substeps": 80,
+    "simulation_hz": 120
+  },
+  "bridge": {
+    "frames": 192,
+    "fps": 24,
+    "width": 1080,
+    "samples": 48,
+    "backend": "Warp CUDA",
+    "substeps": 80,
+    "simulation_hz": 120
+  }
+}

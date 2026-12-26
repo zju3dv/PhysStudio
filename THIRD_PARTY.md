@@ -240,3 +240,15 @@ NASA media are bundled. [References](black_holes/references/sources.json).
 - [NVIDIA Warp](https://github.com/NVIDIA/warp), [PyBullet](https://github.com/bulletphysics/bullet3)
   and [Blender](https://www.blender.org/) are external runtime dependencies.
   See [method references](hydraulic_press/references/sources.json).
+
+## Everyday Physics
+
+- [NeDO](https://zhoujingyu.com/nedo/) supplies the external cloth solver and checkpoint for [pillowcases](nedo_pillow/references/sources.json) and [garments](nedo_garments/references/sources.json). Both remain separate from this distribution. Follow the upstream terms for their use.
+- Paper Lab includes maps from [Wood Table 001](https://polyhaven.com/a/wood_table_001) by Dimitrios Savva and Rico Cilliers and [Paper 001](https://ambientcg.com/view?id=Paper001) by ambientCG. The [source list](paper_lab/references/sources.json) records the files and CC0 terms.
+- [NVIDIA Warp](https://github.com/NVIDIA/warp), [Blender](https://www.blender.org/) and [FFmpeg](https://ffmpeg.org/) are external tools. The [installation table](INSTALL.md#everyday-physics) lists which scenes use them.
+
+## Manipulation and Material Response
+
+`cube_manipulation/hands/sharpa_wave/` includes the [Sharpa Wave MJCF model](https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/sharpa_wave) from Google DeepMind MuJoCo Menagerie at revision `0b8773ab17a2472e819ac366cd9f73d4df352435`, derived from [Sharpa Robotics’ URDF](https://github.com/sharpa-robotics/sharpa-urdf-usd-xml/tree/6eea427eb24189519f32b9f21674cd534d3f973c). See the [Apache-2.0 license](cube_manipulation/hands/sharpa_wave/LICENSE) and [upstream notes](cube_manipulation/hands/sharpa_wave/README.md).
+
+The 13 packages use NVIDIA Warp for simulation and Blender Cycles for rendering. The video tools and GPU runtimes are installed separately.

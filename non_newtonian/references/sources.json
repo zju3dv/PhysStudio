@@ -1,0 +1,9 @@
+{
+  "warp": "https://github.com/NVIDIA/warp",
+  "numpy": "https://numpy.org/",
+  "cycles": "https://www.blender.org/features/rendering/",
+  "ffmpeg": "https://ffmpeg.org/",
+  "affine_particle_in_cell": "https://www.math.ucla.edu/~cffjiang/research/apic/paper.pdf",
+  "frictional_transition": "https://arxiv.org/abs/1311.4099",
+  "impact_experiments": "https://jfi.uchicago.edu/~jaeger/group/JaegerGroupPapers/suspensions/nature11187.pdf"
+}

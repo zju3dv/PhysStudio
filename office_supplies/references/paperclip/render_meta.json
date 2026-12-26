@@ -1,0 +1,17 @@
+{
+  "scene": "paperclip",
+  "devices": [
+    "NVIDIA GeForce RTX 4090"
+  ],
+  "engine": "Cycles OptiX",
+  "denoiser": "OPTIX",
+  "blender": "4.2.9 LTS",
+  "resolution": [
+    1080,
+    1080
+  ],
+  "width": 1080,
+  "samples": 18,
+  "render_sha256": "af249a4c01cc9cd4bc4d6614dc068f740257ac1961cd38a692eca7de92ea9f64",
+  "sha256": "af249a4c01cc9cd4bc4d6614dc068f740257ac1961cd38a692eca7de92ea9f64"
+}

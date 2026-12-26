@@ -1,0 +1,92 @@
+{
+  "fold": {
+    "frames": 192,
+    "fps": 24,
+    "width": 1080,
+    "samples": 32,
+    "backend": "NeDO Standalone CUDA",
+    "substeps": 13,
+    "warmup_frames": 0,
+    "iterations": 8,
+    "vertices": 5122,
+    "density": 0.255,
+    "friction": 0.82,
+    "phases": [
+      {
+        "frame": 0,
+        "name": "left",
+        "pins": 20
+      },
+      {
+        "frame": 53,
+        "name": "right",
+        "pins": 20
+      },
+      {
+        "frame": 107,
+        "name": "hem",
+        "pins": 23
+      },
+      {
+        "frame": 167,
+        "name": "free",
+        "pins": 0
+      }
+    ]
+  },
+  "hanger": {
+    "frames": 192,
+    "fps": 24,
+    "width": 1080,
+    "samples": 32,
+    "backend": "NeDO Standalone CUDA",
+    "substeps": 13,
+    "warmup_frames": 0,
+    "iterations": 8,
+    "vertices": 5122,
+    "density": 0.195,
+    "friction": 0.64,
+    "phases": [
+      {
+        "frame": 0,
+        "name": "lift",
+        "pins": 12
+      },
+      {
+        "frame": 28,
+        "name": "free",
+        "pins": 0
+      }
+    ]
+  },
+  "trousers": {
+    "frames": 192,
+    "fps": 24,
+    "width": 1080,
+    "samples": 36,
+    "backend": "NeDO Standalone CUDA",
+    "substeps": 13,
+    "warmup_frames": 42,
+    "iterations": 12,
+    "vertices": 5425,
+    "density": 0.3,
+    "friction": 0.74,
+    "phases": [
+      {
+        "frame": 0,
+        "name": "lower",
+        "pins": 32
+      },
+      {
+        "frame": 103,
+        "name": "waist",
+        "pins": 16
+      },
+      {
+        "frame": 134,
+        "name": "free",
+        "pins": 0
+      }
+    ]
+  }
+}

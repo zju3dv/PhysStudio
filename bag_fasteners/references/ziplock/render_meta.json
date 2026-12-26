@@ -1,0 +1,11 @@
+{
+  "scene": "ziplock",
+  "render_sha256": "82c8e2c5acc3c1a9f6904326e57259e9b9c56556221d20990c3995f405c444c6",
+  "sha256": "82c8e2c5acc3c1a9f6904326e57259e9b9c56556221d20990c3995f405c444c6",
+  "resolution": 1080,
+  "samples": 24,
+  "blender": "4.2.9 LTS",
+  "engine": "Cycles",
+  "device": "OPTIX",
+  "denoiser": "OPTIX"
+}

@@ -1,0 +1,38 @@
+{
+  "protector": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 34,
+    "seed": 821,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "tape": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 36,
+    "seed": 821,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "label": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 72,
+    "seed": 821,
+    "solve": "solve_label.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  }
+}

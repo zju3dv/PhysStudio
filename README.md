@@ -4,13 +4,18 @@
 
 **An open-source world simulator for recreating and exploring physics-based animation.**
 
-<a href="media/overview.mp4"><img src="media/overview.webp" width="960" alt="Watch the 20-second PhysStudio overview with four animated grids of physics simulations"></a>
+<a href="media/overview.mp4"><img src="media/overview.webp" width="960" alt="Watch the 30-second PhysStudio overview with six animated grids of physics simulations"></a>
 
-[**▶ Watch overview**](media/overview.mp4) &nbsp; · &nbsp; [**Deformation Transfer ↗**](https://zju3dv.github.io/PhysStudio/deformation_transfer/index.html) &nbsp; · &nbsp; [**Online simulator ↗**](https://zju3dv.github.io/PhysStudio/simulator/index.html) &nbsp; · &nbsp; [**▶ PhysSkin × NeDO**](media/physskin/nedo.mp4) &nbsp; · &nbsp; [Get started](INSTALL.md) &nbsp; · &nbsp; [Assets](ASSETS.md)
+[**▶ Watch overview (0:30)**](media/overview.mp4) &nbsp; · &nbsp; [**Deformation Transfer ↗**](https://zju3dv.github.io/PhysStudio/deformation_transfer/index.html) &nbsp; · &nbsp; [**Online simulator ↗**](https://zju3dv.github.io/PhysStudio/simulator/index.html)<br>
+[**▶ PhysSkin × NeDO**](media/physskin/nedo.mp4) &nbsp; · &nbsp; [Get started](INSTALL.md) &nbsp; · &nbsp; [Assets](ASSETS.md)
 
 </div>
 
 **PhysStudio** turns physical models from computer graphics papers into simulations you can run and extend.
+
+Explore 39 new scenes in [Manipulation](#manipulation) and [Material Response](#material-response). Start with a pair of fingertips turning a cube, a latch snapping shut or a needle puncturing a balloon.
+
+In [Everyday Physics](#everyday-physics), a pipette draws up a column of liquid, a brush dislodges dust and a pair of trousers settles over a rail. This collection includes 18 scenes.
 
 Our growing collection explores how [materials](#materials) deform and fracture, how [fluids](#fluids) mix, and how [heat](#heat) drives phase changes. It also covers [weather](#weather) systems, character and robot [motion](#motion), magnetic and gravitational [fields](#fields), and plant growth in [nature](#nature).
 
@@ -129,6 +134,9 @@ DiffWind couples airflow and deformable objects in a differentiable simulator to
 
 | Topic | Projects |
 | :--- | :--- |
+| Manipulation | [Cube Manipulation](#cube-manipulation) · [Cables and Connectors](#cables-connectors) · [Boxes and Packaging](#boxes-packaging) · [Clips and Latches](#clips-latches) · [Elastic Fitting](#elastic-fitting) · [Bags, Pouches and Fasteners](#bag-fasteners) · [Office Supplies](#office-supplies) |
+| Material Response | [Adhesion and Peeling](#adhesion-peeling) · [Suction Cups](#vacuum-suction) · [Baking and Cooking](#baking) · [Inflation and Deflation](#pneumatic-membranes) · [Condensation](#condensation) · [Non-Newtonian Fluids](#non-newtonian) |
+| Everyday Physics | [Pipetting](#pipette-lab) · [Computer Cleaning](#computer-cleaning) · [Sponge and Water](#sponge-lab) · [Folding and Tearing Paper](#paper-lab) · [Fitting Pillowcases](#nedo-pillow) · [Garment Handling](#nedo-garments) |
 | Materials | [Hydraulic Press](#hydraulic-press) · [AnisoMPM](#anisompm) · [Dynamic Duo](#dynamic-duo) · [Power Plastics](#power-plastics) · [Water + Sand](#water-sand) |
 | Fluids | [Thin-Film Bubbles](#thin-film-bubbles) · [Multi-fluid](#multi-fluid) · [Capillary Contact](#capillary-contact) · [Smoke Splats](#smoke-splats) · [Gaussian Splashing](#gaussian-splashing) |
 | Heat | [MeGAS](#demo-megas) · [Ice Melting](#ice-melting) · [Ice Solidification](#ice-solidification) · [LavaGS](#lavags) · [Fire-X GS](#fire-x-gs) |
@@ -136,6 +144,284 @@ DiffWind couples airflow and deformable objects in a differentiable simulator to
 | Motion | [PhysSkin](#demo-physskin) · [NeuralCut](#demo-neuralcut) · [Agent∇Sim](#demo-agentsim) · [Robot Pouring](#robot-pouring) · [EnliveningGS](#enliveninggs) |
 | Fields | [Black Holes](#black-holes) · [Magnetic Rigid Bodies](#magnetic-rigid-bodies) · [Magnetic MPM](#magnetic-mpm) |
 | Nature | [Anthesis](#anthesis) · [Tree & Root Growth](#rhizomorph) · [Windy Trees](#windy-trees) · [Plant Wilting](#plant-wilting) |
+
+## Manipulation
+
+Explore contact, friction and elastic recovery in 21 manipulation scenes. Select a preview to play the full recording. [Setup instructions](INSTALL.md#manipulation-and-material-response)
+
+<a id="cube-manipulation"></a>
+
+### <img src="media/project-icons/cube-manipulation.svg" width="32" height="32" align="absmiddle" alt=""> Cube Manipulation
+
+Compare paired finger contacts on fixed-wrist Sharpa Wave hands with a six-axis mechanism. Each reverses a known scramble on a supported cube.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/cube_manipulation/solo.mp4"><img src="media/cube_manipulation/solo.webp" width="360" alt="Single-Hand Turns"></a><br><b>Single-Hand Turns</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/cube_manipulation/duo.mp4"><img src="media/cube_manipulation/duo.webp" width="360" alt="Two-Hand Relay"></a><br><b>Two-Hand Relay</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/cube_manipulation/robot.mp4"><img src="media/cube_manipulation/robot.webp" width="360" alt="Six-Axis Solver"></a><br><b>Six-Axis Solver</b></td>
+</tr></table>
+
+[**Code & run guide →**](cube_manipulation/README.md) · [Model](cube_manipulation/METHOD.md) · [Validation](cube_manipulation/VALIDATION.md)
+
+<a id="cables-connectors"></a>
+
+### <img src="media/project-icons/cables-connectors.svg" width="32" height="32" align="absmiddle" alt=""> Cables and Connectors
+
+Guide a flexible lead into a phone, release an Ethernet latch and slide a flat ribbon into a laptop connector.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/cables_connectors/usbc.mp4"><img src="media/cables_connectors/usbc.webp" width="360" alt="USB-C Charging"></a><br><b>USB-C Charging</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/cables_connectors/ethernet.mp4"><img src="media/cables_connectors/ethernet.webp" width="360" alt="Ethernet Latch"></a><br><b>Ethernet Latch</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/cables_connectors/ribbon.mp4"><img src="media/cables_connectors/ribbon.webp" width="360" alt="Laptop Ribbon Cable"></a><br><b>Laptop Ribbon Cable</b></td>
+</tr></table>
+
+[**Code & run guide →**](cables_connectors/README.md) · [Model](cables_connectors/METHOD.md) · [Validation](cables_connectors/VALIDATION.md)
+
+<a id="boxes-packaging"></a>
+
+### <img src="media/project-icons/boxes-packaging.svg" width="32" height="32" align="absmiddle" alt=""> Boxes and Packaging
+
+Fold a carton along scored lines, tuck in a pizza box lid and peel the tape from a parcel.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/boxes_packaging/carton.mp4"><img src="media/boxes_packaging/carton.webp" width="360" alt="Carton Assembly"></a><br><b>Carton Assembly</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/boxes_packaging/pizza.mp4"><img src="media/boxes_packaging/pizza.webp" width="360" alt="Pizza Box"></a><br><b>Pizza Box</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/boxes_packaging/unbox.mp4"><img src="media/boxes_packaging/unbox.webp" width="360" alt="Parcel Opening"></a><br><b>Parcel Opening</b></td>
+</tr></table>
+
+[**Code & run guide →**](boxes_packaging/README.md) · [Model](boxes_packaging/METHOD.md) · [Validation](boxes_packaging/VALIDATION.md)
+
+<a id="clips-latches"></a>
+
+### <img src="media/project-icons/clips-latches.svg" width="32" height="32" align="absmiddle" alt=""> Clips and Latches
+
+Watch a clip spread around a cable, a pair of buckle arms snap into place and a battery cover flex at its catch.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/clips_latches/cableclip.mp4"><img src="media/clips_latches/cableclip.webp" width="360" alt="Cable Clip"></a><br><b>Cable Clip</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/clips_latches/buckle.mp4"><img src="media/clips_latches/buckle.webp" width="360" alt="Backpack Buckle"></a><br><b>Backpack Buckle</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/clips_latches/battery.mp4"><img src="media/clips_latches/battery.webp" width="360" alt="Battery Cover"></a><br><b>Battery Cover</b></td>
+</tr></table>
+
+[**Code & run guide →**](clips_latches/README.md) · [Model](clips_latches/METHOD.md) · [Validation](clips_latches/VALIDATION.md)
+
+<a id="elastic-fitting"></a>
+
+### <img src="media/project-icons/elastic-fitting.svg" width="32" height="32" align="absmiddle" alt=""> Elastic Fitting
+
+Stretch a silicone case over a phone, fit an earbud tip and seat an O-ring in a groove.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/elastic_fitting/casefit.mp4"><img src="media/elastic_fitting/casefit.webp" width="360" alt="Phone Case"></a><br><b>Phone Case</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/elastic_fitting/earbud.mp4"><img src="media/elastic_fitting/earbud.webp" width="360" alt="Earbud Tip"></a><br><b>Earbud Tip</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/elastic_fitting/oring.mp4"><img src="media/elastic_fitting/oring.webp" width="360" alt="O-Ring Installation"></a><br><b>O-Ring Installation</b></td>
+</tr></table>
+
+[**Code & run guide →**](elastic_fitting/README.md) · [Model](elastic_fitting/METHOD.md) · [Validation](elastic_fitting/VALIDATION.md)
+
+<a id="bag-fasteners"></a>
+
+### <img src="media/project-icons/bag-fasteners.svg" width="32" height="32" align="absmiddle" alt=""> Bags, Pouches and Fasteners
+
+Follow the moving contact front along a press seal and zipper, then see a tear propagate from a notch in a pouch.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/bag_fasteners/ziplock.mp4"><img src="media/bag_fasteners/ziplock.webp" width="360" alt="Press Seal"></a><br><b>Press Seal</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/bag_fasteners/zipper.mp4"><img src="media/bag_fasteners/zipper.webp" width="360" alt="Zipper Slider"></a><br><b>Zipper Slider</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/bag_fasteners/snack.mp4"><img src="media/bag_fasteners/snack.webp" width="360" alt="Snack Pouch"></a><br><b>Snack Pouch</b></td>
+</tr></table>
+
+[**Code & run guide →**](bag_fasteners/README.md) · [Model](bag_fasteners/METHOD.md) · [Validation](bag_fasteners/VALIDATION.md)
+
+<a id="office-supplies"></a>
+
+### <img src="media/project-icons/office-supplies.svg" width="32" height="32" align="absmiddle" alt=""> Office Supplies
+
+Bend a staple through paper, slip a wire clip over a stack and press ink onto a sheet.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/office_supplies/stapler.mp4"><img src="media/office_supplies/stapler.webp" width="360" alt="Stapler"></a><br><b>Stapler</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/office_supplies/paperclip.mp4"><img src="media/office_supplies/paperclip.webp" width="360" alt="Paper Clip"></a><br><b>Paper Clip</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/office_supplies/stamp.mp4"><img src="media/office_supplies/stamp.webp" width="360" alt="Rubber Stamp"></a><br><b>Rubber Stamp</b></td>
+</tr></table>
+
+[**Code & run guide →**](office_supplies/README.md) · [Model](office_supplies/METHOD.md) · [Validation](office_supplies/VALIDATION.md)
+
+## Material Response
+
+Explore how adhesion, pressure, heat and flow change everyday materials in 18 scenes. Select a preview to play the full recording. [Setup instructions](INSTALL.md#manipulation-and-material-response)
+
+<a id="adhesion-peeling"></a>
+
+### <img src="media/project-icons/adhesion-peeling.svg" width="32" height="32" align="absmiddle" alt=""> Adhesion and Peeling
+
+Peel a protective film from a screen, unroll tape onto a carton and press a label around a bottle.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/adhesion_peeling/protector.mp4"><img src="media/adhesion_peeling/protector.webp" width="360" alt="Screen Protector"></a><br><b>Screen Protector</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/adhesion_peeling/tape.mp4"><img src="media/adhesion_peeling/tape.webp" width="360" alt="Packing Tape"></a><br><b>Packing Tape</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/adhesion_peeling/label.mp4"><img src="media/adhesion_peeling/label.webp" width="360" alt="Bottle Label"></a><br><b>Bottle Label</b></td>
+</tr></table>
+
+[**Code & run guide →**](adhesion_peeling/README.md) · [Model](adhesion_peeling/METHOD.md) · [Validation](adhesion_peeling/VALIDATION.md)
+
+<a id="vacuum-suction"></a>
+
+### <img src="media/project-icons/vacuum-suction.svg" width="32" height="32" align="absmiddle" alt=""> Suction Cups
+
+Compare a sealed lift with a leaking cup as a gripper transports glass, lifts a phone screen and holds a load against a wall.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/vacuum_suction/glass.mp4"><img src="media/vacuum_suction/glass.webp" width="360" alt="Glass Handling"></a><br><b>Glass Handling</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/vacuum_suction/repair.mp4"><img src="media/vacuum_suction/repair.webp" width="360" alt="Screen Lift"></a><br><b>Screen Lift</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/vacuum_suction/hook.mp4"><img src="media/vacuum_suction/hook.webp" width="360" alt="Loaded Hook"></a><br><b>Loaded Hook</b></td>
+</tr></table>
+
+[**Code & run guide →**](vacuum_suction/README.md) · [Model](vacuum_suction/METHOD.md) · [Validation](vacuum_suction/VALIDATION.md)
+
+<a id="baking"></a>
+
+### <img src="media/project-icons/baking.svg" width="32" height="32" align="absmiddle" alt=""> Baking and Cooking
+
+Heat travels through dough and batter as bread rises, a cookie spreads and a pancake sets around bubbles.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/baking/bread.mp4"><img src="media/baking/bread.webp" width="360" alt="Bread Rise"></a><br><b>Bread Rise</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/baking/cookie.mp4"><img src="media/baking/cookie.webp" width="360" alt="Cookie Spread"></a><br><b>Cookie Spread</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/baking/pancake.mp4"><img src="media/baking/pancake.webp" width="360" alt="Pancake Bubbles"></a><br><b>Pancake Bubbles</b></td>
+</tr></table>
+
+[**Code & run guide →**](baking/README.md) · [Model](baking/METHOD.md) · [Validation](baking/VALIDATION.md)
+
+<a id="pneumatic-membranes"></a>
+
+### <img src="media/project-icons/pneumatic-membranes.svg" width="32" height="32" align="absmiddle" alt=""> Inflation and Deflation
+
+Evacuate a sealed bag, puncture a balloon with a needle and compress an air cushion under a load.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/pneumatic_membranes/pack.mp4"><img src="media/pneumatic_membranes/pack.webp" width="360" alt="Vacuum Packing"></a><br><b>Vacuum Packing</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/pneumatic_membranes/balloon.mp4"><img src="media/pneumatic_membranes/balloon.webp" width="360" alt="Needle Puncture"></a><br><b>Needle Puncture</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/pneumatic_membranes/cushion.mp4"><img src="media/pneumatic_membranes/cushion.webp" width="360" alt="Air Cushion"></a><br><b>Air Cushion</b></td>
+</tr></table>
+
+[**Code & run guide →**](pneumatic_membranes/README.md) · [Model](pneumatic_membranes/METHOD.md) · [Validation](pneumatic_membranes/VALIDATION.md)
+
+<a id="condensation"></a>
+
+### <img src="media/project-icons/condensation.svg" width="32" height="32" align="absmiddle" alt=""> Condensation
+
+Follow droplets on a chilled bottle, a trace through a fogged mirror and the film left by a windshield wiper.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/condensation/cola.mp4"><img src="media/condensation/cola.webp" width="360" alt="Chilled Bottle"></a><br><b>Chilled Bottle</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/condensation/mirror.mp4"><img src="media/condensation/mirror.webp" width="360" alt="Fogged Mirror"></a><br><b>Fogged Mirror</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/condensation/wiper.mp4"><img src="media/condensation/wiper.webp" width="360" alt="Windshield Wiper"></a><br><b>Windshield Wiper</b></td>
+</tr></table>
+
+[**Code & run guide →**](condensation/README.md) · [Model](condensation/METHOD.md) · [Validation](condensation/VALIDATION.md)
+
+<a id="non-newtonian"></a>
+
+### <img src="media/project-icons/non-newtonian.svg" width="32" height="32" align="absmiddle" alt=""> Non-Newtonian Fluids
+
+Compare how toothpaste holds a ridge, ketchup flows under pressure and a starch suspension resists a fast impact.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/non_newtonian/paste.mp4"><img src="media/non_newtonian/paste.webp" width="360" alt="Toothpaste"></a><br><b>Toothpaste</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/non_newtonian/ketchup.mp4"><img src="media/non_newtonian/ketchup.webp" width="360" alt="Ketchup"></a><br><b>Ketchup</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/non_newtonian/oobleck.mp4"><img src="media/non_newtonian/oobleck.webp" width="360" alt="Oobleck Impact"></a><br><b>Oobleck Impact</b></td>
+</tr></table>
+
+[**Code & run guide →**](non_newtonian/README.md) · [Model](non_newtonian/METHOD.md) · [Validation](non_newtonian/VALIDATION.md)
+
+## Everyday Physics
+
+The first four projects use NVIDIA Warp. The two cloth projects run with [NeDO Standalone](https://zhoujingyu.com/nedo/). Select a preview to open its full video. Each guide describes the inputs, what the solver computes and how to reproduce the scene.
+
+<a id="pipette-lab"></a>
+
+### <img src="media/project-icons/pipette-lab.svg" width="32" height="32" align="absmiddle" alt=""> Pipetting
+
+Squeeze a flexible bulb to draw up liquid, meter drops into wells and watch a liquid bridge form.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/pipette_lab/transfer.mp4"><img src="media/pipette_lab/transfer.webp" width="360" alt="Transfer Pipette"></a><br><b>Transfer Pipette</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/pipette_lab/wells.mp4"><img src="media/pipette_lab/wells.webp" width="360" alt="Four-Channel Dispensing"></a><br><b>Four-Channel Dispensing</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/pipette_lab/bridge.mp4"><img src="media/pipette_lab/bridge.webp" width="360" alt="Capillary Bridges"></a><br><b>Capillary Bridges</b></td>
+</tr></table>
+
+[**Code & run guide →**](pipette_lab/README.md) · [Model](pipette_lab/METHOD.md) · [Validation](pipette_lab/VALIDATION.md)
+
+<a id="computer-cleaning"></a>
+
+### <img src="media/project-icons/computer-cleaning.svg" width="32" height="32" align="absmiddle" alt=""> Computer Cleaning
+
+An air bulb lifts dust from the keys, bristles sweep it away and suction clears a cooling assembly.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/computer_cleaning/blower.mp4"><img src="media/computer_cleaning/blower.webp" width="360" alt="Bulb Blower"></a><br><b>Bulb Blower</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/computer_cleaning/brush.mp4"><img src="media/computer_cleaning/brush.webp" width="360" alt="Bristle Brush"></a><br><b>Bristle Brush</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/computer_cleaning/vacuum.mp4"><img src="media/computer_cleaning/vacuum.webp" width="360" alt="Fan and Heatsink"></a><br><b>Fan and Heatsink</b></td>
+</tr></table>
+
+[**Code & run guide →**](computer_cleaning/README.md) · [Model](computer_cleaning/METHOD.md) · [Validation](computer_cleaning/VALIDATION.md)
+
+<a id="sponge-lab"></a>
+
+### <img src="media/project-icons/sponge-lab.svg" width="32" height="32" align="absmiddle" alt=""> Sponge and Water
+
+A porous sponge takes up water as it expands and releases it under a squeeze or a rolling press.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/sponge_lab/sponge.mp4"><img src="media/sponge_lab/sponge.webp" width="360" alt="Wipe and Wring"></a><br><b>Wipe and Wring</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/sponge_lab/soak.mp4"><img src="media/sponge_lab/soak.webp" width="360" alt="Immersion and Recovery"></a><br><b>Immersion and Recovery</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/sponge_lab/roller.mp4"><img src="media/sponge_lab/roller.webp" width="360" alt="Roller Press"></a><br><b>Roller Press</b></td>
+</tr></table>
+
+[**Code & run guide →**](sponge_lab/README.md) · [Model](sponge_lab/METHOD.md) · [Validation](sponge_lab/VALIDATION.md)
+
+<a id="paper-lab"></a>
+
+### <img src="media/project-icons/paper-lab.svg" width="32" height="32" align="absmiddle" alt=""> Folding and Tearing Paper
+
+Fold an A4 sheet into a plane, pull a tear through paper and draw a tissue from its box before tearing it.
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/paper_lab/airplane.mp4"><img src="media/paper_lab/airplane.webp" width="360" alt="Paper Airplane"></a><br><b>Paper Airplane</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/paper_lab/tear.mp4"><img src="media/paper_lab/tear.webp" width="360" alt="Tearing A4"></a><br><b>Tearing A4</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/paper_lab/tissue.mp4"><img src="media/paper_lab/tissue.webp" width="360" alt="Tissue Pull and Tear"></a><br><b>Tissue Pull and Tear</b></td>
+</tr></table>
+
+[**Code & run guide →**](paper_lab/README.md) · [Model](paper_lab/METHOD.md) · [Validation](paper_lab/VALIDATION.md)
+
+<a id="nedo-pillow"></a>
+
+### <img src="media/project-icons/nedo-pillow.svg" width="32" height="32" align="absmiddle" alt=""> Fitting Pillowcases
+
+Grippers pull fabric over three pillow shapes. The corners and rounded ends leave different folds in the cover. [NeDO ↗](https://zhoujingyu.com/nedo/)
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/nedo_pillow/sleeve.mp4"><img src="media/nedo_pillow/sleeve.webp" width="360" alt="Bed Pillow"></a><br><b>Bed Pillow</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/nedo_pillow/cushion.mp4"><img src="media/nedo_pillow/cushion.webp" width="360" alt="Square Cushion"></a><br><b>Square Cushion</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/nedo_pillow/bolster.mp4"><img src="media/nedo_pillow/bolster.webp" width="360" alt="Round Bolster"></a><br><b>Round Bolster</b></td>
+</tr></table>
+
+[**Code & run guide →**](nedo_pillow/README.md) · [Model](nedo_pillow/METHOD.md) · [Validation](nedo_pillow/VALIDATION.md)
+
+<a id="nedo-garments"></a>
+
+### <img src="media/project-icons/nedo-garments.svg" width="32" height="32" align="absmiddle" alt=""> Garment Handling
+
+Fold a T-shirt, lift a shirt on a hanger and release the cuffs and waistband of trousers in turn over a fixed rail. [NeDO ↗](https://zhoujingyu.com/nedo/)
+
+<table><tr>
+  <td align="center" valign="top" width="33%"><a href="media/nedo_garments/fold.mp4"><img src="media/nedo_garments/fold.webp" width="360" alt="T-shirt Fold"></a><br><b>T-shirt Fold</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/nedo_garments/hanger.mp4"><img src="media/nedo_garments/hanger.webp" width="360" alt="Shirt on a Hanger"></a><br><b>Shirt on a Hanger</b></td>
+  <td align="center" valign="top" width="33%"><a href="media/nedo_garments/trousers.mp4"><img src="media/nedo_garments/trousers.webp" width="360" alt="Trousers on a Rail"></a><br><b>Trousers on a Rail</b></td>
+</tr></table>
+
+[**Code & run guide →**](nedo_garments/README.md) · [Model](nedo_garments/METHOD.md) · [Validation](nedo_garments/VALIDATION.md)
 
 ## Materials
 
@@ -666,6 +952,15 @@ python -m physstudio fetch bread
 python -m physstudio run enlivening bread --gpu 0
 ```
 
+Inspect the launch command before installing dependencies for [Manipulation and Material Response](INSTALL.md#manipulation-and-material-response) or [Everyday Physics](INSTALL.md#everyday-physics).
+
+```bash
+python -m physstudio run cube_manipulation duo --gpu 0 --dry-run
+python -m physstudio run pneumatic_membranes balloon --gpu 0 --dry-run
+python -m physstudio run pipette_lab transfer --gpu 0 --dry-run
+python -m physstudio run nedo_garments trousers --gpu 0 --dry-run
+```
+
 Use `--frames 12 --width 640` for a quick preview and `--output` for a custom
 run directory. Use `--dry-run` to print the launcher's exact commands.
 Pretrained models are downloaded separately; [asset links](ASSETS.md) and
@@ -675,6 +970,25 @@ Pretrained models are downloaded separately; [asset links](ASSETS.md) and
 <summary><b>Repository map</b></summary>
 
 ```text
+cube_manipulation/    Cube Manipulation
+cables_connectors/    Cables and Connectors
+boxes_packaging/      Boxes and Packaging
+clips_latches/        Clips and Latches
+elastic_fitting/      Elastic Fitting
+bag_fasteners/        Bags, Pouches and Fasteners
+office_supplies/      Office Supplies
+adhesion_peeling/     Adhesion and Peeling
+vacuum_suction/       Suction Cups
+baking/               Baking and Cooking
+pneumatic_membranes/  Inflation and Deflation
+condensation/         Condensation
+non_newtonian/        Non-Newtonian Fluids
+pipette_lab/          Bulb-driven transfer, dosing and capillary bridges
+computer_cleaning/    Air jets, bristle contact and suction
+sponge_lab/           Wet contact, absorption and compression
+paper_lab/            Folding, tearing and tissue extraction
+nedo_pillow/          Covers on three rigid pillow forms
+nedo_garments/        Folding, hanging and draping garments
 thunder_gs/           Electric discharge, grounded terrain, and flash lighting
 storm_gs/             Moist vortices, rain, sea spray, and transported dust
 lava_gs/              Thermoviscoplastic lava, rock contact, and thermal emission

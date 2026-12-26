@@ -1,0 +1,125 @@
+{
+  "paste": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 22,
+    "simulation": "flow5",
+    "render": "f2",
+    "scripts_sha256": {
+      "render.py": "bb4929a8f34718811e07f7e01482bb0ffe906e31dd51450c3d31f417de66edd8",
+      "render_paste.py": "1a794aa8a02b7566f142eae627fb946dce7688019d0bdd83f16c94d9bbade556",
+      "solve.py": "f18855a55de32f91fe42b7aefe42f2457179dadf5bf88f42109065131383611d",
+      "verify.py": "fff3ffab894e3567d18e3f300f56aabe09214c20233c0d29d978ef5ac914f145",
+      "impact.py": "f631b8b272d91762d1a039e8263c71f8342e1e4284e4cde9851333d243b390ee"
+    },
+    "metrics_sha256": {
+      "paste.json": "8d2f829fa3bce37198455a5caac543ec6a743dfc08aa60f056816e88daa2eafe"
+    },
+    "render_settings": {
+      "scene": "paste",
+      "blender": "4.2.9 LTS",
+      "width": 1080,
+      "samples": 22,
+      "engine": "Cycles OptiX",
+      "sha256": "1a794aa8a02b7566f142eae627fb946dce7688019d0bdd83f16c94d9bbade556",
+      "renderer": "render_paste.py"
+    },
+    "archive_media": {
+      "source": "d690285454ef14ef950774726685e7fbb6f5703ca03928f8265f70819d3e4e8f",
+      "bytes": 4240918,
+      "video_bytes": 1539762,
+      "sha256": "d2d343e3eb4b8b6f2dc6c55398975c57a673b97f8e226c8de6730aacb089d59d",
+      "ssim": 0.991834,
+      "largest_step_frame": 125,
+      "max_step": 7.71483470775463,
+      "mean_step": 4.074495708284771,
+      "frames": 144,
+      "width": 1080,
+      "height": 1080,
+      "fps": 24
+    }
+  },
+  "ketchup": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 20,
+    "simulation": "flow3",
+    "render": "f2",
+    "scripts_sha256": {
+      "render.py": "bb4929a8f34718811e07f7e01482bb0ffe906e31dd51450c3d31f417de66edd8",
+      "render_ketchup.py": "6114cdaa6da7413dd1c639ceb78ace0332672ff5257780500cff6a137d1c69e2",
+      "solve.py": "562193d5b97bfdfdd12a35c9945e33932b9c7eaa86e91508c9313a1c39d5ca2f",
+      "verify.py": "fff3ffab894e3567d18e3f300f56aabe09214c20233c0d29d978ef5ac914f145",
+      "impact.py": "f631b8b272d91762d1a039e8263c71f8342e1e4284e4cde9851333d243b390ee"
+    },
+    "metrics_sha256": {
+      "ketchup.json": "aaca02bb5880bed379807265d1150317b4cf68a87a39539918139434b594dd4a"
+    },
+    "render_settings": {
+      "scene": "ketchup",
+      "blender": "4.2.9 LTS",
+      "width": 1080,
+      "samples": 20,
+      "engine": "Cycles OptiX",
+      "sha256": "6114cdaa6da7413dd1c639ceb78ace0332672ff5257780500cff6a137d1c69e2",
+      "renderer": "render_ketchup.py"
+    },
+    "archive_media": {
+      "source": "239c8e55cf2b87c66da2fc2c5e1c927b001dcae0a2c3898044990670ca6cbef9",
+      "bytes": 6114527,
+      "video_bytes": 1949674,
+      "sha256": "0b6be2fc6cee735efab6fd1a4741ba46749acfebca3ab263d2d1477eb0c28684",
+      "ssim": 0.987918,
+      "largest_step_frame": 121,
+      "max_step": 5.526529947916667,
+      "mean_step": 3.455417809909997,
+      "frames": 144,
+      "width": 1080,
+      "height": 1080,
+      "fps": 24
+    }
+  },
+  "oobleck": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 20,
+    "simulation": "flow2",
+    "render": "f2",
+    "scripts_sha256": {
+      "impact.py": "f631b8b272d91762d1a039e8263c71f8342e1e4284e4cde9851333d243b390ee",
+      "render.py": "bb4929a8f34718811e07f7e01482bb0ffe906e31dd51450c3d31f417de66edd8",
+      "render_oobleck.py": "57315ff29685ac91b9f4e505546831643b423ccebd79366b8c05b76b86ae8656",
+      "solve.py": "9a18eaf1d95dbdce4626344a5106e6d68083c60b42a4ac4d1fa7fca2c1b2ae09",
+      "verify.py": "fff3ffab894e3567d18e3f300f56aabe09214c20233c0d29d978ef5ac914f145"
+    },
+    "metrics_sha256": {
+      "oobleck.json": "54da69a372ac6122a168f0f7a58871cf7b25d3a066f5fd157edf2d73df016117"
+    },
+    "render_settings": {
+      "scene": "oobleck",
+      "blender": "4.2.9 LTS",
+      "width": 1080,
+      "samples": 20,
+      "engine": "Cycles OptiX",
+      "sha256": "57315ff29685ac91b9f4e505546831643b423ccebd79366b8c05b76b86ae8656",
+      "renderer": "render_oobleck.py"
+    },
+    "archive_media": {
+      "source": "114532e61d85505d58e192fd89cf5099f333f6867d2ae591bcb127cc8b21f2ad",
+      "bytes": 3972150,
+      "video_bytes": 1597884,
+      "sha256": "bd8f859d9e1809ce78e04b82ed5d56dcb69b2657afa677495177be9854715373",
+      "ssim": 0.993446,
+      "largest_step_frame": 72,
+      "max_step": 3.199318214699074,
+      "mean_step": 1.4399986948815073,
+      "frames": 144,
+      "width": 1080,
+      "height": 1080,
+      "fps": 24
+    }
+  }
+}

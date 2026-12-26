@@ -1,0 +1,56 @@
+{
+  "pack": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "scripts": {
+      "audit.py": "audit_chambers.py",
+      "render.py": "render_chambers.py",
+      "solve.py": "solve_chambers.py"
+    },
+    "audit": {
+      "script": "audit.py",
+      "full": [],
+      "recorded": []
+    },
+    "substeps": 64
+  },
+  "balloon": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "scripts": {
+      "audit.py": "audit_needle.py",
+      "render.py": "render_needle.py",
+      "solve.py": "solve_needle.py"
+    },
+    "audit": {
+      "script": "audit.py",
+      "full": [],
+      "recorded": []
+    },
+    "substeps": 80
+  },
+  "cushion": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 16,
+    "backend": "Warp CUDA",
+    "scripts": {
+      "audit.py": "audit_chambers.py",
+      "render.py": "render_chambers.py",
+      "solve.py": "solve_chambers.py"
+    },
+    "audit": {
+      "script": "audit.py",
+      "full": [],
+      "recorded": []
+    },
+    "substeps": 40
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "solo": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 20,
+    "backend": "Warp CUDA",
+    "substeps": 96,
+    "simulation_hz": 24
+  },
+  "duo": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 20,
+    "backend": "Warp CUDA",
+    "substeps": 96,
+    "simulation_hz": 24
+  },
+  "robot": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 20,
+    "backend": "Warp CUDA",
+    "substeps": 96,
+    "simulation_hz": 24
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "carton": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 64,
+    "seed": 731,
+    "solve": "solve_carton.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "pizza": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 22,
+    "backend": "Warp CUDA",
+    "substeps": 64,
+    "seed": 731,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  },
+  "unbox": {
+    "frames": 144,
+    "fps": 24,
+    "width": 1080,
+    "samples": 18,
+    "backend": "Warp CUDA",
+    "substeps": 64,
+    "seed": 731,
+    "solve": "solve.py",
+    "render": "render.py",
+    "verify": "verify.py"
+  }
+}
